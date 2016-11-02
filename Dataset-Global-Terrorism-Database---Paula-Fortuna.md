@@ -57,6 +57,10 @@ The detailed description is presented in the Codebook of the GTD [2] (p. 14).
 
 Global Terrorism Database (GTD) is maintained by the National Consortium for the Study of Terrorism and Responses to Terrorism (START) [1].
 
+## Data Quality
+
+The main attributes (date, location and summary) are complete in more than 90.000 instances.
+
 ## Links / Data / Other
 
 * [1] National Consortium for the Study of Terrorism and Responses to Terrorism
