@@ -1,0 +1,63 @@
+# Dataset Global Terrorism Database 
+
+* Proposer: @paulafortuna - paulatfortuna@gmail.com
+* Votes:
+  1. 🙋 
+
+## Summary
+
+The Global Terrorism Database provides a set of instances that describe terrorist attacks from 1970 until 2015, worldwide. This topic is very popular nowadays due to the terrorist attacks ocurring in the past years. Despite being a hard task, predict terrorist attacks is the most thrilling question that this dataset can provide insight about.
+
+## Prediction Goals
+
+* Describe terrorism and terrorist attacks (locations, time, type of attack, terrorist groups)
+* Predict terrorist attacks (location, time, type of attack)
+
+## Long Description
+
+### Dataset Description
+
+* Size: 73.9 MB
+* Attributes: 120
+* Rows: 156 773
+* Format: xlsx
+* Incidents from 1970 to 2015
+
+* Instance Example:
+
+**Place**: Germany, Hanover
+**Description**:  Assailants set fire to refugee housing near Hanover, Lower Saxony state, Germany. There were no reported casualties in the attack. No group claimed responsibility for the incident.
+**Latitude, Longitude**: 52.375892 , 9.73201
+
+### Attributes categories
+
+* Incident date
+* Region
+* Country
+* State/province
+* City
+* Latitude and longitude (beta)
+* Perpetrator group name
+* Tactic used in attack
+* Nature of the target (type and sub-type, up to three targets)
+* Identity, corporation, and nationality of the target (up to three nationalities)
+* Type of weapons used (type and sub-type, up to three weapons types)
+* Whether the incident was considered a success
+* If and how a claim(s) of responsibility was made
+* Amount of damage, and more narrowly, the amount of United States damage
+* Total number of fatalities (persons, United States nationals, terrorists)
+* Total number of injured (persons, United States nationals, terrorists)
+* Indication of whether the attack is international or domestic
+
+Several data types:
+categories, text, coordinates, boolean, numeric, timestamps
+
+
+## Dataset collector
+
+Global Terrorism Database (GTD) is maintained by the National Consortium for the Study of Terrorism and Responses to Terrorism (START)
+
+## Links / Data / Other
+
+* https://www.start.umd.edu
+* https://www.start.umd.edu/gtd/downloads/Codebook.pdf
