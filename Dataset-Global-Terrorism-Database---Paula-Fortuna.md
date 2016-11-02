@@ -54,9 +54,11 @@ categories, text, coordinates, boolean, numeric, timestamps
 
 ## Dataset collector
 
-Global Terrorism Database (GTD) is maintained by the National Consortium for the Study of Terrorism and Responses to Terrorism (START)
+Global Terrorism Database (GTD) is maintained by the National Consortium for the Study of Terrorism and Responses to Terrorism (START) [1].
 
 ## Links / Data / Other
 
+* [1] National Consortium for the Study of Terrorism and Responses to Terrorism
 * https://www.start.umd.edu
 * https://www.start.umd.edu/gtd/downloads/Codebook.pdf
+
