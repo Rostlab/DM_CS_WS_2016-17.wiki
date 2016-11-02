@@ -8,6 +8,10 @@
 
 ...
 
+**Start always with a summary first. Fit the following structure to your needs**
+
+...
+
 ## Prediction Goals
 
 ...
