@@ -15,7 +15,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
 
 ## Long Description
 
-### Dataset Description
+### 1 - Dataset Description
 
 * Size: 73.9 MB
 * Attributes: 120
@@ -28,7 +28,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
 **Description**:  Assailants set fire to refugee housing near Hanover, Lower Saxony state, Germany. There were no reported casualties in the attack. No group claimed responsibility for the incident.
 **Latitude, Longitude**: 52.375892 , 9.73201
 
-### Attributes categories
+### 2 - Attributes categories
 
 * Incident date
 * Region
