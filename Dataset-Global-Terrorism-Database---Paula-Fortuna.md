@@ -51,6 +51,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
 Several data types:
 categories, text, coordinates, boolean, numeric, timestamps
 
+The detailed description is presented in the Codebook of the GTD [2] (p. 14).
 
 ## Dataset collector
 
@@ -59,6 +60,7 @@ Global Terrorism Database (GTD) is maintained by the National Consortium for the
 ## Links / Data / Other
 
 * [1] National Consortium for the Study of Terrorism and Responses to Terrorism
+* [2] https://www.start.umd.edu/gtd/downloads/Codebook.pdf
 * https://www.start.umd.edu
-* https://www.start.umd.edu/gtd/downloads/Codebook.pdf
+
 
