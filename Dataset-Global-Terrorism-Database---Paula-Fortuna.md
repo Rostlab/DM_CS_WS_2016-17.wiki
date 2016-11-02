@@ -22,7 +22,6 @@ The Global Terrorism Database provides a set of instances that describe terroris
 * Rows: 156 773
 * Format: xlsx
 * Incidents from 1970 to 2015
-
 * Instance Example:
 
 **Place**: Germany, Hanover
