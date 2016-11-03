@@ -1,7 +1,8 @@
 # Dataset Milllion Song
 
 * Proposer: `@brosequartz' - b.shektybayeva@tum.de
-* Votes: @ImkeHelene
+* Votes: 
+    1. 🙋 @ImkeHelene
  
 
 ## Summary
