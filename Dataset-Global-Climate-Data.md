@@ -40,7 +40,8 @@ The dataset "Global Historical Climatological Network - Daily" (GHCN-D) provided
 * wind maximums
 * soil temperature
 * cloudiness, and more 
-A [sample of data](http://www1.ncdc.noaa.gov/pub/data/cdo/samples/GHCND_sample_pdf.pdf)) is available.  
+
+A [sample of data](http://www1.ncdc.noaa.gov/pub/data/cdo/samples/GHCND_sample_pdf.pdf) is available.  
 Containing observations of one or more of the above elements at more than 100,000 stations that are distributed across all continents, the dataset is the world's largest collection of daily climatological data.
 Besides the meteorological data, there are also available measurement, quality and source flags which characterize the observations.
 
