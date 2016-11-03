@@ -2,7 +2,7 @@
 
 * Proposer: Chaoran Chen - @chaoran-chen - chaoran.chen@in.tum.de
 * Votes:
-  1. 🙋 _-- Juanmi: who voted for this? if this is the left out the template item, remove it_
+  1. 🙋 _-- Juanmi: who voted for this? if this is the left-out template item, remove it_
 
 ## Summary
 
