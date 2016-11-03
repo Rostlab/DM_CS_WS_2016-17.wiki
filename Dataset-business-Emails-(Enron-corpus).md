@@ -6,7 +6,7 @@
 
 ## Summary
 
-Around 215.3 Billion emails [1] are sent/received every day, leaving many users, especially in businesses, confronted with the question about which mails they should read first, or even read at all. While searching for a large real database of business mails suitable for the prediction goals listed below, the Enron Email dataset happens to be a very good candidate for the job. It contains data from around 150 users, mostly senior management of Enron, organized into folders. The dataset comprises around 0.5 Million emails (1.7 GB). The data was made public by the Federal Energy Regulatory Commission in the united states during its investigation, after Enron went bankrupt due to corruption.
+Around 215.3 Billion emails [1] are sent/received every day, leaving many users, especially in businesses, confronted with the question about which mails they should read first, or even read at all. While searching for a large real database of business mails suitable for the prediction goals listed below, I found that the Enron Email dataset happens to be a very good candidate for the job. It contains data from around 150 users, mostly senior management of Enron, organized into folders. The dataset comprises around 0.5 Million emails (1.7 GB). The data was made public by the Federal Energy Regulatory Commission in the united states during its investigation, after Enron went bankrupt due to corruption.
 
 ## Prediction Goals
 
@@ -82,11 +82,8 @@ Heather
  * Relationships among individuals based on their patterns of word use in email
  * Word use is correlated to function within the organization
 
-**Note**: Despite the interesting research conducted using the Enron emails dataset, I didn't find any work and/or data mining approach regarding the prediction goals listed above. Nevertheless, it can be indeed useful to respectively look into some of those papers (as related literature) in case the data set gets chosen, as this will enhance the understanding of the dataset and therefore contribute to the quality of the project.
+**Note**: Despite the interesting research conducted using the Enron emails dataset, I didn't find any work and/or data mining approach during my research regarding the prediction goals listed above. Nevertheless, it can be indeed useful to respectively look into some of those papers (considered as related literature) in case the data set gets chosen. This could enhance the understanding of the dataset and therefore contribute to the quality of the project.
 
 ## Sources
 * [1] http://www.radicati.com/wp/wp-content/uploads/2015/02/Email-Statistics-Report-2015-2019-Executive-Summary.pdf
-* [2] Research papers are attached in the respective zip file.
-
-
-**Please upload to here files if you needed** A clever easy way to upload files to github is by uploading files to the github issues. This will create automatically a link to the uploaded the data, which later you can use here. Only a few file formats are allowed, like png, pdf, and other common ones. But also .zip is allowed, so basically you can upload anything. I guess there is a size limit.
+* [2] Research papers are attached in the respective [zip file here](https://github.com/Rostlab/DM_CS_WS_2016-17/issues/1)
