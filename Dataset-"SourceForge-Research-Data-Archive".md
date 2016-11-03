@@ -6,7 +6,7 @@
 
 ## Summary
 
-SourceForge.net is the first provider of a centralized location for free and open-source software developers to control and manage software development and offering this service for free. The platform is comparable to GitHub or Bitbucket. For research purposes, they give out a data Archive that contains the tables and attributes described in this [ER-diagram](http://www3.nd.edu/~oss/Data/ER-DiagramSourceForge_1page.pdf). The data can be queried using a web-based form that permits SQL queries. A database schema is also available
+SourceForge.net is the first provider of a centralized location for free and open-source software developers to control and manage software development and offering this service for free. The platform is comparable to GitHub or Bitbucket. For research purposes, they give out a data Archive that contains the tables and attributes described in this [ER-diagram](http://www3.nd.edu/~oss/Data/ER-DiagramSourceForge_1page.pdf). The data can be queried using a web-based form that permits SQL queries. A database schema is also available. 
 
 
 ## Prediction Goals
