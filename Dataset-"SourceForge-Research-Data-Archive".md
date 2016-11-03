@@ -52,7 +52,7 @@ More information about the schema can be found [here](http://srda.cse.nd.edu/med
 
 ### How to get the research data:
 
-+ Submit the questionnaire and signed agreement
+1 Submit the questionnaire and signed agreement
     Study the "live" SourceForge.net site to understand the context of the data collection.
     Review the ER-Diagram (multipage version or single page versions) and the Table Definitions to identify research data of interest
     The researcher will be sent a userid and password that will provide access to a web-based form that will permit direct SQL queries against the data archive
