@@ -2,7 +2,7 @@ Dataset Google's N-Grams / Name
 
     Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
     Votes 🗳:
-        🙋 @anotherClassmateUsername -- You can cast up to 3 votes on other datasets and you cannot vote on your own one! -- This lists counts the number of votes by other people. Remove this first list invalid item in your dataset description
+        🙋 @brosequartz
 
 **Summary**
 
