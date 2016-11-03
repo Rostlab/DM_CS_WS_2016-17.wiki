@@ -2,6 +2,7 @@
 
 * Proposer: Sergiu Soima - `@ssoima` - sergiu.soima@tum.de
 * Votes 🗳:
+ 1. `@aserhany`
 
 
 ## Summary
