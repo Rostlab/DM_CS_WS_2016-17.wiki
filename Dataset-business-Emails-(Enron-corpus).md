@@ -8,8 +8,6 @@
 
 While searching for a larg real database of business mails suitable for the predection goals listed below, the Enron Email dataset happens to be a very good candidate for the job. It contatins data from about 150 users, mostly senior management of Enron, organized into folders. The dataset comprise around 0.5 Million emails (1.7 GB). The data was made public by the Fedral Energy Energy Regulatory Commission in the united states during its investigation, after Enron went bankrupt due to coraption.
 
-...
-
 ## Prediction Goals
 
 ...
