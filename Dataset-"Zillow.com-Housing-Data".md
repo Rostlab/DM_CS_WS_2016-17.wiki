@@ -1,4 +1,4 @@
-# Dataset XXX / Name
+# Dataset "Zillow.com Housing Data"
 
 * Proposer: Charles Lee - `@lonz`
 * Votes 🗳:
