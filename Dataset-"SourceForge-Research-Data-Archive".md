@@ -27,11 +27,39 @@ SourceForge.net uses relational databases to store project management activity a
 
 For each month, the data warehouse includes three major parts.
 
-*The tables supporting the SourceForge.net web site, for example, the tables user, group etc..
-*The tables used to store the statistics of the whole community, including daily page access, downloads etc..
-*The tables with the history information on the other tables.
+* The tables supporting the SourceForge.net web site, for example, the tables user, group etc..
+* The tables used to store the statistics of the whole community, including daily page access, downloads etc..
+* The tables with the history information on the other tables.
+
+### Types of data that can be extracted
+
+The following are types of data that we have been from the SourceForge.net Research Data Archive:
+
+* Project sizes over time (number of developers as a function of time presented as a frequency distribution)
+* Development participation on projects (number of projects individual developers participate on presented as a frequency distribution)
+* The above two items are used to create a "collaboration social-network"
+* The above two items were used to discover scale-free distributions among developer activity and project activity
+* The extended-community size around each project including project developers plus registered members who participated in any way on a project (discussion forum posting, bug report, patch submission, etc.)
+* Date of project creation (at SourceForge.net)
+* Date of first software release for a project
+* SourceForge.net ranking of projects at various times
+* Activity statistics on projects at various times
+* Number of projects in various software categories, e.g., games, communications, database, security, etc.
+
+Since all of the archived data is stored in a relational database, data to support F/OSS investigations will be extracted using SQL queries against the data warehouse. 
+
+More information about the schema can be found [here](http://srda.cse.nd.edu/mediawiki/index.php/Resources).
+
+### How to get the research data:
+
++ Submit the questionnaire and signed agreement
+    Study the "live" SourceForge.net site to understand the context of the data collection.
+    Review the ER-Diagram (multipage version or single page versions) and the Table Definitions to identify research data of interest
+    The researcher will be sent a userid and password that will provide access to a web-based form that will permit direct SQL queries against the data archive
+    Submit email requests for support to oss@nd.edu
+    Please review papers on FLOSS (Free/Libre/Open Source Software) Research Ethics
 
 
-* http://...
+##Links
 
-**Please upload to here files if you needed** A clever easy way to upload files to github is by uploading files to the github issues. This will create automatically a link to the uploaded the data, which later you can use here. Only a few file formats are allowed, like png, pdf, and other common ones. But also .zip is allowed, so basically you can upload anything. I guess there is a size limit.
+The project wiki: [http://srda.cse.nd.edu/mediawiki/index.php/Dataset](http://srda.cse.nd.edu/mediawiki/index.php/Dataset)
