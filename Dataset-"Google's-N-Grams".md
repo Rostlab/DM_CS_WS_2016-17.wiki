@@ -2,7 +2,7 @@ Dataset Google's N-Grams / Name
 
     Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
     Votes 🗳:
-        🙋 @brosequartz
+        1. 🙋 @brosequartz
 
 **Summary**
 
