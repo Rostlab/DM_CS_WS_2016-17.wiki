@@ -1,0 +1,55 @@
+# Dataset XXX / Name
+
+* Proposer: Vasileios Magioglou - `@magiob` - vmagioglou@gmail.com
+* Votes 🗳:
+  1. 🙋
+
+## Summary
+
+The Daily Global Climate Dataset contains meteorological element from 1763 to 2016 worldwide. It is provided by the US National Oceanic and Atmospheric Administration. We are all aware of the climate change and its effects in the environment and our lives (http://climate.nasa.gov/). Average temperature of the planet is rising. It would be interesting to explore this claim along with many others using this dataset. It provides the opportunity to make use of scientific data from trustworthy sources to investigate the effects across the years in multiple locations.
+
+## Prediction Goals
+
+* Predict climate behavior the upcoming years
+* Combine with other sources to predict physical disasters and impact on human life and health
+* Predict clean water supply based on precipitation
+* Droughts in the warmer zones of the planet
+* Make us of the emissions and pollution statistics to correlate the climate changes
+* Identify areas affected the most from the climate change
+* Explore the impact on areas which took measures to protect environment / micro-climate
+* Correlate health problems with the increased temperatures and other elements
+
+## Long Description
+
+_Summary_
+* Size: maximum 2.8 GB (much bigger if hourly dataset is chosen)
+* Format: .csv or .txt
+* Source: NOAA (National Oceanic and Atmospheric Administration)
+
+====================================================================
+There are a lot of sources where someone can find evidence, information about causes and effects of climate change. NASA analyzes the problem in a compact easy to understand way (http://climate.nasa.gov/). It is interesting to see how these causes and effects are expressed through real life data.
+
+The dataset "Global Historical Climatological Network - Daily" (GHCN-D) provided by NOAA consists of surface observations and climate records from around the world from 1763 to 2016. The dataset includes observations from World Meteorological Organization, Cooperative, and CoCoRaHS networks. The archive includes over 40 meteorological elements including:
+* temperature daily maximum/minimum
+* temperature at observation time
+* precipitation
+* snowfall
+* snow depth
+* evaporation
+* wind movement
+* wind maximums
+* soil temperature
+* cloudiness, and more 
+A [sample of data](http://www1.ncdc.noaa.gov/pub/data/cdo/samples/GHCND_sample_pdf.pdf)) is available.  
+Containing observations of one or more of the above elements at more than 100,000 stations that are distributed across all continents, the dataset is the world's largest collection of daily climatological data.
+Besides the meteorological data, there are also available measurement, quality and source flags which characterize the observations.
+
+Full documentation of the dataset can be found [here](http://www1.ncdc.noaa.gov/pub/data/cdo/documentation/GHCND_documentation.pdf).
+
+## Links / Data / Other
+
+* https://www.ncdc.noaa.gov/cdo-web/datasets
+* http://graphical.weather.gov/xml/
+* http://climate.nasa.gov/
+
+
