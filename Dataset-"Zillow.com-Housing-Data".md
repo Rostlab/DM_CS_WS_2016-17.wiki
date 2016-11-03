@@ -9,10 +9,10 @@ Time series data from Zillow.com on Median Home Vales and Rental prices.
 
 ## Prediction Goals
 
-Estimate more or less desirable neighborhoods/states/cities.
-Predict the costs of home prices of certain areas.
-Predict moving patterns.
-Estimate any areas with "real estate bubbles."
+*Estimate more or less desirable neighborhoods/states/cities.
+*Predict the costs of home prices of certain areas.
+*Predict moving patterns.
+*Estimate any areas with "real estate bubbles."
 
 ## Long Description
 
