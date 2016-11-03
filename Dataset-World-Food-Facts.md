@@ -1,0 +1,48 @@
+# Dataset World Food Facts
+* Proposer: Vivek Sethia- @vivek-sethia - sethiavivek2006@gmail.com
+* Votes:
+  1. 🙋 _--
+
+## Summary
+The Open Food facts is a database for food products and is for everyone to use and  contribute. It contains information about origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
+
+## Prediction Goals
+
+* Classification of food based on vitamins or other minerals/nutrients.
+* Classifying countries based on nutritional intake/value
+* Grouping of food based on common ingredients.
+* Depicting carbon footprint of the food which might help us understand about global warming.
+* And so on and so forth.
+
+## Long Description
+   It contains 105060 products and hence there are lots of areas to apply for Data Mining.
+
+### 1 - Dataset Description:
+
+* Size: 250 MB approx
+* Attributes: > 150
+
+### 2 - Attributes:
+* product_name (text)
+* generic_name (text)
+* quantity (text)
+* cities (text)
+* countries (text)
+* categories (text)
+* origins (text)
+* allergens (text)
+* additives (text)
+* And so on..
+
+There are lot of food products that exist in the world. It would be interesting to explore the composition of the food, their similarities with others, and also looking at them from a health point of view. 
+
+
+## Links / Data / Other
+
+* [1] Dataset can be found at - http://world.openfoodfacts.org/
+* [2] Slides at - http://prezi.com/8ileqbau4xm_/?utm_campaign=share&utm_medium=copy
+
+
+
+
+
