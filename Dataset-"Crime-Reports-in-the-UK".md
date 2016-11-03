@@ -1,0 +1,59 @@
+# Dataset / Crime in England, Wales and Northern Ireland
+
+* Proposer: Miguel Sandim - @msandim - migsandim@gmail.com
+* Votes:
+  1. 🙋 *Be the first one to vote!*
+
+## Summary
+
+This dataset includes crime reports from the UK police between 2010 and 2016, including information regarding the location of the crime, its category, and last known outcome.
+
+## Prediction Goals
+
+* What are the expected outcomes for a crime in a certain region? Has this pattern changed over time?
+
+## Other Goals
+
+* Discover epicenters of certain types of crimes in the city using clustering techniques.
+* Correlate the approx. locations in the dataset with nearby locations using Google Places' API (are thefts more likely to happen in areas with supermarkets or shops?).
+
+## Long Description
+
+The dataset proposed relates to crime and policing in England, Wales and Northern Ireland and consists of monthly reports provided by 45 police forces from December 2010 to August 2016. This dataset is divided into several folders (one for each month) and each folder has a CSV file for each force's crime reports for that specific month, with a total of 6.29GB of reports.
+
+This dataset includes the following features:
+* **Month** - Month in which the crime was reported.
+* **Reported by** - The force that provided the data about the crime.
+* **Longitude and latitude** - The anonymised coordinates of the crime.
+* **LSOA code and name**
+* **Crime type** - Categorical type of the data (e.g. robbery, violence and sexual offence, ...)
+* **Last outcome category** - Outcome of the crime report (e.g. still under investigation, suspect was found guilty, ...)
+* **Context** - Text description of the crime reported (I've always found this field left empty).
+
+Check the [dataset's website](https://data.police.uk/about/#columns) for more information on the data.
+
+**EDIT 1:** I found out that it's possible to obtain an additional monthly dataset for "stop and searches" conducted by each police force, which may be interesting to include in the analysis. The size of this dataset combined with the previous one is 6.40GB (which means this itself takes 100~110MB) and includes data from December 2014 to August 2016.
+
+This dataset includes the following features:
+
+* **Type** - Type of the search (e.g. vehicle, person).
+* **Date** - Specific date and hour of the stop and search.
+* **Policing Operator** - Was this stop and search part of a police operation? If positive, what's the name of the operation?
+* **Longitude and latitude**
+* **Gender** - Gender of searched individual.
+* **Age range** - Age range of the suspect.
+* **Ethnicity of the suspect**
+* **Ethnicity of the officer**
+* **Object of search** - I suspect this is the reason for the stop and search.
+* **Outcome** - Outcome of the stop and search (e.g. suspect arrested, nothing found, ...)
+* **Outcome linked to the object of search** (boolean field)
+* **Removal of more than just outer clothing** (boolean field)
+
+## Links / Data / Other
+
+Due to the large size of the dataset, I will include download instructions here:
+
+* Go the [dataset's website](https://data.police.uk/data/) (P.S. - I had problems with Chrome, so try another browser).
+* Select the range December 2010 to August 2016.
+* Check *all forces*, *Include crime data* and *Include stop and search data* (this last one for the additional dataset).
+* Click on *Generate file* and download it.
