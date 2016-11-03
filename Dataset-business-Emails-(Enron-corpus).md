@@ -18,7 +18,7 @@ Around 215.3 Billion emails [1] are sent/received every day, leaving many users,
 
 ## Long Description
 
- ### 1 - Dataset Description:
+### 1 - Dataset Description:
 
 * Emails in text format including standard email meta data
 * Email folders for each of the 150 users (e.g.)
@@ -42,7 +42,7 @@ Heather
 ***
 
 
- ### 2 - Possible features:
+### 2 - Possible features:
 * Email's length
 * Subject's length
 * Number of attachments
