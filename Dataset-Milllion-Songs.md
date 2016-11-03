@@ -2,7 +2,7 @@
 
 * Proposer: `@brosequartz' - b.shektybayeva@tum.de
 * Votes:
-  1. 🙋 
+ 
 
 ## Summary
 
