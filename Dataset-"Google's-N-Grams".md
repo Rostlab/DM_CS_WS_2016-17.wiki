@@ -17,7 +17,7 @@ N-gram models can be used for various tasks such as spelling correction, text re
 * In which year was a certain text written? How exact is the answer we can retrieve from mining over N-grams?
 * ...
 
-...
+**Summary**
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are
 * Everyday friendly,
 * friendly cows,
