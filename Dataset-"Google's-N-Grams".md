@@ -43,7 +43,7 @@ In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ disti
 
 The entire set is very large (2.2 TB) but, it would not make sense to examine across languages. Also, it makes sense to answer the prediction questions to just pick one to two different N's. This would then yield a reasonably sized database (e.g. the british english bigrams data is approximately 100-120 GB of size).
 
-** Links / Data **
+**Links**
 
 The datasets can be downloaded here:
 http://storage.googleapis.com/books/ngrams/books/datasetsv2.html
