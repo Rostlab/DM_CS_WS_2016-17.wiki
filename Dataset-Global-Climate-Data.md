@@ -1,4 +1,4 @@
-# Dataset XXX / Name
+# Dataset Global Climate Data
 
 * Proposer: Vasileios Magioglou - `@magiob` - vmagioglou@gmail.com
 * Votes 🗳:
