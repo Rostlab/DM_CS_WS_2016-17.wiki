@@ -2,7 +2,7 @@
 
 * Proposer: Vasileios Magioglou - `@magiob` - vmagioglou@gmail.com
 * Votes 🗳:
-  1. 🙋 @brodequartz
+  1. 🙋 @brosequartz
 
 ## Summary
 
