@@ -3,7 +3,7 @@
 * Proposer: `@brosequartz' - b.shektybayeva@tum.de
 * Votes: 
     1. 🙋 @ImkeHelene
- 
+    2. @magiob
 
 ## Summary
 
