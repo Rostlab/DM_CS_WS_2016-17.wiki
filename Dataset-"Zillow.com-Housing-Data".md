@@ -16,7 +16,7 @@ Estimate any areas with "real estate bubbles."
 
 ## Long Description
 
-...
+_To be filled out soon._
 
 ## Links / Data / Other
 
