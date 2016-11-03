@@ -1,20 +1,18 @@
 # Dataset XXX / Name
 
-* Proposer: your name - `@yourGithubUsername` - your_email@example.com
+* Proposer: your name - `@lonz` - your_email@example.com
 * Votes 🗳:
-  1. 🙋 `@anotherClassmateUsername` -- **You can cast up to 3 votes on other datasets and you cannot vote on your own one!** -- This lists counts the number of votes by other people. **Remove this first list _invalid_ item in your dataset description**
 
 ## Summary
 
-...
-
-**Start always with a summary first. Fit the following structure to your needs**
-
-...
+Time series data from Zillow.com on Median Home Vales and Rental prices.
 
 ## Prediction Goals
 
-...
+Estimate more or less desirable neighborhoods/states/cities.
+Predict the costs of home prices of certain areas.
+Predict moving patterns.
+Estimate any areas with "real estate bubbles."
 
 ## Long Description
 
@@ -22,6 +20,6 @@
 
 ## Links / Data / Other
 
-* http://...
+* http://www.zillow.com/research/data/
+* Additional housing data from Zillow's API, http://www.zillow.com/howto/api/APIOverview.htm
 
-**Please upload to here files if you needed** A clever easy way to upload files to github is by uploading files to the github issues. This will create automatically a link to the uploaded the data, which later you can use here. Only a few file formats are allowed, like png, pdf, and other common ones. But also .zip is allowed, so basically you can upload anything. I guess there is a size limit.
