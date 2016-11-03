@@ -4,14 +4,12 @@ Dataset Google's N-Grams / Name
     Votes 🗳:
         🙋 @anotherClassmateUsername -- You can cast up to 3 votes on other datasets and you cannot vote on your own one! -- This lists counts the number of votes by other people. Remove this first list invalid item in your dataset description
 
-Summary
+**Summary**
 A data set that contains all N-grams for N from 1 to 5 taken from the Google Books corpus. It is a publicly available data set.  
 N-gram models can be used for various tasks such as spelling correction, text recognition, word breaking, text summarization and even machine learning.
 
 
-
-Start always with a summary first. Fit the following structure to your needs
-
+**Prediction Goals**
 ...
 * Which word will most likely follow e.g _Hello_ (or any other example word you choose)?
 * How did our diction change over the years? Meaning, which words or phrases disappeared / changed over the years?
@@ -43,10 +41,11 @@ In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ disti
 
 The entire set is very large (2.2 TB) but, it would not make sense to examine across languages. Also, it makes sense to answer the prediction questions to just pick one to two different N's. This would then yield a reasonably sized database (e.g. the british english bigrams data is approximately 100-120 GB of size).
 
-
+** Links / Data **
 ...
 The datasets can be downloaded here:
 http://storage.googleapis.com/books/ngrams/books/datasetsv2.html
 
 There exists a python application that enables downloading user-defined subsets:
 https://pypi.python.org/pypi/google-ngram-downloader/
+
