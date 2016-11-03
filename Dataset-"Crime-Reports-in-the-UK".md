@@ -6,7 +6,7 @@
 
 ## Summary
 
-This dataset includes crime reports from the UK police between 2010 and 2016, including information regarding the location of the crime, its category, and last known outcome.
+This dataset includes crime reports from the UK police between 2010 and 2016. Some of the information available: the location of the crime, its category, and last known outcome.
 
 ## Prediction Goals
 
