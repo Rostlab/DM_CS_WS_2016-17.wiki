@@ -17,6 +17,13 @@ SourceForge.net is the first provider of a centralized location for free and ope
 
 ###SourceForge.net
 
+    Submit the questionnaire and signed agreement
+    Study the "live" SourceForge.net site to understand the context of the data collection.
+    Review the ER-Diagram (multipage version or single page versions) and the Table Definitions to identify research data of interest
+    The researcher will be sent a userid and password that will provide access to a web-based form that will permit direct SQL queries against the data archive
+    Submit email requests for support to oss@nd.edu
+    Please review papers on FLOSS (Free/Libre/Open Source Software) Research Ethics
+
 SourceForge.net is the world's largest Open Source software development web site, with the largest repository of Open Source code and applications available on the Internet. Owned and operated by Dice, SourceForge.net provides free services to Open Source developers. The SourceForge.net web site is database driven and the supporting database includes historic and status statistics on over 320,000 projects, over 850,000 developers' activities, and over 3.4 million registered users' activities at the project management web site. Dice has shared certain SourceForge.net data with the University of Notre Dame for the sole purpose of supporting academic and scholarly research on the Free/Open Source Software phenomenon. Dice has given Notre Dame permission to in turn share this data with other academic researchers studying the Free/Open Source Software phenomenon. More information about SourceForge can be found [here](https://sourceforge.net/about). 
 
 ### Description of Data available
@@ -52,7 +59,7 @@ More information about the schema can be found [here](http://srda.cse.nd.edu/med
 
 ### How to get the research data:
 
-1 Submit the questionnaire and signed agreement
+1- Submit the questionnaire and signed agreement
     Study the "live" SourceForge.net site to understand the context of the data collection.
     Review the ER-Diagram (multipage version or single page versions) and the Table Definitions to identify research data of interest
     The researcher will be sent a userid and password that will provide access to a web-based form that will permit direct SQL queries against the data archive
