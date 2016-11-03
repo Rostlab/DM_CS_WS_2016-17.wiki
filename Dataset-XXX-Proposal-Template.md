@@ -1,8 +1,8 @@
 # Dataset XXX / Name
 
 * Proposer: your name - `@yourGithubUsername` - your_email@example.com
-* Votes:
-  1. 🙋 `@anotherClassmateUsername` -- **You can cast up to 3 votes on other datasets and you cannot vote on your own one!** -- This lists counts the number of votes by other people
+* Votes 🗳:
+  1. 🙋 `@anotherClassmateUsername` -- **You can cast up to 3 votes on other datasets and you cannot vote on your own one!** -- This lists counts the number of votes by other people. **Remove this first list _invalid_ item in your dataset description**
 
 ## Summary
 
