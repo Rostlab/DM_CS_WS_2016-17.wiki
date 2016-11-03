@@ -2,7 +2,6 @@
 
 * Proposer: Miguel Sandim - @msandim - migsandim@gmail.com
 * Votes:
-  1. 🙋 *Be the first one to vote!*
 
 ## Summary
 
