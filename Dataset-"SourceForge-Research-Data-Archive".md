@@ -27,11 +27,10 @@ SourceForge.net uses relational databases to store project management activity a
 
 For each month, the data warehouse includes three major parts.
 
-    The tables supporting the SourceForge.net web site, for example, the tables user, group etc..
-    The tables used to store the statistics of the whole community, including daily page access, downloads etc..
-    The tables with the history information on the other tables.
+*The tables supporting the SourceForge.net web site, for example, the tables user, group etc..
+*The tables used to store the statistics of the whole community, including daily page access, downloads etc..
+*The tables with the history information on the other tables.
 
-We suggest studying the "live" SourceForge.net site to see what kind of services are provided. This may provide hints as to what types of data might be available in the SourceForge.net data warehouse to support research into the Free/Open Source Softwar
 
 * http://...
 
