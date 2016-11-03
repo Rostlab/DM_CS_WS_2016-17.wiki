@@ -17,6 +17,10 @@ This dataset includes crime reports from the UK police between 2010 and 2016, in
 * Discover epicenters of certain types of crimes in the city using clustering techniques.
 * Correlate the approx. locations in the dataset with nearby locations using Google Places' API (are thefts more likely to happen in areas with supermarkets or shops?).
 
+**EDIT 1:** Since the presentation on Wednesday, I've found an additional dataset regarding stops and searches (see Long Description). Additional goals for this dataset could be:
+
+* Analyze the correlation location-wise between stop and searches and reported crimes.
+
 ## Long Description
 
 The dataset proposed relates to crime and policing in England, Wales and Northern Ireland and consists of monthly reports provided by 45 police forces from December 2010 to August 2016. This dataset is divided into several folders (one for each month) and each folder has a CSV file for each force's crime reports for that specific month, with a total of 6.29GB of reports.
