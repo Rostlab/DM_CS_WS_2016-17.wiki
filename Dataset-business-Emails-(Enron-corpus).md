@@ -6,11 +6,14 @@
 
 ## Summary
 
-While searching for a large real database of business mails suitable for the prediction goals listed below, the Enron Email dataset happens to be a very good candidate for the job. It contains data from about 150 users, mostly senior management of Enron, organized into folders. The dataset comprises around 0.5 Million emails (1.7 GB). The data was made public by the Federal Energy Regulatory Commission in the united states during its investigation, after Enron went bankrupt due to corruption.
+Around 215.3 Billion emails [1] are sent/received every day, leaving many users, especially in businesses, confronted with the question about which mails they should read first, or even read at all. While searching for a large real database of business mails suitable for the prediction goals listed below, the Enron Email dataset happens to be a very good candidate for the job. It contains data from about 150 users, mostly senior management of Enron, organized into folders. The dataset comprises around 0.5 Million emails (1.7 GB). The data was made public by the Federal Energy Regulatory Commission in the united states during its investigation, after Enron went bankrupt due to corruption.
 
 ## Prediction Goals
 
-...
+* How important is a particular business email?
+* Would the sender expect a reply? If yes, how long would it take?
+* Discover interesting patterns in business mails.
+* Email classification: e.g. Importance, escalation, alerts.
 
 ## Long Description
 
