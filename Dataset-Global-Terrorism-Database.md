@@ -2,7 +2,7 @@
 
 * Proposer: @paulafortuna - paulatfortuna@gmail.com
 * Votes:
-  1. 🙋 
+  1. 🙋 _-- Juanmi: who voted for this? if this is the left out the template item, remove it_
 
 ## Summary
 
@@ -66,5 +66,4 @@ The main attributes (date, location and summary) are completed in more than 90.0
 * [1] https://en.wikipedia.org/wiki/National_Consortium_for_the_Study_of_Terrorism_and_Responses_to_Terrorism
 * [2] https://www.start.umd.edu/gtd/downloads/Codebook.pdf
 * https://www.start.umd.edu
-
 
