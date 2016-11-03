@@ -47,6 +47,10 @@ Besides the meteorological data, there are also available measurement, quality a
 
 Full documentation of the dataset can be found [here](http://www1.ncdc.noaa.gov/pub/data/cdo/documentation/GHCND_documentation.pdf).
 
+_Challenges_
+* Not all data are available for all years
+* Not all data are available for all locations
+
 ## Links / Data / Other
 
 * https://www.ncdc.noaa.gov/cdo-web/datasets
