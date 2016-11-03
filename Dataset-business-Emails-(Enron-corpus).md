@@ -14,6 +14,7 @@ Around 215.3 Billion emails [1] are sent/received every day, leaving many users,
 * Would the sender expect a reply? If yes, how long would it take?
 * Discover interesting patterns in business mails.
 * Email classification: e.g. Importance, escalation, alerts.
+* ...
 
 ## Long Description
 
@@ -21,7 +22,25 @@ Around 215.3 Billion emails [1] are sent/received every day, leaving many users,
 
 * Emails in text format including standard email meta data
 * Email folders for each of the 150 users (e.g.)
-* Email example: 
+* Email example:
+
+***
+ -----Original Message-----
+From: 	Dunton, Heather  
+Sent:	Tuesday, December 04, 2001 3:12 PM
+To:	Belden, Tim; Allen, Phillip K.
+Cc:	Driscoll, Michael M.
+Subject:	West Position
+
+Attached is the Delta position for 1/18, 1/31, 6/20, 7/16, 9/24
+
+ << File: west_delta_pos.xls >> 
+
+Let me know if you have any questions.
+
+Heather
+***
+
 
 ### 2 - Possible features:
 * Email's length
@@ -43,7 +62,7 @@ Around 215.3 Billion emails [1] are sent/received every day, leaving many users,
 
 ## Data source:
 * Free available for the public for research and educational purposes at (http://www.cs.cmu.edu/~./enron/)
-* MySQL database available for querying the dataset at...
+* MySQL database available for querying the dataset at http://www.ahschulz.de/enron-email-data/
 
 
 ## Research uses of the dataset [2]:
@@ -63,7 +82,7 @@ Around 215.3 Billion emails [1] are sent/received every day, leaving many users,
  * Relationships among individuals based on their patterns of word use in email
  * Word use is correlated to function within the organization
 
-Note: Despite the interesting research conducted using the Enron emails dataset, I didn't find any work and/or data mining approach regarding the prediction goals listed above. Nevertheless, it can be indeed useful to respectively look into some of those papers (as related literature) in case the data set gets chosen, as this will enhance the understanding of the dataset and therefore contribute to the quality of the project.
+**Note**: Despite the interesting research conducted using the Enron emails dataset, I didn't find any work and/or data mining approach regarding the prediction goals listed above. Nevertheless, it can be indeed useful to respectively look into some of those papers (as related literature) in case the data set gets chosen, as this will enhance the understanding of the dataset and therefore contribute to the quality of the project.
 
 ## Sources
 * [1] http://www.radicati.com/wp/wp-content/uploads/2015/02/Email-Statistics-Report-2015-2019-Executive-Summary.pdf
