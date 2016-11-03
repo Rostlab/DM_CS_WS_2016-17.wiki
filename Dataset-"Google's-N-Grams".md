@@ -5,12 +5,13 @@ Dataset Google's N-Grams / Name
         🙋 @anotherClassmateUsername -- You can cast up to 3 votes on other datasets and you cannot vote on your own one! -- This lists counts the number of votes by other people. Remove this first list invalid item in your dataset description
 
 **Summary**
+
 A data set that contains all N-grams for N from 1 to 5 taken from the Google Books corpus. It is a publicly available data set.  
 N-gram models can be used for various tasks such as spelling correction, text recognition, word breaking, text summarization and even machine learning.
 
 
 **Prediction Goals**
-...
+
 * Which word will most likely follow e.g _Hello_ (or any other example word you choose)?
 * How did our diction change over the years? Meaning, which words or phrases disappeared / changed over the years?
 * Which words are most commonly used? 
@@ -18,6 +19,7 @@ N-gram models can be used for various tasks such as spelling correction, text re
 * ...
 
 **Summary**
+
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are
 * Everyday friendly,
 * friendly cows,
@@ -42,7 +44,7 @@ In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ disti
 The entire set is very large (2.2 TB) but, it would not make sense to examine across languages. Also, it makes sense to answer the prediction questions to just pick one to two different N's. This would then yield a reasonably sized database (e.g. the british english bigrams data is approximately 100-120 GB of size).
 
 ** Links / Data **
-...
+
 The datasets can be downloaded here:
 http://storage.googleapis.com/books/ngrams/books/datasetsv2.html
 
