@@ -1,6 +1,6 @@
 # Dataset XXX / Name
 
-* Proposer: your name - `@lonz` - your_email@example.com
+* Proposer: your name - `@lonz`
 * Votes 🗳:
 
 ## Summary
