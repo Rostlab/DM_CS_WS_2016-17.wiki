@@ -15,5 +15,7 @@ Possible prediction goals that I can think of right now, keeping in mind the ava
 
 # Long description
 The IMDB provides about 25 attributes for more than 40,000 movies. These attributes would require a fair amount of preprocessing, just perfect for what is needed to be successful in this course. From feature extraction, conjunction to derivation, this dataset in combination with the Movielens dataset offers a lot of different possible approaches. 
+The attributes in IMDB are in list form and would usually be needed to be converted into the Bag of words format to be used. 
 The movielens dataset has a linking method to map the movies in their dataset to IMDB movies.
+
 
