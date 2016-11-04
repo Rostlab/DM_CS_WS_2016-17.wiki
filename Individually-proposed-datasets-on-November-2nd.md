@@ -11,5 +11,5 @@ x0. [[Dataset XXX Proposal Template]]
 9. [[Dataset "Zillow.com Housing Data"]]
 10. [[Dataset "Crime-Reports-in-the-UK"]]
 11. [[Dataset Yelp's Academic Dataset]]
-12. [Dataset Global Climate Data](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Dataset-Global-Climate-Data).
+12. [Dataset Global Climate Data](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Dataset-Global-Climate-Data)
 13. [Dataset WorldBank on Climate Change](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/DATASET-WORLD-BANK-ON-CLIMATE-CHANGE)
