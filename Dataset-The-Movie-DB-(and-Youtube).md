@@ -3,6 +3,7 @@
 * Proposer: Chaoran Chen - @chaoran-chen - chaoran.chen@in.tum.de
 * Votes:
   1. 🙋 `@ssoima`
+  2. 🙋 `@aserhany`
 
 ## Summary
 
