@@ -2,6 +2,7 @@
 
 * Proposer: Miguel Sandim - @msandim - migsandim@gmail.com
 * Votes:
+1. 🙋 @paulafortuna
 
 ## Summary
 
