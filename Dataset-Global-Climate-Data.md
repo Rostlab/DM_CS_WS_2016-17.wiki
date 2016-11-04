@@ -3,6 +3,7 @@
 * Proposer: Vasileios Magioglou - `@magiob` - magioglou.vasileios@tum.de
 * Votes 🗳:
   1. 🙋 @brosequartz
+  2. @ImkeHelene
 
 ## Summary
 
