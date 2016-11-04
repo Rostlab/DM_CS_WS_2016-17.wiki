@@ -29,3 +29,8 @@ The Campus Safety & Security Dataset provided by the U.S. Department of Educatio
 * Number of crimes by gender (nums)
 * Filter-Attributes for years (2012,2013,2014)
 * Several Attributes for types of crimes (e.g. drug-related-crime, weapon-related-crime) (nums)
+
+
+## Links / Data / Other
+
+* (Presentation Slides)[https://docs.google.com/presentation/d/1mCMqaXDQj_-CbecpqUxJ7ZAJIuDvBv8MvSxUU6sW9kE/edit?usp=sharing]
