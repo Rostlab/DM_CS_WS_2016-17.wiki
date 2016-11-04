@@ -23,7 +23,7 @@ Other interesting goals
 * Size: 280 GB (subset of 1.8 GB available with 10k songs) 
 * Format: HDF5, code available to transform into mat-file
 
-The dataset was collected mainly from The Echo Nest API, that provides matadata and audio analysis for music tracks. The dataset does not include audio files, only the derived features. There are 55 features describing information about the artist, song and release. The features are of different types, some examples:
+The dataset was collected mainly from The Echo Nest API, that provides metadata and audio analysis for music tracks. The dataset does not include audio files, only the derived features. There are 55 features describing information about the artist, song and release. The features are of different types, some examples:
 
 * Artist 7digitalid, type: int
 * Artist latitude, type: float
