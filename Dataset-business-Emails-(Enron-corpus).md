@@ -2,7 +2,7 @@
 
 * Proposer: Aser Abdelrahman - @aserhany - aser.abdelrahman@tum.de
 * Votes:
-  1. 🙋 _-- Juanmi: who voted for this? if this is the left-out template item, remove it_
+  1. @chaoran-chen
 
 ## Summary
 
