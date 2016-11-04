@@ -34,3 +34,4 @@ The Campus Safety & Security Dataset provided by the U.S. Department of Educatio
 ## Links / Data / Other
 
 * [Presentation Slides](https://docs.google.com/presentation/d/1mCMqaXDQj_-CbecpqUxJ7ZAJIuDvBv8MvSxUU6sW9kE/edit?usp=sharing)
+* [Dataset download page](http://ope.ed.gov/campussafety/#/datafile/list)
