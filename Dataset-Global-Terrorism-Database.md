@@ -2,11 +2,10 @@
 
 * Proposer: @paulafortuna - paulatfortuna@gmail.com
 * Votes:
-  1. 🙋 _-- Juanmi: who voted for this? if this is the left-out template item, remove it_
-  2. 🙋 @brosequartz
-  3. 🙋 @msandim
-  4. 🙋 @avradips
-  5. 🙋 @vivek-sethia
+  1. 🙋 @brosequartz
+  2. 🙋 @msandim
+  3. 🙋 @avradips
+  4. 🙋 @vivek-sethia
 ## Summary
 
 The Global Terrorism Database provides a set of instances that describe terrorist attacks from 1970 until 2015, worldwide. This topic is very popular nowadays due to the terrorist attacks ocurring in the past years. Despite being a hard task, predict the ocurrence of terrorist attacks is the most thrilling question that this dataset can provide insight about.
