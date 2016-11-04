@@ -3,6 +3,7 @@
 * Proposer: Aser Abdelrahman - @aserhany - aser.abdelrahman@tum.de
 * Votes:
   1. @chaoran-chen
+  2. @ssoima
 
 ## Summary
 
