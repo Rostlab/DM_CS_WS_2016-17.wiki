@@ -2,6 +2,7 @@
 * Proposer: Vivek Sethia- @vivek-sethia - sethiavivek2006@gmail.com
 * Votes:
   1. 🙋 _ @winduprasetya
+  2. 🙋 _ @Odin94
 
 ## Summary
 The Open Food facts is a database for food products and is for everyone to use and  contribute. It contains information about origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
