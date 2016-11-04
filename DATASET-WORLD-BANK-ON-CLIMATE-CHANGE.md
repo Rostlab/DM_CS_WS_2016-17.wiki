@@ -1,8 +1,9 @@
 ##  CLIMATE CHANGE DATASET
 
 * Proposer: Abhilasha : singhabhilasha4042@gmail.com
-* Votes 🗳: @magiob
-
+* Votes 🗳:
+     1. 🙋  @magiob
+     2. 🙋  @paulafortuna
 
 ## Summary 
 
