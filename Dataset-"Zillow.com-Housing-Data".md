@@ -2,6 +2,7 @@
 
 * Proposer: Charles Lee - `@lonz`
 * Votes 🗳:
+ 1. @ImkeHelene
 
 ## Summary
 
