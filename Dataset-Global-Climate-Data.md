@@ -1,6 +1,6 @@
 # Dataset Global Climate Data
 
-* Proposer: Vasileios Magioglou - `@magiob` - vmagioglou@gmail.com
+* Proposer: Vasileios Magioglou - `@magiob` - magioglou.vasileios@tum.de
 * Votes 🗳:
   1. 🙋 @brosequartz
 
