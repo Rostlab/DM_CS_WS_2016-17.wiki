@@ -15,4 +15,17 @@ The Campus Safety & Security Dataset provided by the U.S. Department of Educatio
 ### 1 - Dataset Description
 
 * Size: ~ 130 MB
-* Attributes: 
+* Attributes: > 100
+
+###2 - Attributes:
+* Institution Name (text)
+* Branch Name (text)
+* Address (text)
+* City (text)
+* State (text)
+* ZIP (text)
+* Sector (text)
+* Total crimes/arrests (num)
+* Number of crimes by gender (nums)
+* Filter-Attributes for years (2012,2013,2014)
+* Several Attributes for types of crimes (e.g. drug-related-crime, weapon-related-crime) (nums)
