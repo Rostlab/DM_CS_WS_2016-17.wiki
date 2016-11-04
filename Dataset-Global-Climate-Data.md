@@ -14,7 +14,7 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
 * Combine with other sources to predict physical disasters and impact on human life and health
 * Predict clean water supply based on precipitation
 * Droughts in the warmer zones of the planet
-* Make us of the emissions and pollution statistics to correlate the climate changes
+* Make use of the emissions and pollution statistics to correlate the climate changes
 * Identify areas affected the most from the climate change
 * Explore the impact on areas which took measures to protect environment / micro-climate
 * Correlate health problems with the increased temperatures and other elements
