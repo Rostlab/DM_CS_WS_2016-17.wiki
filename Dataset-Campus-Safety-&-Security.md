@@ -12,7 +12,7 @@ The Campus Safety & Security Dataset provided by the U.S. Department of Educatio
 
 ## Long Description
 
-Can be combined with other crime data like crime data from the (FBI)[https://ucr.fbi.gov/crime-in-the-u.s/2014/crime-in-the-u.s.-2014/offenses-known-to-law-enforcement/main] that list crime by city/state/others.
+Can be combined with other crime data like crime data from the [FBI](https://ucr.fbi.gov/crime-in-the-u.s/2014/crime-in-the-u.s.-2014/offenses-known-to-law-enforcement/main) that list crime by city/state/others.
 
 ### 1 - Dataset Description
 
