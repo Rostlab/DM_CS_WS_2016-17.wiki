@@ -4,7 +4,9 @@
 * Votes: 
     1. 🙋 @ImkeHelene
     2. @magiob
-    3. @avradips 
+    3. @avradips
+    3. 🙋 @paulafortuna
+ 
 
 ## Summary
 
