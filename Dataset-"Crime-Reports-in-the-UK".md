@@ -4,6 +4,7 @@
 * Votes:
 
     1. 🙋 @paulafortuna
+    2. @kapoorabhishek24
 
 ## Summary
 
