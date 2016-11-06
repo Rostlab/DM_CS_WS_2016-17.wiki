@@ -1,4 +1,4 @@
-# Dataset Milllion Song
+# Dataset Million Song
 
 * Proposer: `@brosequartz' - b.shektybayeva@tum.de - Bibigul Shektybayeva
 * Votes: 
@@ -7,6 +7,7 @@
     3. @avradips
     4. 🙋 @paulafortuna
     5. @kapoorabhishek24
+    6. 🙋 @vivek-sethia
  
 
 ## Summary
