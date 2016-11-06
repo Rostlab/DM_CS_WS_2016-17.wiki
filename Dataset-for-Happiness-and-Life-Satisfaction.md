@@ -1,6 +1,9 @@
+
+Proposer-Ashwary Pande, @ashwary,@ashwarypande@gmail.com
+
 Report on Life satisfaction and Happiness....
 * General Description and Summary
-Some facts
+
 
 Selection of X matrix and Y vector.
 X matrix defines-”What factors contributes to the maximum change if there is a change in happiness”
@@ -20,7 +23,7 @@ If yes then for which sex , community ,people, etc ..eg.Male and female
 And last but not the least I also want to check if PLSR and PCR stand with the same decision.
 *  Links And Data
 * Italian birth rate continues to sink and drag down Italian “life satisfaction” - Hilary White, Oct 23, 2013 
-* The State of the World Population 2007: Unleashing the potential of Urban Growth. New York: United Nations Population Fund, 2007. 
+* The State of the World Population 2007: Unleashing the potential of Urban Growth. New York: United Nations     Population Fund, 2007. 
  * Gender and child labor in agriculture – International Labour Organization, 2010
  * Does economic growth improve the Human Lot? Some Empirical Evidence. Richard A. Easterlin, University of Pennsylvania, 1974
  * Health and development. WHO: http://www.who.int/hdp/en/
