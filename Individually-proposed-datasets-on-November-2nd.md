@@ -16,3 +16,4 @@ x0. [[Dataset XXX Proposal Template]]
 14. [[Dataset London's Real Estate Market]]
 15. [Dataset Internet Movie Database](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/IMDB-Dataset-Proposal)
 16. [[Dataset for Happiness and Life Satisfaction]]
+17. [[Predicting stocks data]]
