@@ -1,7 +1,6 @@
 
 Proposer-Ashwary Pande, @ashwarypande,@ashwarypande@gmail.com
 * Votes
-1. @ashwarypande
 
 Report on Life satisfaction and Happiness....
 * General Description and Summary
