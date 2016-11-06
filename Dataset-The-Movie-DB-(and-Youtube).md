@@ -32,7 +32,7 @@ The Movie DB provides information about over 300.000 movies. Some of the feature
 * Budget, Revenue
 * Links to trailer / tracks (on Youtube)
 
-Although these data are maybe already enough to get some predictions, the key idea of this data set is to combine them with audio tracks of the trailers. In general, a trailer contains important scenes and have a background music, that nicely reflects the ambience of a movie. Using audio analysis tools, features such as tempo, beat and energy can easily to extracted. It is also possible to extract the speeches of the trailers, which often are the first sentences, that the audience had heard from a movie. Furthermore, the rating of the trailers can be an interesting feature.
+Although these data are maybe already enough to get some predictions, the key idea of this data set is to combine them with audio tracks of the trailers. In general, a trailer contains important scenes and have a background music, that nicely reflects the ambience of a movie. Using audio analysis tools, features such as tempo, beat and energy can easily be extracted. It is also possible to extract the speeches of the trailers, which often are the first sentences, that the audience had heard from a movie. Furthermore, the rating of the trailers can be an interesting feature.
 
 ## Links / Data / Other
 
