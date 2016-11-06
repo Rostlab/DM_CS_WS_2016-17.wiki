@@ -1,3 +1,7 @@
+# **Propose**
+
+votes:
+
 # **Summary**
 Predicting the financial data could result in high monetary returns. Many hedge funds are using ML tools to predict the stock price and create an exorbitant amount of profit. We can use Python libraries like Pandas to implement supervised regression learning on the stock's previous performance. 
 
