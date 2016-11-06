@@ -4,6 +4,7 @@
 * Votes 🗳:
   1. 🙋 @brosequartz
   2. @ImkeHelene
+  3. @ashwarypande
 
 ## Summary
 
