@@ -1,8 +1,9 @@
 # Dataset World Bank and UN to study International Development
 
-    Proposer: Avradip Sen - avradips - avradip.s@tum.de
-    Votes:1. 🙋 @ishaanraj
-        🙋
+* Proposer: Avradip Sen - avradips - avradip.s@tum.de
+* Votes:
+  1. 🙋 @ishaanraj
+ 
 
 # Summary
 
