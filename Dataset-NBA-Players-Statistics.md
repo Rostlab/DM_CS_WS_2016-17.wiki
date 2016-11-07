@@ -2,7 +2,7 @@
 
     Proposer: Muhammad Triwindu Prasetya - @winduprasetya 
     Votes:
-        🙋 _ 
+
 
 # Summary
 
