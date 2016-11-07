@@ -8,7 +8,7 @@
   4. 🙋 @vivek-sethia
   5. 🙋 @kapoorabhishek24
   6. 🙋 @muhammadasad1
-  7.   @ashwarypande
+  7. 🙋 @ashwarypande
   8. 🙋 @ishaanraj
 
 ## Summary
@@ -73,4 +73,3 @@ The main attributes (date, location and summary) are completed in more than 90.0
 * [1] https://en.wikipedia.org/wiki/National_Consortium_for_the_Study_of_Terrorism_and_Responses_to_Terrorism
 * [2] https://www.start.umd.edu/gtd/downloads/Codebook.pdf
 * https://www.start.umd.edu
-
