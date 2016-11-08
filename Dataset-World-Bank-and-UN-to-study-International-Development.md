@@ -3,7 +3,7 @@
 * Proposer: Avradip Sen - avradips - avradip.s@tum.de
 * Votes:
   1. 🙋 @ishaanraj
- 
+  2. 🙋 @carockets
 
 # Summary
 
