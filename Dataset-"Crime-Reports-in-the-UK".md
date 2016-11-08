@@ -4,7 +4,7 @@
 * Votes:
 
     1. 🙋 @paulafortuna
-    2. @kapoorabhishek24
+    2. 🙋 @kapoorabhishek24
     3. 🙋 @ishaanraj
     4. 🙋 @winduprasetya
     5. 🙋 @carockets
