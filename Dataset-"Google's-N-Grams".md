@@ -6,6 +6,9 @@
   0. Muhammad Asad
 * Votes: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
+1. **❗Please all teammates write your username handles**
+2. **‼️ so far the terrorism dataset had already 4 members. Lothar and I will have to carefully decide on the number of teammates per group. Very much ideally, only one group holds 4 team members**
+
 
 ## Summary
 
@@ -58,4 +61,3 @@ http://storage.googleapis.com/books/ngrams/books/datasetsv2.html
 
 There exists a python application that enables downloading user-defined subsets:
 https://pypi.python.org/pypi/google-ngram-downloader/
-
