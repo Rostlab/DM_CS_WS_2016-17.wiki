@@ -1,13 +1,12 @@
 Dataset Google's N-Grams / Name
 
-    Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
-Team: Imke Helene Drave, Bibigul Shektybaeva, Ishaan Raj, Muhammad Asad
-    Votes 🗳:
-        1. 🙋 @brosequartz
-        2. @magiob
-        3. @avradips
-        4. @muhammadasad1
-        5. @vivek-sethia
+* Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
+* Team:
+  0. Imke Helene Drave
+  0. Bibigul Shektybaeva
+  0. Ishaan Raj
+  0. Muhammad Asad
+* Votes 🗳: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
 **Summary**
 
