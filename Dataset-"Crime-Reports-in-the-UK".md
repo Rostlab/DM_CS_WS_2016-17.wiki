@@ -17,6 +17,13 @@
 
 This dataset includes crime reports from the UK police between 2010 and 2016. Some of the information available: the location of the crime, its category, and last known outcome.
 
+## Weekly Progress
+
+* [[Week 01 (W46-Nov16) Crime Reports in the UK]] -- Main findings:
+  * ...
+  * ...
+  * ... up to generally max. 3 main points
+
 ## Prediction Goals
 
 * What are the expected outcomes for a crime in a certain region? Has this pattern changed over time?
