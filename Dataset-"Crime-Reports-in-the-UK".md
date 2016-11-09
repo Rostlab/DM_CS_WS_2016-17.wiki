@@ -8,6 +8,10 @@
     3. 🙋 @ishaanraj
     4. 🙋 @winduprasetya
     5. 🙋 @carockets
+* Team members:
+    1. @chaoran-chen
+    2. @ssoima
+    3. @aserhany
 
 ## Summary
 
