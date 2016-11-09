@@ -1,3 +1,6 @@
 📊🎯🔮
 
-* [[Individually proposed datasets on November 2nd]] (TO BE FILLED IN BY STUDENTS)
+* [[Chosen Datasets]]
+
+
+* [[Individually proposed datasets on November 2nd]]
