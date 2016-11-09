@@ -1,5 +1,3 @@
-Dataset Google's N-Grams / Name
-
 * Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
 * Team:
   0. Imke Helene Drave
