@@ -1,6 +1,11 @@
 # Dataset Global Terrorism Database 
 
 * Proposer: @paulafortuna - paulatfortuna@gmail.com
+* Final Team:
+  1. @paulafortuna
+  2. @msandim
+  3. @kapoorabhishek24
+  4. @avradips
 * Votes:
   1. 🙋 @brosequartz
   2. 🙋 @msandim
@@ -10,11 +15,6 @@
   6. 🙋 @muhammadasad1
   7. 🙋 @ashwarypande
   8. 🙋 @ishaanraj
-* Final Team:
-  1. @paulafortuna
-  2. @msandim
-  3. @kapoorabhishek24
-  4. @avradips
 
 ## Summary
 
