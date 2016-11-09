@@ -17,7 +17,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
 * Describe terrorism and terrorist attacks (locations, time, type of attack, terrorist groups)
 * Predict terrorist attacks (location, time, type of attack)
 
-## Weeks' Progress
+## Weekly Progress
 
 * [[Week 01 (W46-Nov16) Terrorism Database]] -- Main findings:
   * ...
