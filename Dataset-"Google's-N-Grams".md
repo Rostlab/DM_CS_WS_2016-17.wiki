@@ -4,7 +4,7 @@
   0. Bibigul Shektybaeva
   0. Ishaan Raj
   0. Muhammad Asad
-* Votes 🗳: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
+* Votes: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
 
 ## Summary
