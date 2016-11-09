@@ -1,6 +1,7 @@
 Dataset Google's N-Grams / Name
 
     Proposer: Imke Helene Drave - @ImkeHelene - imke.drave@tum.de
+Team: Imke Helene Drave, Bibigul Shektybaeva, Ishaan Raj, Muhammad Asad
     Votes 🗳:
         1. 🙋 @brosequartz
         2. @magiob
