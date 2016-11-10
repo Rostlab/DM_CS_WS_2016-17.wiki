@@ -3,7 +3,6 @@
 * Team Members:
   1. @winduprasetya
   2. @Odin94
-  3. @vivek-sethia
 
 * Votes:
   1. 🙋 _ @winduprasetya
