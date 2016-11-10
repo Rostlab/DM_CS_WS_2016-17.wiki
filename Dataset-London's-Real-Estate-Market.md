@@ -1,7 +1,7 @@
 # Dataset 14 / Carola Boettcher
 
 * Proposer: Carola Boettcher - `@carockets` - boettcher.carola@gmail.com
-* Teammembers: Charles Lee
+* Teammembers: Charles Lee '@lonz'
 * Votes 🗳:
 
 ## Summary
