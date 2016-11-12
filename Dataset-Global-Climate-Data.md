@@ -62,4 +62,10 @@ _Challenges_
 * http://graphical.weather.gov/xml/
 * http://climate.nasa.gov/
 
+## Reference
+
+Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface
+air temperature and precipitation series for the European Climate Assessment.
+Int. J. of Climatol., 22, 1441-1453.
+
 
