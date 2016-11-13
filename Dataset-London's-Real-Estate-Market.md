@@ -17,6 +17,13 @@ London's Real Estate market is known famously for it's non-stop increasing price
 * Is it possible to identify scam ads?
 * (other)
 
+## Weekly Progress
+
+* [[Week 01 (W46-Nov16) London RE ]] -- Main findings:
+  * We should switch from rightmove.co.uk to zoopla.co.uk as they provide an easy to use api for fetching the data
+  * ...
+  * ...
+
 ## Long Description
 
 The dataset would provide information about an object's (not final):
