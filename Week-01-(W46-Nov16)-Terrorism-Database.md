@@ -14,33 +14,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
 * Format: xlsx
 * Incidents from 1970 to 2015
 
-
 ## 1.2 - Descriptive analysis of the instances and features
 
 ### 1.2.1 - Numeric Attributes
-
-### 1.2.2 - Text Attributes
-
-## 1.3 - Missing values
-
-## 1.4 - Outliers
-
-## 1.5 - Check for salient properties
-
-## 1.6 - Presentation
-
-
-
-
-
-
-# Observations:
-## Dataset Details:
-**Number of Events**: 156772
-
-**Total attributes**: 137
-
-**Major Missing Data**: Events for the year 1993 not available. 
 
 ## Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
 ![Number of Events per year](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/year_frequencies.png)
@@ -54,4 +30,24 @@ The Global Terrorism Database provides a set of instances that describe terroris
 ![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/regional_frequencies.png)
 # Future Tasks:
 * Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
+
+
+### 1.2.2 - Text Attributes
+
+## 1.3 - Missing values
+
+**Major Missing Data**: Events for the year 1993 not available. 
+
+
+## 1.4 - Outliers
+
+## 1.5 - Check for salient properties
+
+## 1.6 - Presentation
+
+
+
+
+
+
 
