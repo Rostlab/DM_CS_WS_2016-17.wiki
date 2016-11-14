@@ -49,6 +49,8 @@ The most interesting findings are presented:
 #### Summary of the attack
 ![Summary](http://i.imgur.com/L2TwRZm.png)
 
+Some other wordclouds also computed:
+
 #### Alternative text for describing the attack
 ![Alternative text](http://i.imgur.com/ocU0FT9.png)
 
@@ -69,7 +71,6 @@ The most interesting findings are presented:
 
 #### Scite1
 ![Scite1](http://i.imgur.com/L2TwRZm.png)
-http://i.imgur.com/9ltGVqs.png
 
 #### Scite2
 ![Scite2](http://i.imgur.com/zqZAeVF.png)
