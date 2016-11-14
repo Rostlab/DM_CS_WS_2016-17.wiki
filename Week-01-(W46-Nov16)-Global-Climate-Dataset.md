@@ -21,7 +21,7 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 
 ## Feauture Types
 
-### ## Core Feautures
+### Core Feautures
 * ID : _Nominal_ (station identification code)
 * YEAR : _Integer_  (year of the record)
 * MONTH : _Integer_ (month of the record)
