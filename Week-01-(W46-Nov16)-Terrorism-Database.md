@@ -46,7 +46,7 @@ The Scatter plot depicts the number of incidents that occurred since 1970. Clear
 ![Scatter Map for the Number of Incidents](http://i.imgur.com/TlVz2uL.png)
 
 #### Heat Map as per the Number of Incidents
-The heat map also signifies the intensity of the number of attacks/incidents. Few countries adversely affected are **India, Pakistan, Afganistan, Philippines, Iraq, Syria,** and many countries in Europe.
+The heat map also signifies the intensity of the number of attacks/incidents. Few countries adversely affected are **India, Pakistan, Afganistan, Philippines, Iraq, Syria,** and many countries in **Europe**.
 
 
 ### 1.2.3 - Text Attributes
