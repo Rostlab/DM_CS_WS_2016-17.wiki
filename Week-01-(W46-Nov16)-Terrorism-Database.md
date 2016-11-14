@@ -1,4 +1,21 @@
-# Main Findings:
+# 0 - Summary:
+
+# 1 - Weekly work
+## 1.1 - Dataset organization & description
+
+## 1.2 - Statistical analysis of the instances and features
+
+## 1.3 - Missing values
+
+## 1.4 - Outliers
+
+## 1.5 - Check for salient properties
+
+## 1.6 - Presentation
+
+
+
+
 
 
 # Observations:
