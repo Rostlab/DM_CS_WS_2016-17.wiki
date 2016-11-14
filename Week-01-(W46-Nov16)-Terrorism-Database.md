@@ -16,6 +16,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
 
 ## 1.2 - Descriptive analysis of the instances and features
 
+In order to better understand the dataset, some main metrics were collected.
+We focus on getting frequencies and plots for the main variables.
+
 ### 1.2.1 - Numeric Attributes
 
 #### Year of the attacks
