@@ -55,6 +55,12 @@ The most interesting findings are presented:
 #### Weapon detail
 ![Weapon](http://i.imgur.com/DWBvJyT.png)
 
+#### target2 
+![target2](http://i.imgur.com/rNE4cfQ.png)
+
+#### target3
+![target3](http://i.imgur.com/35ADLh5.png)
+
 Some other wordclouds also computed:
 
 #### Alternative text for describing the attack
@@ -81,14 +87,8 @@ Some other wordclouds also computed:
 #### corp2 
 ![corp2 ](http://i.imgur.com/OkqnmPL.png)
 
-#### target2 
-![target2](http://i.imgur.com/rNE4cfQ.png)
-
 #### corp3 
 ![corp3](http://i.imgur.com/rBqYcjg.png)
-
-#### target3
-![target3](http://i.imgur.com/35ADLh5.png)
 
 ## 1.3 - Missing values
 
@@ -100,6 +100,9 @@ Some other wordclouds also computed:
 ## 1.5 - Insights and ideas
 
 #### Future Tasks:
+
+* Merge attributes: target2 and target3.
+
 * Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
 
 ## 1.6 - Weekly Presentation
