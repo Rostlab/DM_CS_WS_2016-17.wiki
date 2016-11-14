@@ -129,6 +129,44 @@ Responsibility of most groups are certain. Maybe we can predict in other cases w
 Maybe we can predict in whether the attacker will commit suicide.
 ![Attack Is Suicide](http://i.imgur.com/2QvWx6B.png)
 
+#### Group responsible
+Groups responsible for most terrorism events. Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant.
+![Group Responsible](http://i.imgur.com/PZ32DDe.png)
+
+#### Value of Property damaged
+Most events caused less $1 million worth of damage.
+![Damage caused](http://i.imgur.com/tco2ZGH.png)
+
+#### Number of Attackers
+![Number of attackers](http://i.imgur.com/MaIP0Bt.png)
+
+#### Number of people killed
+Spikes in the data at round numbers like 50 and 100 are suspicious.
+![Number of people killed](http://i.imgur.com/453aUWE.png)
+
+#### Number of terrorists killed
+Spikes in the data at round numbers like 50 and 100 are suspicious.
+![Number of terrorists killed](http://i.imgur.com/joQUKK6.png)
+
+#### Number of terrorists captured
+Very rarely are terrorists captured alive
+![Number of terrorists captured](http://i.imgur.com/B2nF9DR.png)
+
+#### Success of the Attack
+Based on the type of attack, the criterion for success varies.
+![Is Successful](http://i.imgur.com/PFauQE4.png)
+
+#### Preferred weapon
+Dynamite/Explosives and Firearms are most preferred.
+![Preferred weapon](http://i.imgur.com/uyZTcSL.png)
+
+#### Outcome of Hostage/Kidnapping situations
+In most cases hostages are released, but alarmingly the second highest number of cases the hostages are killed.
+![Outcome of hostage scenario](http://i.imgur.com/oPzRjmC.png)
+
+
+
+
 ## 1.3 - Missing values
 
 **Major Missing Data**: Events for the year 1993 not available. 
