@@ -41,6 +41,9 @@ Iraq has more incidents of terror than other countries. Pakistan, India and Afgh
 There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
 ![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/regional_frequencies.png)
 
+#### Scatter Plot for the Number of Incidents
+The Scatter plot depicts the number of incidents that occurred since 1970. Clearly, as can be seeWe can see  
+
 
 ### 1.2.3 - Text Attributes
 For the text attributes, wordclouds were generated. We have several variables analysed.
