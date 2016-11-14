@@ -44,7 +44,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
 #### Future Tasks:
 * Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
 
-## 1.6 - Presentation
+## 1.6 - Weekly Presentation
+
+insert link here
 
 
 
