@@ -47,6 +47,10 @@ For the text attributes, wordclouds were generated. We have several variables an
 
 #### Summary of the attack
 
+![Summary](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/wordclouds/summary%wordcloud.png)
+
+ tum-data-mining-lab/Week 1/wordclouds/summary wordcloud.png 
+
 #### Alternative text for describing the attack
 
 #### Motive for the attack
