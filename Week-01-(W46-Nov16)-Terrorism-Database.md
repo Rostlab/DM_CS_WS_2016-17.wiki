@@ -48,33 +48,47 @@ The most interesting findings are presented:
 
 #### Summary of the attack
 
-![Summary](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/wordclouds/motive%20wordcloud.png)
+![Summary](http://imgur.com/L2TwRZm)
+
 
 #### Alternative text for describing the attack
+http://imgur.com/ocU0FT9
 
 #### Motive for the attack
+http://imgur.com/XNXf19Z
 
 #### Weapon detail
+http://imgur.com/DWBvJyT
 
 #### Prop comment
+http://imgur.com/siWUDQj
 
 #### Ransom note 
+http://imgur.com/wepBfkX
 
 #### Additional notes
+http://imgur.com/8Jp93vN
 
 #### Scite1
+http://imgur.com/XNXf19Z
 
 #### Scite2
+http://imgur.com/zqZAeVF
 
 #### Scite3
+http://imgur.com/apQbMpm
 
 #### corp2 
+http://imgur.com/OkqnmPL
 
 #### target2 
+http://imgur.com/rNE4cfQ
 
 #### corp3 
+http://imgur.com/rBqYcjg
 
 #### target3
+http://imgur.com/35ADLh5
 
 ## 1.3 - Missing values
 
