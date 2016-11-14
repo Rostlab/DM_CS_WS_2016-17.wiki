@@ -49,16 +49,16 @@ The most interesting findings are presented:
 #### Summary of the attack
 ![Summary](http://i.imgur.com/L2TwRZm.png)
 
-Some other wordclouds also computed:
-
-#### Alternative text for describing the attack
-![Alternative text](http://i.imgur.com/ocU0FT9.png)
-
 #### Motive for the attack
 ![Motive](http://i.imgur.com/XNXf19Z.png)
 
 #### Weapon detail
 ![Weapon](http://i.imgur.com/DWBvJyT.png)
+
+Some other wordclouds also computed:
+
+#### Alternative text for describing the attack
+![Alternative text](http://i.imgur.com/ocU0FT9.png)
 
 #### Prop comment
 ![Prop comment](http://i.imgur.com/siWUDQj.png)
