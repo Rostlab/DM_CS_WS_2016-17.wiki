@@ -64,7 +64,14 @@ For the text attributes, wordclouds were generated. We have several variables an
 #### Scite2
 
 #### Scite3
-corp2 target2 and corp3 target3
+
+#### corp2 
+
+#### target2 
+
+#### corp3 
+
+#### target3
 
 ## 1.3 - Missing values
 
