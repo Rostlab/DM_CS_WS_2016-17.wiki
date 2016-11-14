@@ -6,34 +6,34 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 
 ## Dataset Stats
 **Global Climate Data : Main Dataset**
-Number of files: 100.791
-Format: .dly files (Complete Works Wordprocessing Template)
-Size: 26.5 GB
-Features: 46
-Source Date: 1763 - 2015
+* Number of files: 100.791
+* Format: .dly files (Complete Works Wordprocessing Template)
+* Size: 26.5 GB
+* Features: 46
+* Source Date: 1763 - 2015
 
 **World Bank : Complementary Dataset**
-Number of files: 1
-Format: .csv
-Size: ~15 MB
-Features: 82
-Source Date: 1960 - 2015
+* Number of files: 1
+* Format: .csv
+* Size: ~15 MB
+* Features: 82
+* Source Date: 1960 - 2015
 
 ## Feauture Types
 
 ### ## Core Feautures
-ID : _Nominal_ (station identification code)
-YEAR : _Integer_  (year of the record)
-MONTH : _Integer_ (month of the record)
-PRCP : _ratio-scaled_ (Precipitation (tenths of mm))
-SNOW : _ratio-scaled_ (Snowfall (mm))
-SNWD : _ratio-scaled_ (Snow depth (mm))
-TMAX : _interval-scaled_ (Maximum temperature (tenths of degrees C))
-TMIN : _interval-scaled_ (Minimum temperature (tenths of degrees C))
+* ID : _Nominal_ (station identification code)
+* YEAR : _Integer_  (year of the record)
+* MONTH : _Integer_ (month of the record)
+* PRCP : _ratio-scaled_ (Precipitation (tenths of mm))
+* SNOW : _ratio-scaled_ (Snowfall (mm))
+* SNWD : _ratio-scaled_ (Snow depth (mm))
+* TMAX : _interval-scaled_ (Maximum temperature (tenths of degrees C))
+* TMIN : _interval-scaled_ (Minimum temperature (tenths of degrees C))
 
-MFLAG : _Nominal_,_Integer_ (measurement flag)
-QFLAG : _Nominal_,_Integer_ (quality flag)
-SFLAG : _Nominal_,_Integer_ (source flag)
+* MFLAG : _Nominal_,_Integer_ (measurement flag)
+* QFLAG : _Nominal_,_Integer_ (quality flag)
+* SFLAG : _Nominal_,_Integer_ (source flag)
 
 
 
