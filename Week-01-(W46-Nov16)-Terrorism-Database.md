@@ -23,23 +23,23 @@ We focus on getting frequencies and plots for the main variables.
 
 #### Year of the attacks
 Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
-![Number of Events per year](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/year_frequencies.png)
+![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 #### Month of the attacks
 December is the most peaceful month of the year. Numbers are less than February.
-![Number of Events per month](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/month_frequencies.png)
+![Number of Events per month](http://i.imgur.com/WDuBkbz.png)
 #### Month day of the attacks
 1st and 15th of the Month are frequent dates for attacks.
-![Number of Events per day](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/day_frequencies.png)
+![Number of Events per day](http://i.imgur.com/lTdqYPM.png)
 
 
 ### 1.2.2 - Geo-referencial Attributes
 
 #### Country of the attack
 Iraq has more incidents of terror than other countries. Pakistan, India and Afghanistan complete the top 4.
-![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/country_frequencies.png)
+![Number of Events per country (TOP 20)](http://i.imgur.com/EagTiWK.png)
 #### Region of the attack
 There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
-![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/regional_frequencies.png)
+![Number of Events per region](http://i.imgur.com/eqi0nGl.png)
 
 #### Scatter Map for the Number of Incidents
 The scatter plot on thw world map depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afganistan** are the most affected.  
