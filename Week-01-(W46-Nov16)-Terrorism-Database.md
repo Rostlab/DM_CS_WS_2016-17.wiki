@@ -4,10 +4,13 @@
 # Observations:
 ## Dataset Details:
 **Number of Events**: 156772
+
 **Total attributes**: 137
+
 **Major Missing Data**: Events for the year 1993 not available. 
+
 ## Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
-![Number of Events per year](D:\StudyTum\SEM2\DMLAB\Project\Week1\year_frequencies.png)
+![Number of Events per year](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/year_frequencies.png)
 ## December is the most peaceful month of the year. Numbers are less than February.
 
 ## 1st, 15th and 16th of the Month are frequent dates for attacks.
