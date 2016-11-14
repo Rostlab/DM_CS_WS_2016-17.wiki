@@ -32,7 +32,7 @@ December is the most peaceful month of the year. Numbers are less than February.
 ![Number of Events per day](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/day_frequencies.png)
 
 
-### 1.2.3 - Geo-referencial Attributes
+### 1.2.2 - Geo-referencial Attributes
 
 #### Country of the attack
 Iraq has more incidents of terror than other countries. Pakistan, India and Afghanistan complete the top 4.
