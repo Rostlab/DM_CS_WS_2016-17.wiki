@@ -43,10 +43,13 @@ There have been more incidents of terror in the Middle East and North Africa tha
 
 #### Scatter Map for the Number of Incidents
 The Scatter plot depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afganistan** are the most affected.  
+
 ![Scatter Map for the Number of Incidents](http://i.imgur.com/TlVz2uL.png)
 
 #### Heat Map as per the Number of Incidents
 The heat map also signifies the intensity of the number of attacks/incidents. Few countries adversely affected are **India, Pakistan, Afganistan, Philippines, Iraq, Syria,** and many countries in **Europe**.
+
+![Heat Map as per the Number of Incidents](http://i.imgur.com/romaNDY.png)
 
 
 ### 1.2.3 - Text Attributes
