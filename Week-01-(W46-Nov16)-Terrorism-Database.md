@@ -44,12 +44,11 @@ There have been more incidents of terror in the Middle East and North Africa tha
 
 ### 1.2.3 - Text Attributes
 For the text attributes, wordclouds were generated. We have several variables analysed.
+The most interesting findings are presented:
 
 #### Summary of the attack
 
-![Summary](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/wordclouds/summary%wordcloud.png)
-
- tum-data-mining-lab/Week 1/wordclouds/summary wordcloud.png 
+![Summary](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/wordclouds/motive%20wordcloud.png)
 
 #### Alternative text for describing the attack
 
