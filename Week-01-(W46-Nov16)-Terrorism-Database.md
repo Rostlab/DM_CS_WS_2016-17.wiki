@@ -40,9 +40,12 @@ Iraq has more incidents of terror than other countries. Pakistan, India and Afgh
 #### Region of the attack
 There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
 ![Number of Events per region](http://i.imgur.com/eqi0nGl.png)
+#### Nationality of targets
+Iraq, Pakistan, India and Afghanistan again have high numbers.
+![Number of Events per country (TOP 20)](http://i.imgur.com/jWbhTct.png)
 
 #### Scatter Map for the Number of Incidents
-The scatter plot on thw world map depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afganistan** are the most affected.  
+The scatter plot on the world map depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afghanistan** are the most affected.  
 
 ![Scatter Map for the Number of Incidents](http://i.imgur.com/TlVz2uL.png)
 
@@ -104,6 +107,27 @@ Some other wordclouds also computed:
 
 #### corp3 
 ![corp3](http://i.imgur.com/rBqYcjg.png)
+
+### 1.2.3 - Attack Descriptives
+
+#### Type of Attack
+Bombing/Explosion are most frequent, followed by 'Armed Assault' 'Assassination'.
+![Attack Types](http://i.imgur.com/LiG5piY.png)
+
+#### Target of Attack
+Private Citizens and Property are most common targets. Military, Police and Governments are targeted frequently too.
+![Attack Targets](http://i.imgur.com/oCB458m.png)
+
+#### Is the attack part of a set of events
+![Is Multiple](http://i.imgur.com/2oF7q1V.png)
+
+#### Is the Responsibility Uncertain
+Responsibility of most groups are certain. Maybe we can predict in other cases where the responsibility is not certain.
+![Attack Responsibility Uncertain](http://i.imgur.com/1qJv3Ud.png)
+
+#### Is it a Suicide Attack
+Maybe we can predict in whether the attacker will commit suicide.
+![Attack Is Suicide](http://i.imgur.com/2QvWx6B.png)
 
 ## 1.3 - Missing values
 
