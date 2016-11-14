@@ -47,48 +47,47 @@ For the text attributes, wordclouds were generated. We have several variables an
 The most interesting findings are presented:
 
 #### Summary of the attack
-
-![Summary](http://imgur.com/L2TwRZm)
-
+![Summary](http://i.imgur.com/L2TwRZm.png)
 
 #### Alternative text for describing the attack
-http://imgur.com/ocU0FT9
+![Alternative text](http://i.imgur.com/ocU0FT9.png)
 
 #### Motive for the attack
-http://imgur.com/XNXf19Z
+![Motive](http://i.imgur.com/XNXf19Z.png)
 
 #### Weapon detail
 ![Weapon](http://i.imgur.com/DWBvJyT.png)
 
 #### Prop comment
-http://imgur.com/siWUDQj
+![Prop comment](http://i.imgur.com/siWUDQj.png)
 
 #### Ransom note 
-http://imgur.com/wepBfkX
+![Ransom note](http://i.imgur.com/wepBfkX.png)
 
 #### Additional notes
-http://imgur.com/8Jp93vN
+![Additional notes](http://i.imgur.com/8Jp93vN.png)
 
 #### Scite1
-http://imgur.com/XNXf19Z
+![Scite1](http://i.imgur.com/L2TwRZm.png)
+http://i.imgur.com/9ltGVqs.png
 
 #### Scite2
-http://imgur.com/zqZAeVF
+![Scite2](http://i.imgur.com/zqZAeVF.png)
 
 #### Scite3
-http://imgur.com/apQbMpm
+![Scite3](http://i.imgur.com/apQbMpm.png)
 
 #### corp2 
-http://imgur.com/OkqnmPL
+![corp2 ](http://i.imgur.com/OkqnmPL.png)
 
 #### target2 
-http://imgur.com/rNE4cfQ
+![target2](http://i.imgur.com/rNE4cfQ.png)
 
 #### corp3 
-http://imgur.com/rBqYcjg
+![corp3](http://i.imgur.com/rBqYcjg.png)
 
 #### target3
-http://imgur.com/35ADLh5
+![target3](http://i.imgur.com/35ADLh5.png)
 
 ## 1.3 - Missing values
 
