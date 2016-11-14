@@ -9,7 +9,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
 ### 1.1.2 - Dataset description
 
 * Size: 73.9 MB
-* Attributes: 120
+* Attributes: 137
 * Rows: 156 773
 * Format: xlsx
 * Incidents from 1970 to 2015
