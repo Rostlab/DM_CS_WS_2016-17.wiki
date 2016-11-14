@@ -37,6 +37,18 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 
 Rest of the features also belong to the _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ type. We are not writing them for now due to space restrictions, but might invoke them for analysis-shake in future work.
 
+## Data Structure and Collection
+Our dataset consists of many .dly files. Each .dly file contains data for one station. The name of the file corresponds to a station's identification code.  For example, "USC00026481.dly" contains the data for the station with the identification code USC00026481.
+
+In order to make use of our dataset we decided to merge the .dly files into one using `cat * > merged_dataset.dly`
+Then using data frames, every entry contains all the measurements of a station for all the available dates.
+Additionally, we decided to create a script to directly download the desired dataset for any station from the source through ftp.
+
+The format of a typical entry looks like the following: 
+`‘X1': 'CA002303986198503PRCP   90  C    0  C    0  C    0  C    4  C    0  C    2  C    8  C    0  C   80  C    0  C    0  C    0  C    0  C    0  C   12  C  122  C  186  C    0  C    0  C    0T C    0  C    0  C   57  C   13  C    0  C    0  C    0  C    0  C   26  C    0  C'`
+
+where CA002303986198503PRCP is the ID. First two letters, declare the country (here Canada), next 11 characters contain the station-specific ID, next 4 the year of the record, next 2 the month of the record and finally last 4 characters describes the element measured. These records repeat for all the available features and all the available dates that measurements were taken. The rest of the columns contain values and flags. Each entry has the format VVVVF1F2F3, a sequence of 4 numbers followed by the 3 different flags (optional).
+
 ## Instance Related Issues
 
 
