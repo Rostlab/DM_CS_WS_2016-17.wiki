@@ -43,6 +43,28 @@ There have been more incidents of terror in the Middle East and North Africa tha
 
 
 ### 1.2.3 - Text Attributes
+For the text attributes, wordclouds were generated. We have several variables analysed.
+
+#### Summary of the attack
+
+#### Alternative text for describing the attack
+
+#### Motive for the attack
+
+#### Weapon detail
+
+#### Prop comment
+
+#### Ransom note 
+
+#### Additional notes
+
+#### Scite1
+
+#### Scite2
+
+#### Scite3
+corp2 target2 and corp3 target3
 
 ## 1.3 - Missing values
 
