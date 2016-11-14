@@ -18,19 +18,28 @@ The Global Terrorism Database provides a set of instances that describe terroris
 
 ### 1.2.1 - Numeric Attributes
 
-#### Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
+#### Year of the attacks
+Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
 ![Number of Events per year](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/year_frequencies.png)
-#### December is the most peaceful month of the year. Numbers are less than February.
+#### Month of the attacks
+December is the most peaceful month of the year. Numbers are less than February.
 ![Number of Events per month](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/month_frequencies.png)
-#### 1st and 15th of the Month are frequent dates for attacks.
+#### Month day of the attacks
+1st and 15th of the Month are frequent dates for attacks.
 ![Number of Events per day](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/day_frequencies.png)
-#### Iraq has more incidents of terror than other countries. Pakistan, India and Afghanistan complete the top 4.
+
+
+### 1.2.3 - Geo-referencial Attributes
+
+#### Country of the attack
+Iraq has more incidents of terror than other countries. Pakistan, India and Afghanistan complete the top 4.
 ![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/country_frequencies.png)
-#### There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
+#### Region of the attack
+There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
 ![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/regional_frequencies.png)
 
 
-### 1.2.2 - Text Attributes
+### 1.2.3 - Text Attributes
 
 ## 1.3 - Missing values
 
