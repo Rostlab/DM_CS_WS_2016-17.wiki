@@ -58,7 +58,7 @@ http://imgur.com/ocU0FT9
 http://imgur.com/XNXf19Z
 
 #### Weapon detail
-http://imgur.com/DWBvJyT
+![Weapon](http://i.imgur.com/DWBvJyT.png)
 
 #### Prop comment
 http://imgur.com/siWUDQj
