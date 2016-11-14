@@ -21,6 +21,13 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
 * Explore the impact on areas which took measures to protect environment / micro-climate
 * Correlate health problems with the increased temperatures and other elements
 
+## Weekly Progress
+
+* [[Week 01 (W46-Nov16) Global Climate Dataset]] -- Main findings:
+  * ...
+  * ...
+  * ... up to generally max. 3 main points
+
 ## Long Description
 
 _Summary_
