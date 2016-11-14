@@ -42,8 +42,11 @@ There have been more incidents of terror in the Middle East and North Africa tha
 ![Number of Events per country (TOP 20)](https://github.com/msandim/tum-data-mining-lab/blob/master/Week%201/regional_frequencies.png)
 
 #### Scatter Map for the Number of Incidents
-The Scatter plot depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan and Afganistan** are the most affected.  
+The Scatter plot depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afganistan** are the most affected.  
 ![Scatter Map for the Number of Incidents](http://i.imgur.com/TlVz2uL.png)
+
+#### Heat Map as per the Number of Incidents
+The heat map also signifies the intensity of the number of attacks/incidents. Few countries adversely affected are **India, Pakistan, Afganistan, Philippines, Iraq, Syria,** and many countries in Europe.
 
 
 ### 1.2.3 - Text Attributes
@@ -110,12 +113,12 @@ Some other wordclouds also computed:
 
 #### Clustering:
 - Cluster countries based on their attack and its characteristics
-- Cluster terrorists groups based on their attacks
-- Cluster attacks, the oldest one may be an insperation. What characteristics did it matter?
+- Cluster terrorist groups based on their attacks
+- Cluster attacks, the oldest one may be an inspiration. What characteristics did it matter?
 - Clustering based on the targets
 
 #### Possible prediction tasks:
-- Based on the current known information known from an attack predic the group that made the attack
+- Based on the current known information known from an attack predict the group that made the attack
 - Based on the current known information known from an attack predict how many victims the attack will have.
 
 #### Visualization:
@@ -128,12 +131,12 @@ Some other wordclouds also computed:
 - Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
 
 #### Other: 
-- Relate incidents with events that hapenned during that time
+- Relate incidents with events that happened during that time
 - Host kinds - distribution of dates?
 - Dates, do specific groups use a day/week every single time? Do we have a pattern?
 - Pattern in the dates of the terrorist attacks
 - See the weekdays
-- If an attack was unsucessful, did they try again later?
+- If an attack was unsuccessful, did they try again later?
 - Property damage: analyze it
 - See if the add-notes has information
 
