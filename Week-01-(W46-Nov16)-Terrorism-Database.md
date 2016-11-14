@@ -52,7 +52,7 @@ The heat map also signifies the intensity of the number of attacks/incidents. Fe
 ![Heat Map as per the Number of Incidents](http://i.imgur.com/romaNDY.png)
 
 #### Scatter Map for the Number of Deaths
-The scatter plot depicts the number of deaths in various attacks. Here, the color depicts the magnitude of deaths that occurred. **Red** is more than 50 Deaths in an event, Blue shows events with deaths between 50 and 10, and Yellow depicts less than 10.
+The scatter plot depicts the number of deaths in various attacks. Here, the color depicts the magnitude of deaths that occurred. **Red** is more than 50 Deaths in an event, **Blue** shows events with deaths between 50 and 10, and **Yellow** depicts less than 10.
 
 ![Scatter Map for the Number of Deaths](http://i.imgur.com/OIcZKoE.png)
 
