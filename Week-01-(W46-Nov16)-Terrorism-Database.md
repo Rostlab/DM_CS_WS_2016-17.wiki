@@ -99,11 +99,39 @@ Some other wordclouds also computed:
 
 ## 1.5 - Insights and ideas
 
-#### Future Tasks:
+#### Related Variables:
+- Match countries with types of attacks
+- Match countries with weapons
+- Target with motive, target with type
 
-* Merge attributes: target2 and target3.
+#### Clustering:
+- Cluster countries based on their attack and its characteristics
+- Cluster terrorists groups based on their attacks
+- Cluster attacks, the oldest one may be an insperation. What characteristics did it matter?
+- Clustering based on the targets
 
-* Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
+#### Possible prediction tasks:
+- Based on the current known information known from an attack predic the group that made the attack
+- Based on the current known information known from an attack predict how many victims the attack will have.
+
+#### Visualization:
+- Wordclouds
+- Timelapse (video) of the incidents happening
+
+#### Tasks:
+- For every attribute, check the number of instances (NAs) and see if they are going to help us
+- Merge attributes: target2 and target3.
+- Add missing values for 1993 from other sources. Wikipedia has a list of events in 1993. 2 Major Events in 1993: World Trade Center bombing (6 Dead, 1042 Injured) and Bombay serial bombing (257 Dead, 713 Injured). Unfortunately, the list will not be exhaustive.
+
+#### Other: 
+- Relate incidents with events that hapenned during that time
+- Host kinds - distribution of dates?
+- Dates, do specific groups use a day/week every single time? Do we have a pattern?
+- Pattern in the dates of the terrorist attacks
+- See the weekdays
+- If an attack was unsucessful, did they try again later?
+- Property damage: analyze it
+- See if the add-notes has information
 
 ## 1.6 - Weekly Presentation
 
