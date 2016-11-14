@@ -3,7 +3,11 @@
 # 1 - Weekly work
 ## 1.1 - Dataset organization & description
 
-## 1.2 - Statistical analysis of the instances and features
+## 1.2 - Descriptive analysis of the instances and features
+
+### 1.2.1 - Numeric Attributes
+
+### 1.2.2 - Text Attributes
 
 ## 1.3 - Missing values
 
