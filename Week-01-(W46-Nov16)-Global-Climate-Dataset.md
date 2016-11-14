@@ -1,4 +1,4 @@
-## Week 01 (W46 Nov16) Global Climate Dataset
+# Week 01 (W46 Nov16) Global Climate Dataset
 
 ## Summary
 
@@ -35,6 +35,8 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 * QFLAG : _Nominal_,_Integer_ (quality flag)
 * SFLAG : _Nominal_,_Integer_ (source flag)
 
+Rest of the features also belong to the _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ type. We are not writing them for now due to space restrictions, but might invoke them for analysis-shake in future work.
 
+## Instance Related Issues
 
 
