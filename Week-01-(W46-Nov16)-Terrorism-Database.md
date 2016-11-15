@@ -1,4 +1,8 @@
 # 0 - Summary:
+During this week, the team focused on making exploratory analysis of the data.
+Frequencies, plots, wordclouds were computed allowing us to make brainstorming.
+The three main findings of the week are:
+
 
 # 1 - Weekly work
 ## 1.1 - Dataset organization & description
