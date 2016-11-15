@@ -27,3 +27,6 @@ Average nutritional score of food products by different brands are fairly simila
 #### Energy in kJ per 100g in food
 Most foods contain around 250kJ of energy per 100g, but some outliers reach around 4000kJ
 ![Energy per 100g](http://i.imgur.com/M5bm2ZV.png)
+
+
+[TODO: a whole bunch more visualizations of as many attributes as you can think of]
