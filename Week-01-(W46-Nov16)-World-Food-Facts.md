@@ -20,9 +20,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Format: csv
 * Entry-count: 106458
 
-### 1.2.1 - Numeric Attributes
-
-
+### 1.2.1 - Visualizations
 
 #### Nutritional score by brand
 Average nutritional score of food products by different brands are fairly similar (score published by the UK Food Standards Administration)
