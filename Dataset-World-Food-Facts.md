@@ -51,9 +51,6 @@ The Open Food facts is a database for food products and is for everyone to use a
 
 There are lot of food products that exist in the world. It would be interesting to explore the composition of the food, their similarities with others, and also looking at them from a health point of view. 
 
-# Weekly Progress
-Week 1: https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-World-Food-Facts
-
 ## Links / Data / Other
 
 * [1] Dataset can be found at - http://world.openfoodfacts.org/
