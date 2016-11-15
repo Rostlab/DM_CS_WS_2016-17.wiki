@@ -28,7 +28,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 * * *which(is.na(food))
 
 * Output:
-![Find NAs in Dataframe](http://imgur.com/6uEit9i)
+![name you want for the image](http://i.imgur.com/6uEit9i.png)
 
 ### 1.1.4 - Replace NA (Missing Values) with "N/A" value
 
