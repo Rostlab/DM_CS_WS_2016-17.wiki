@@ -24,26 +24,25 @@ The Open Food facts is a database for food products and is for everyone to use a
 ### 1.1.3 - Finding NA (Missing Values) in Dataset
 
 * R Code:
-`which(is.na(food))`
+`#find NAs in set
+which(is.na(food))`
 
 * Output:
 ![Missing Values](http://i.imgur.com/6uEit9i.png)
 
-The picture shows which cells are empty in set.
+As it can be seen the number in Console shows the cells number that occurred in Dataset.
 
 ### 1.1.4 - Replace NA (Missing Values) with "N/A" value
 
 * R Code:
-#replace NA values with N/A
-food[is.na(food)] <- "N/A"
-
-As it can be seen the number in Console shows the cells number that occurred in Dataset.
+`#replace NA values with N/A
+food[is.na(food)] <- "N/A"`
 
 * Output:
-[Replace NA values with "N/A"](http://imgur.com/T86yW5G)
+![Replace NA values](http://i.imgur.com/T86yW5G.png)
 
 * The Dataset after replacement:
-[Dataset after replacement](http://imgur.com/XAyoloD)
+[Dataset after replacement](http://i.imgur.com/XAyoloD.png)
 
 ## 1.2 - Visualizations
 
