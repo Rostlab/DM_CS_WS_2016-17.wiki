@@ -21,10 +21,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
 ## Weekly Progress
 
 * [[Week 01 (W46-Nov16) Terrorism Database]] -- Main findings:
-  * ...
-  * ...
-  * ... up to generally max. 3 main points
-
+  * Terrorist attacks have increasing during the last years, or at least theirs report.
+  * Terrorist attacks occurred in the middle-east region.
+  * Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant.
 
 ## Long Description
 
