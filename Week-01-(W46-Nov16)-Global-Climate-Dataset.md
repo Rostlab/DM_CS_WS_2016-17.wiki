@@ -88,10 +88,11 @@ Our goal is to isolate the date of each measurement and the measurement values, 
 6. Filtered out flags with the use of regex (regular expression) 
 7. Visualized data [Figure 1]
 ![fig1](https://cloud.githubusercontent.com/assets/12871623/20299375/fb2a1a6c-ab1a-11e6-86a4-057829f79888.png)
-8. We observe that due to the outliers the data are not clear and do not provide actual information. Thus, we replaced the outliers (values = -9999) with nan (not a number) and revisualized.[Figure 2] 
+8. We observe that due to the outliers the data are not clear and do not provide actual information. Thus, we replaced the outliers (values = -9999) with nan (not a number) and re-visualized.[Figure 2] 
 
 ![fig2](https://cloud.githubusercontent.com/assets/12871623/20299365/f4d2a3a0-ab1a-11e6-9fbb-1efb1b423b58.png)
-9. We now observe several missing and scattered values
+
+9. We now observe several missing and scattered values, as well as a clustering of Tmax values around 100 and 450, which translates to between 10 and 45 degrees Celsius.
 10. Finally we created an histogram with our data to estimate a possible distribution. [Figure 3] Seems like a cosine distribution over the months, which makes sense due to the seasonal effect of temperatures.
 ![fig3](https://cloud.githubusercontent.com/assets/12871623/20299373/f8b64878-ab1a-11e6-991f-5fbe51902410.png)
 
