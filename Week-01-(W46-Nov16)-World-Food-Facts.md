@@ -27,7 +27,7 @@ Average nutritional score of food products by different brands are fairly simila
 ![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
 
 #### Nutritional score by country
-The most as well as the least nutritious item are both from France. More items in the dataset are from France than any other country
+The most as well as the least nutritious item are both from France. More items in the dataset are from France than any other country. Country information is more sparse than brand information. This is likely due to the fact that it is often hard to tell which country a food item is from.
 ![Nutritional score by country](http://i.imgur.com/PhoVOi4.png)
 
 #### Energy in kJ per 100g in food
