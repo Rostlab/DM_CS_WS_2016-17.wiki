@@ -3,7 +3,7 @@ We looked for additional related datasets but only found a smaller version of th
 
 Many fields, especially relating to nutritional information like lactose per 100g, are empty for a lot of entries. 
 
-[TODO: Main findings, visualizations]
+We used R to clean up the dataset e.g. by replacing missing values with an "n/a" value and created some visualizations to get an impression of the data.
 
 # 1 - Weekly Work
 
