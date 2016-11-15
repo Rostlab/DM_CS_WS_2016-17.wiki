@@ -5,14 +5,14 @@
 This week we downloaded and explored our datasets. We mainly focused on our main dataset, which the Global Climate Daily Dataset. We examined the features, their types and figured out efficient ways to collect the data, organize in data structures, pre-process them and visualize. We particularly examined a major feature of our dataset (Maximum Temperature), identified problems, figured out transformations to solve some of them by visualizing the features and executing some transformations. Additionally we tried to filter the data to try fit an appropriate distribution. 
 
 ## Dataset Stats
-**Global Climate Data : Main Dataset**
+**Global Climate Data (GCD) : Main Dataset**
 * Number of files: 100.791
 * Format: .dly files (Complete Works Wordprocessing Template)
 * Size: 26.5 GB
 * Features: 46
 * Source Date: 1763 - 2015
 
-**World Bank : Complementary Dataset**
+**World Bank (WB) : Complementary Dataset**
 * Number of files: 1
 * Format: .csv
 * Size: ~15 MB
@@ -79,8 +79,16 @@ Our goal is to isolate the date of each measurement and the measurement values, 
 
 ## Analysis of our approach
 things to improve
+
 ## Datasets Merging
-todo
+Our complementary dataset of World Bank (WB) contains a combination of _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ types of features. It contains useful information about the environment, pollution and emissions statistics, population statistics etc which can be combined with our climate data to derive fruitful results and correlate effects. For example the percentage of population growth can be correlated with the increased CO2 emissions and further the rise of average temperature. The WB dataset contains data per year and per country from 1960 to 2015. The GCD dataset contains data per day/month/year and per station/city/country from 1763 to 2016. Our merging steps of the two datasets are the following:
+1. Extract data and organize data country-wise for years 1960-2015 from GCD.
+2. Compute yearly average values for data
+3. Convert .dly to csv
+4. Missing values in GCD are marked as -9999, while in WB as blank. Normalize
+5. Merge into one .csv file
+6. Filter out countries and years that contain limited data, further processing
+
 ## Next Week Goals
 
 ## References
