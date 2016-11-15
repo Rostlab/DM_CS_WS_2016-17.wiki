@@ -179,10 +179,13 @@ In most cases hostages are released, but alarmingly the second highest number of
 
 ## 1.3 - Missing values
 
-**Major Missing Data**: Events for the year 1993 not available. 
+**Major Missing Data**: Events for the year 1993 not available.
 
+Regarding the ratios of missing values in the dataset's columns, some columns had high rates of missing values (>90%). However, these high rates occurred on columns that only applied to very specific situations (e.g. 4th firearm used in the attack, outcome of hostage situation, ...)
 
 ## 1.4 - Outliers
+
+Given the nature and source of the data, the team considered that in a first appraisal there were no outliers in this dataset. However, it could be interesting to find if there are any terrorist attacks that can be considered devious from the rest of the attacks.
 
 ## 1.5 - Insights and ideas
 
