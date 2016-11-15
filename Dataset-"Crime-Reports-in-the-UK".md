@@ -19,7 +19,7 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 
 ## Weekly Progress
 
-* [[Week 01 (W46-Nov16) Crime Reports in the UK]] -- Main findings:
+* [[Week 01 (W46-Nov16) Crimes in the UK]] -- Main findings:
   * ...
   * ...
   * ... up to generally max. 3 main points
