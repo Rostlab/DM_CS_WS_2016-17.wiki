@@ -110,7 +110,7 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 5. Merge into one .csv file
 6. Filter out countries and years that contain limited data, further processing
 
-We visualized the Tmax feature of a station from Argentina (AR000877500), as well as the feature of Electricity production from the World Bank dataset for the same country to make some comparisons. Below are the two histograms. It is clear that we need to convert the daily data to yearly to make the actual comparison, but also scale the missing values.
+We visualized the Tmax feature of a station from Argentina (AR000877500), as well as the feature of Electricity production from the World Bank dataset for the same country to make some comparisons. Below are the two histograms. It is clear that we need to convert the daily data to yearly to make the actual comparison, but also scale the missing values and time frames.
 
 ![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Tmax.png?raw=true)
 
