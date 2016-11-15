@@ -23,3 +23,7 @@ etc
 #### Nutritional score by brand
 Average nutritional score of food products by different brands are fairly similar
 ![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
+
+#### Energy in kJ per 100g in food
+
+![Energy per 100g](http://i.imgur.com/M5bm2ZV.png)
