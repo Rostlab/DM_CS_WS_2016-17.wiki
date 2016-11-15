@@ -37,7 +37,7 @@ This section represents descriptive statistics about each of the tables “Crime
 
 #### Crimes (Join of Outcome and streets)
 
-[TODO: Frequency per outcome type]
+![Frequency per outcome type](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-01/images/frequency_outcome_type_image.png)
 
 ![Crime type ~ Frequency](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-01/images/crime_type_frequency.png)
 
@@ -51,7 +51,7 @@ This section represents descriptive statistics about each of the tables “Crime
 
 ![Age range ~ frequency in percent](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-01/images/s_s_age_range_frequency.png)
 
-![Gender ~ frequency in percent]()
+![Gender ~ frequency in percent](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-01/images/frequency_s%26S_gender.png)
 
 ![Self defined ethnicity ~ frequency in percent](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-01/images/self_defined_ethnicity_frequency.png)
 
