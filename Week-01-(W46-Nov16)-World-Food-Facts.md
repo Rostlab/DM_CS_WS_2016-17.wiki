@@ -18,6 +18,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Size: 267 MB
 * Attributes: 159
 * Format: csv
+* Entry-count: 106458
 
 ### 1.2.1 - Numeric Attributes
 
