@@ -21,8 +21,8 @@ London's Real Estate market is known famously for it's non-stop increasing price
 
 * [[Week 01 (W46-Nov16) London RE ]] -- Main findings:
   * We should switch from rightmove.co.uk to zoopla.co.uk as they provide an easy to use api for fetching the data
-  * ...
-  * ...
+  * Fetched the first ~10k property listings via the zoopla api and set up an sqlite DB
+  * Inspect the data (which attributes are missing or unneccesary)
 
 ## Long Description
 
