@@ -32,3 +32,10 @@ Most foods contain around 250kJ of energy per 100g, but some outliers reach arou
 
 
 [TODO: a whole bunch more visualizations of as many attributes as you can think of]
+
+# 2 - Difficulties
+
+## 2.1 Technical Difficulties
+Visualizations are created with plot.ly, which was the only virtualization tool that worked with our dataset after trying several different tools. Even so, it is still slow and prone to freezes and crashes.
+
+We also had crashing issues with R (only worked on one of our machines) and excel / Libreoffice Calc which either froze/crashed when loading the dataset or when trying to create a chart from the data.
