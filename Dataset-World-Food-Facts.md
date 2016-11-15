@@ -21,6 +21,10 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Depicting carbon footprint of the food which might help us understand about global warming.
 * And so on and so forth.
 
+## Weekly Progress
+[[Week 01 (W46 Nov16) World Food Facts]] -- Summary:
+
+
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
 
