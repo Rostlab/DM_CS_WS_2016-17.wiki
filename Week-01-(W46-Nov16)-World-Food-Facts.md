@@ -11,14 +11,17 @@ Many fields, especially relating to nutritional information like lactose per 100
 
 ### 1.1.1 - Dataset summary
 
-[TODO: just copy stuff from the dataset suggestion page here]
-
-### 1.2.1 - Numeric Attributes
+The Open Food facts is a database for food products and is for everyone to use and contribute. It contains information about origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
 
 ### 1.1.2 - Dataset description
 
-* Size
-etc
+* Size: 267 MB
+* Attributes: 159
+* Format: csv
+
+### 1.2.1 - Numeric Attributes
+
+
 
 #### Nutritional score by brand
 Average nutritional score of food products by different brands are fairly similar
