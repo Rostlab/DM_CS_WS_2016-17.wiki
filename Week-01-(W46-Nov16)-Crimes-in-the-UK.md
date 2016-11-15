@@ -47,6 +47,9 @@ This section represents descriptive statistics about each of the tables “Crime
 
 ![Countie ~ Frequency in percent](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-01/images/top_18_counties_hghest_crimerates.png)
 
+![Crimes with outcome] (https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-01/images/2016_09_drugs_robbery_violence.png)
+
+
 #### Stop and search
 
 ![Age range ~ frequency in percent](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-01/images/s_s_age_range_frequency.png)
