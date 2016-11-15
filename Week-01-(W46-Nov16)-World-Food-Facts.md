@@ -5,3 +5,10 @@ Many fields, especially relating to nutritional information like lactose per 100
 
 [TODO: Main findings, visualizations]
 
+# 1 - Weekly Work:
+
+## 1.1 - Dataset organization & description
+
+### 1.1.1 - Dataset summary
+
+[TODO: just copy stuff from the dataset suggestion page here, that's what the Terrorism Database team did]
