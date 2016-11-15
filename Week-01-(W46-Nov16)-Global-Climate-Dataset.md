@@ -22,6 +22,7 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 ## Feauture Types
 
 ### Core Feautures
+#### GCD
 * ID : _Nominal_ (station identification code)
 * YEAR : _Integer_  (year of the record)
 * MONTH : _Integer_ (month of the record)
@@ -34,6 +35,23 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 * MFLAG : _Nominal_,_Integer_ (measurement flag)
 * QFLAG : _Nominal_,_Integer_ (quality flag)
 * SFLAG : _Nominal_,_Integer_ (source flag)
+
+#### WB
+Agricultural land (sq. km) : _float_
+Forest area (sq. km) : _float_
+Electricity production from oil sources (% of total) : _ratio-scaled_
+Renewable electricity output (% of total electricity output) : _ratio-scaled_
+Electricity production from renewable sources, excluding hydroelectric (kWh) : _float_
+Electricity production from renewable sources, excluding hydroelectric (% of total) : _ratio-scaled_
+Renewable energy consumption (% of total final energy consumption) : _ratio-scaled_ : _float_
+Energy use (kg of oil equivalent) per $1,000 GDP (constant 2011 PPP) : _float_
+Electric power consumption (kWh per capita) : _float_
+Energy use (kg of oil equivalent per capita) : _float_
+CO2 emissions (kt) : _float_
+Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent) : _float_
+Annual freshwater withdrawals, total (billion cubic meters) : _float_
+Terrestrial protected areas (% of total land area) : _ratio-scaled_
+Population growth (annual %) : _ratio-scaled_
 
 Rest of the features also belong to the _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ type. We are not writing them down in this report to limit the size of the report, but we will invoke them for analysis in future work.
 
