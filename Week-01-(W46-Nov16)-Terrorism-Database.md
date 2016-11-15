@@ -1,6 +1,6 @@
 # 0 - Summary:
 During this week, the team focused on making exploratory analysis of the data.
-We used R and Python. The first one proved to be inneficient for text analysis.
+We defined a private github repository and used R and Python for the analysis. It was possible to get some analysis with R, however it proved to be time inneficient.
 Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
 The three main findings of the week are:
 - Terrorist attacks have increasing during the last years, or at least theirs report.
