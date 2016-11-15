@@ -25,7 +25,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 
 
 #### Nutritional score by brand
-Average nutritional score of food products by different brands are fairly similar
+Average nutritional score of food products by different brands are fairly similar (score published by the UK Food Standards Administration)
 ![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
 
 #### Energy in kJ per 100g in food
