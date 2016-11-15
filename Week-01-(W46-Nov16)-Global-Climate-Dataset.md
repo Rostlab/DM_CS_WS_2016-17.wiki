@@ -55,5 +55,20 @@ where CA002303986198503PRCP is the ID. First two letters, declare the country (h
 2. Flags are not important to our purposes, as they contain information about the conditions and efficiency of the measurements. They can be integers or alphabetical or blank if there are none. They need to be filtered out. An issue arises here if they are integers (ex. 0, 6, 7) as there might be conflict with the actual values of the elements and lead to faulty or noisy data.
 3. There are values of the elements for every day of the month in each record. However, there are 31 values each time, and depending on the number of days each month has, the remaining are missing. This creates an issue in data structures and corrupts the actual date representation in the visualization.
 
+## Processing
 
+For the first week to obtain a better view of our dataset we decided to analyze and visualize one of the main features, the maximum Temperature measured. Particularly we examine this feature for all the measurements of the station with ID: AGM00060425 for all the years, months, days. We are using Python for any coding and processing executed this week. The format of one of the records in the data structure is as we already mentioned above the following: 
+`'AGM00060425194302TAVG-9999     148H S   96H S-9999   -9999   -9999   -9999   -9999      93H S-9999   -9999   -9999   -9999   -9999     126H S-9999   -9999   -9999   -9999   -9999     133H S   79H S-9999   -9999   -9999   -9999     112H S  106H S-9999   -9999   -9999   \n'`
+
+Our goal is to isolate the date of each measurement and the measurement values, create a new data structure and visualize it. We executed the following steps:
+1. Extracted the years in an array [1957, 1957, 1957, 1967...]
+2. Extracted the months in an array [1, 2, 2, 3...]
+3. Estimated days of each month for any year with "calendar" library of Python and the sequence of number of days in another array [1..31]
+4. Concatenated the three arrays above and converted datatype string to datatime
+5. Extracted maximum Temperature values per day
+6. Filtered out flags with the use of regex (regular expression) 
+7. Visualized data [Figure]
+8. We observe that due to the outliers the data are not clear and do not provide actual information. Thus, we replaced the outliers (values = -9999) with nan (not a number) and revisualized. [Figure] 
+9. We now observe several missing and scattered values
+10. Finally we created an histogram with our data to estimate a possible distribution. Seems like a cosine distribution over the months, which makes sense due to the seasonal effect of temperatures.
 
