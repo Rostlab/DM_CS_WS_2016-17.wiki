@@ -59,6 +59,10 @@ The scatter plot depicts the number of deaths in various attacks. Here, the colo
 
 ![Scatter Map for the Number of Deaths](http://i.imgur.com/OIcZKoE.png)
 
+#### Heat Map as per the Number of Deaths
+The color signifies the number of deaths, deaths increases as color changes from Yellow --> Blue --> Red.
+
+![Heat Map as per the Number of Deaths](http://i.imgur.com/yDGga3o.png) 
 
 ### 1.2.3 - Text Attributes
 For the text attributes, wordclouds were generated. We have several variables analysed.
