@@ -85,7 +85,7 @@ The most interesting findings are presented:
 ![Motive](http://i.imgur.com/XNXf19Z.png)
 
 #### weapdetail - Weapon detail
-![Weapon](http://i.imgur.com/DWBvJyT.png)
+![Weapon](http://i.imgur.com/tk9tjer.png)
 
 #### target2 - target of the attack 2 
 ![target2](http://i.imgur.com/rNE4cfQ.png)
@@ -127,11 +127,11 @@ This field is used to capture additional relevant details about the attack.
 
 #### Type of Attack
 Bombing/Explosion are most frequent, followed by 'Armed Assault' 'Assassination'.
-![Attack Types](http://i.imgur.com/LiG5piY.png)
+![Attack Types](http://i.imgur.com/ctSmGla.png)
 
 #### Target of Attack
 Private Citizens and Property are most common targets. Military, Police and Governments are targeted frequently too.
-![Attack Targets](http://i.imgur.com/oCB458m.png)
+![Attack Targets](http://i.imgur.com/KMwyY5i.png)
 
 #### Is the attack part of a set of events
 ![Is Multiple](http://i.imgur.com/2oF7q1V.png)
@@ -146,7 +146,7 @@ Maybe we can predict in whether the attacker will commit suicide.
 
 #### Group responsible
 Groups responsible for most terrorism events. Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant.
-![Group Responsible](http://i.imgur.com/PZ32DDe.png)
+![Group Responsible](http://i.imgur.com/Ee3DN3a.png)
 
 #### Value of Property damaged
 Most events caused less $1 million worth of damage.
