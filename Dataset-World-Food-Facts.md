@@ -23,6 +23,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 
 ## Weekly Progress
 [[Week 01 (W46 Nov16) World Food Facts]] -- Summary:
+* Maximum number of foof entires from France.
 
 
 ## Long Description
