@@ -3,7 +3,7 @@ During this week, the team focused on making exploratory analysis of the data.
 Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
 The three main findings of the week are:
 - Terrorist attacks have increasing during the last years, or at least theirs report.
-- Terrorist attacks occurred in the middle-east region.
+- A huge number of Terrorist attacks occurred in the middle-east region.
 - Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant. 
 
 # 1 - Weekly work
