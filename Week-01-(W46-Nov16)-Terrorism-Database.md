@@ -1,6 +1,6 @@
 # 0 - Summary:
 During this week, the team focused on making exploratory analysis of the data.
-Frequencies, plots, wordclouds were computed allowing us to make brainstorming.
+Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
 The three main findings of the week are:
 
 
