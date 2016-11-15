@@ -107,7 +107,7 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 5. Merge into one .csv file
 6. Filter out countries and years that contain limited data, further processing
 
-![fig4]( DataMining/bar_Year_Electricity production from coal sources (% of total) (1).png )
+![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Tmax.png?raw=true)
 
 ## Next Week Goals
 * Concatenate data structures for GCD dataset
