@@ -27,7 +27,11 @@ N-gram models can be used for various tasks such as spelling correction, text re
 
 ## Weekly Progress
 [[Week 1 W45 46 9.11 16.11   Google's N Grams]] -- Summary:
-...
+* Shakespeare Plays dataset is proposed for text analysis based on Google N-Grams
+* This project will focus on British uni- and bi-grams
+* Uni-grams were extracted from Shakespeare Plays dataset
+* As first test subset uni-grams starting from letter t were explored
+* Visualisations for Google N-Grams and Shakespeare Plays datasets were constructed
 
 ## Long Description
 
