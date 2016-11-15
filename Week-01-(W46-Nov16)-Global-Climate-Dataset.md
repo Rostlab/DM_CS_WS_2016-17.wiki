@@ -113,6 +113,7 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 * Solve issues, figure out better structures to organize and condense the large amount of data
 * Cut down the big number of missing values. Remove data that corrupt the image/distribution of our data
 * Explore and visualize more features of datasets
+* Explore the option of filling in missing meteorological elements for locations and dates
 * Visualize the WB dataset
 * Attempt the merging of our datasets
 
