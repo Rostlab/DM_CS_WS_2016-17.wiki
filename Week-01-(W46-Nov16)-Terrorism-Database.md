@@ -88,7 +88,7 @@ The most interesting findings are presented:
 #### target2 - target of the attack 2 
 ![target2](http://i.imgur.com/rNE4cfQ.png)
 
-#### target3 - target of the attack 2
+#### target3 - target of the attack 3
 ![target3](http://i.imgur.com/35ADLh5.png)
 
 Some other wordclouds also computed:
