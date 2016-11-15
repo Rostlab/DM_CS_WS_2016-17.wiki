@@ -20,9 +20,9 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 ## Weekly Progress
 
 * [[Week 01 (W46-Nov16) Crimes in the UK]] -- Main findings:
-  * ...
-  * ...
-  * ... up to generally max. 3 main points
+  * Anti social behaviour is the dominant crime type in the UK since 2010. Males get stopped and searched 11 times as often as females
+  * Stored the raw data into database using a python script. Joined the “Streets” and “Outcomes” tables in database
+  * Discovered opportunities for data enrichment: i) aggregated neighborhood statistics using LSOAs and ii) integration of Points of interests (POI) within a specific range of crimes
 
 ## Prediction Goals
 
