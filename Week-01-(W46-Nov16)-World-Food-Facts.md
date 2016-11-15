@@ -1,7 +1,7 @@
 # 0 - Summary:
 We looked for additional related datasets but only found a smaller version of the same [dataset from Kaggle](https://www.kaggle.com/openfoodfacts/world-food-facts), which is cleaner but contains fewer entries. We tried to parse the original dataset (in csv format) using python, which is almost working correctly and used R to parse the dataset successfully.
 
-Many fields, especially relating to nutritional information like lactose per 100g, are empty for a lot of entries.
+Many fields, especially relating to nutritional information like lactose per 100g, are empty for a lot of entries. 
 
 [TODO: Main findings, visualizations]
 
@@ -52,4 +52,14 @@ That being said, we're confident that we can find interesting results regardless
 
 #### Related Variables:
 * match sugar / salt / energy content with country or brand
-* 
+* match sugar / salt / energy / allergens content with creation date (assuming that recent data - on average - describes more recent food)
+
+#### Clustering:
+* Cluster foods around nutritional data
+* Cluster brands around nutritional data of their foods
+
+#### Possible Prediction Tasks:
+* Predict nutritional values of next food product by a brand
+
+#### Other:
+* Classify food as candy and other types based on nutritional (and possibly brand) information
