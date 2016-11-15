@@ -221,8 +221,7 @@ In most cases hostages are released, but alarmingly the second highest number of
 - See if the add-notes has information
 
 ## 1.6 - Weekly Presentation
-
-insert link here
+https://docs.google.com/presentation/d/1YviUKBVqz9ZyOOUvwOo_tt849YPutcf-zzXf4hELgaE/edit?usp=sharing
 
 
 
