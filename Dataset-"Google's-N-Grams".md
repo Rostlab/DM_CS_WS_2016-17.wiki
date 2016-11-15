@@ -26,7 +26,7 @@ N-gram models can be used for various tasks such as spelling correction, text re
 
 
 ## Weekly Progress
-
+[[Week 1 W45 46 9.11 16.11   Google's N Grams]] -- Summary:
 ...
 
 ## Long Description
