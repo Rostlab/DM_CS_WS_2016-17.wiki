@@ -117,6 +117,10 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 * Visualize the WB dataset
 * Attempt the merging of our datasets
 
+## Presentation Link
+
+[https://drive.google.com/open?id=1Jq2txTMBjMQblsXBrESbbv682Zdhsj8M0yRUB3EuySg](https://drive.google.com/open?id=1Jq2txTMBjMQblsXBrESbbv682Zdhsj8M0yRUB3EuySg)
+
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
 of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric 
