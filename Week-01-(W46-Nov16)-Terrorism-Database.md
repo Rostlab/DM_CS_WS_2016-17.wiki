@@ -200,7 +200,7 @@ Given the nature and source of the data, the team considered that in a first app
 #### Related Variables:
 - Match countries with types of attacks
 - Match countries with weapons
-- Target with motive, target with type
+- Target with motive, target with type of attack
 
 #### Clustering:
 - Cluster countries based on their attack and its characteristics
