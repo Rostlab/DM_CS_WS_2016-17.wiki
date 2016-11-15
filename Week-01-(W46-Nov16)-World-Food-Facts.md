@@ -26,10 +26,13 @@ The Open Food facts is a database for food products and is for everyone to use a
 Average nutritional score of food products by different brands are fairly similar (score published by the UK Food Standards Administration)
 ![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
 
+#### Nutritional score by country
+The most as well as the least nutritious item are both from France. More items in the dataset are from France than any other country
+![Nutritional score by country](http://i.imgur.com/PhoVOi4.png)
+
 #### Energy in kJ per 100g in food
 Most foods contain around 250kJ of energy per 100g, but some outliers reach around 4000kJ
 ![Energy per 100g](http://i.imgur.com/M5bm2ZV.png)
-
 
 [TODO: a whole bunch more visualizations of as many attributes as you can think of]
 
