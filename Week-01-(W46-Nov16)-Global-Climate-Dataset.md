@@ -35,7 +35,7 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 * QFLAG : _Nominal_,_Integer_ (quality flag)
 * SFLAG : _Nominal_,_Integer_ (source flag)
 
-Rest of the features also belong to the _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ type. We are not writing them for now due to space restrictions, but might invoke them for analysis-shake in future work.
+Rest of the features also belong to the _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ type. We are not writing them down in this report to limit the size of the report, but we will invoke them for analysis in future work.
 
 ## Data Structure and Collection
 Our dataset consists of many .dly files. Each .dly file contains data for one station. The name of the file corresponds to a station's identification code.  For example, "USC00026481.dly" contains the data for the station with the identification code USC00026481.
