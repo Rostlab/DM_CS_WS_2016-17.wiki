@@ -62,8 +62,11 @@ For the first week to obtain a better view of our dataset we decided to analyze 
 
 Our goal is to isolate the date of each measurement and the measurement values, create a new data structure and visualize it. We executed the following steps:
 1. Extracted the years in an array [1957, 1957, 1957, 1967...]
+
 2. Extracted the months in an array [1, 2, 2, 3...]
+
 3. Estimated days of each month for any year with "calendar" library of Python and the sequence of number of days in another array [1..31]
+
 4. Concatenated the three arrays above and converted datatype string to datatime
 5. Extracted maximum Temperature values per day
 6. Filtered out flags with the use of regex (regular expression) 
