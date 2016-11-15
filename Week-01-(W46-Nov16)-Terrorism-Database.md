@@ -52,7 +52,7 @@ There have been more incidents of terror in the Middle East and North Africa tha
 
 #### Nationality of targets
 Iraq, Pakistan, India and Afghanistan again have high numbers.
-![Number of Events per country (TOP 20)](http://i.imgur.com/jLdUv4e.png)
+![Number of Events per country (TOP 20)](http://i.imgur.com/UvqCSuA.png)
 
 #### Scatter Map for the Number of Incidents
 The scatter plot on the world map depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afghanistan** are the most affected.  
