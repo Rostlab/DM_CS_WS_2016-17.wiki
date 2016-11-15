@@ -111,7 +111,7 @@ We visualized the Tmax feature of a station from Argentina (AR000877500), as wel
 
 ![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Tmax.png?raw=true)
 
-![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Tmax.png?raw=true)
+![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Electricity_production_from_coalsources.png?raw=true)
 
 ## Next Week Goals
 * Concatenate data structures for GCD dataset
