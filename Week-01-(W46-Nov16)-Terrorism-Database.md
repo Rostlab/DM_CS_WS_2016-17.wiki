@@ -2,7 +2,7 @@
 During this week, the team focused on making exploratory analysis of the data.
 Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
 The three main findings of the week are:
-
+- Terrorist attacks have increasing during the last years, or at least theirs report.
 
 # 1 - Weekly work
 ## 1.1 - Dataset organization & description
