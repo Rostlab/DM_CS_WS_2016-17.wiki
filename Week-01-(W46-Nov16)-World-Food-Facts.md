@@ -12,3 +12,14 @@ Many fields, especially relating to nutritional information like lactose per 100
 ### 1.1.1 - Dataset summary
 
 [TODO: just copy stuff from the dataset suggestion page here, that's what the Terrorism Database team did]
+
+### 1.2.1 - Numeric Attributes
+
+### 1.1.2 - Dataset description
+
+* Size
+etc
+
+#### Nutritional score by brand
+
+![Nutritional score by brand](http://imgur.com/a/w5Pjy)
