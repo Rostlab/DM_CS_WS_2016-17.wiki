@@ -95,7 +95,7 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 * Create functions to manipulate dataset and extract easily
 * Solve issues, figure out better structures to organize and condense the large amount of data
 * Cut down the big number of missing values. Remove data that corrupt the image/distribution of our data
-* Explore and visualize more features at the same time
+* Explore and visualize more features of datasets
 * Visualize the WB dataset
 * Attempt the merging of our datasets
 
