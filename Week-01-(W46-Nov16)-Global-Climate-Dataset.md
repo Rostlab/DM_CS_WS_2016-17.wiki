@@ -22,7 +22,7 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 ## Feauture Types
 
 ### Core Feautures
-#### GCD
+#### _GCD Dataset_
 * ID : _Nominal_ (station identification code)
 * YEAR : _Integer_  (year of the record)
 * MONTH : _Integer_ (month of the record)
@@ -36,7 +36,7 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 * QFLAG : _Nominal_,_Integer_ (quality flag)
 * SFLAG : _Nominal_,_Integer_ (source flag)
 
-#### WB
+#### _WB Dataset_
 Agricultural land (sq. km) : _float_
 Forest area (sq. km) : _float_
 Electricity production from oil sources (% of total) : _ratio-scaled_
