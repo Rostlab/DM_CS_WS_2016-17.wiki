@@ -47,8 +47,13 @@ Additionally, we decided to create a script to directly download the desired dat
 The format of a typical entry looks like the following: 
 `‘X1': 'CA002303986198503PRCP   90  C    0  C    0  C    0  C    4  C    0  C    2  C    8  C    0  C   80  C    0  C    0  C    0  C    0  C    0  C   12  C  122  C  186  C    0  C    0  C    0T C    0  C    0  C   57  C   13  C    0  C    0  C    0  C    0  C   26  C    0  C'`
 
-where CA002303986198503PRCP is the ID. First two letters, declare the country (here Canada), next 11 characters contain the station-specific ID, next 4 the year of the record, next 2 the month of the record and finally last 4 characters describes the element measured. These records repeat for all the available features and all the available dates that measurements were taken. The rest of the columns contain values and flags. Each entry has the format VVVVF1F2F3, a sequence of 4 numbers followed by the 3 different flags (optional).
+where CA002303986198503PRCP is the ID. First two letters, declare the country (here Canada), next 11 characters contain the station-specific ID, next 4 the year of the record, next 2 the month of the record and finally last 4 characters describes the element measured. These records repeat for all the available features and for 31 days for each (!) wether measurements were taken or not. The rest of the columns contain values and flags. Each entry has the format VVVVF1F2F3, a sequence of 4 numbers followed by the 3 different flags (optional).
 
 ## Instance Related Issues
+
+1. There are missing values for many days and there are missing values for meteorological elements. The missing values are marked with -9999. There are obvious outliers for our data.
+2. Flags are not important to our purposes, as they contain information about the conditions and efficiency of the measurements. They can be integers or alphabetical or blank if there are none. They need to be filtered out. An issue arises here if they are integers (ex. 0, 6, 7) as there might be conflict with the actual values of the elements and lead to faulty or noisy data.
+3. There are values of the elements for every day of the month in each record. However, there are 31 values each time, and depending on the number of days each month has, the remaining are missing. This creates an issue in data structures and corrupts the actual date representation in the visualization.
+
 
 
