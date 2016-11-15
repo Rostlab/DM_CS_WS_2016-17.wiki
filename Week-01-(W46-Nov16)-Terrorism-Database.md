@@ -45,7 +45,7 @@ Iraq has more incidents of terror than other countries. Pakistan, India and Afgh
 ![Number of Events per country (TOP 20)](http://i.imgur.com/EagTiWK.png)
 #### Region of the attack
 There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
-![Number of Events per region](http://i.imgur.com/eqi0nGl.png)
+![Number of Events per region](http://i.imgur.com/Bs62IQg.png)
 #### Nationality of targets
 Iraq, Pakistan, India and Afghanistan again have high numbers.
 ![Number of Events per country (TOP 20)](http://i.imgur.com/jWbhTct.png)
