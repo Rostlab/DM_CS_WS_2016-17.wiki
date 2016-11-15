@@ -75,7 +75,7 @@ where CA002303986198503PRCP is the ID. First two letters, declare the country (h
 
 ## Processing
 
-For the first week to obtain a better view of our dataset we decided to analyze and visualize one of the main features, the maximum Temperature measured. Particularly we examine this feature for all the measurements of the station with ID: AGM00060425 for all the years, months, days. We are using Python for any coding and processing executed this week. The format of one of the records in the data structure is as we already mentioned above the following: 
+For the first week to obtain a better view of our dataset we decided to analyze and visualize one of the main features, the maximum Temperature measured. Particularly we examine this feature for all the measurements of the station with ID: AGM00060425 for all the years, months, days. The location of that workstation is Algeria according to the three first letters of the ID ("AGM"). We are using Python for any coding and processing executed this week. The format of one of the records in the data structure is as we already mentioned above the following: 
 `'AGM00060425194302TAVG-9999     148H S   96H S-9999   -9999   -9999   -9999   -9999      93H S-9999   -9999   -9999   -9999   -9999     126H S-9999   -9999   -9999   -9999   -9999     133H S   79H S-9999   -9999   -9999   -9999     112H S  106H S-9999   -9999   -9999   \n'`
 
 Our goal is to isolate the date of each measurement and the measurement values, create a new data structure and visualize it. We executed the following steps:
