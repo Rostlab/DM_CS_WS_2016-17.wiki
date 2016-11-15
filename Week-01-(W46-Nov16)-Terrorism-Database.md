@@ -82,13 +82,13 @@ The most interesting findings are presented:
 #### Motive for the attack
 ![Motive](http://i.imgur.com/XNXf19Z.png)
 
-#### Weapon detail
+#### weapdetail - Weapon detail
 ![Weapon](http://i.imgur.com/DWBvJyT.png)
 
-#### target2 
+#### target2 - target of the attack 2 
 ![target2](http://i.imgur.com/rNE4cfQ.png)
 
-#### target3
+#### target3 - target of the attack 2
 ![target3](http://i.imgur.com/35ADLh5.png)
 
 Some other wordclouds also computed:
@@ -96,28 +96,29 @@ Some other wordclouds also computed:
 #### Alternative text for describing the attack
 ![Alternative text](http://i.imgur.com/ocU0FT9.png)
 
-#### Prop comment
+#### propcomment - Property Damage Comments
 ![Prop comment](http://i.imgur.com/siWUDQj.png)
 
 #### Ransom note 
 ![Ransom note](http://i.imgur.com/wepBfkX.png)
 
-#### Additional notes
+#### addnotes - Additional notes
+This field is used to capture additional relevant details about the attack.
 ![Additional notes](http://i.imgur.com/8Jp93vN.png)
 
-#### Scite1
+#### Scite1 - First Source Citation
 ![Scite1](http://i.imgur.com/L2TwRZm.png)
 
-#### Scite2
+#### Scite2 - Second Source Citation
 ![Scite2](http://i.imgur.com/zqZAeVF.png)
 
-#### Scite3
+#### Scite3 - Third Source Citation
 ![Scite3](http://i.imgur.com/apQbMpm.png)
 
-#### corp2 
+#### corp2 - Name of Second Entity
 ![corp2 ](http://i.imgur.com/OkqnmPL.png)
 
-#### corp3 
+#### corp3 - Name of Third Entity
 ![corp3](http://i.imgur.com/rBqYcjg.png)
 
 ### 1.2.3 - Attack Descriptives
