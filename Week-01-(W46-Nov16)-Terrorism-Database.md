@@ -1,5 +1,6 @@
 # 0 - Summary:
 During this week, the team focused on making exploratory analysis of the data.
+We used R and Python. The first one proved to be inneficient for text analysis.
 Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
 The three main findings of the week are:
 - Terrorist attacks have increasing during the last years, or at least theirs report.
@@ -179,9 +180,6 @@ Dynamite/Explosives and Firearms are most preferred.
 #### Outcome of Hostage/Kidnapping situations
 In most cases hostages are released, but alarmingly the second highest number of cases the hostages are killed.
 ![Outcome of hostage scenario](http://i.imgur.com/oPzRjmC.png)
-
-
-
 
 ## 1.3 - Missing values
 
