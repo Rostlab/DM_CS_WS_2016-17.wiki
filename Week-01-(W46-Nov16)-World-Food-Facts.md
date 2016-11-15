@@ -42,7 +42,7 @@ food[is.na(food)] <- "N/A"`
 ![Replace NA values](http://i.imgur.com/T86yW5G.png)
 
 * The Dataset after replacement:
-[Dataset after replacement](http://i.imgur.com/XAyoloD.png)
+![Dataset after replacement](http://i.imgur.com/XAyoloD.png)
 
 ## 1.2 - Visualizations
 
