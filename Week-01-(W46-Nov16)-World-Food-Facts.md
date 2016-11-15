@@ -1,5 +1,5 @@
 # 0 - Summary:
-We looked for additional related datasets but only found a smaller version of the same dataset from Kaggle [TODO: is this true? Put link to Kaggle dataset here], which is cleaner but contains fewer entries. We tried to parse the original dataset (in csv format) using python, which is almost working correctly and used R to parse the dataset successfully.
+We looked for additional related datasets but only found a smaller version of the same [dataset from Kaggle](https://www.kaggle.com/openfoodfacts/world-food-facts), which is cleaner but contains fewer entries. We tried to parse the original dataset (in csv format) using python, which is almost working correctly and used R to parse the dataset successfully.
 
 Many fields, especially relating to nutritional information like lactose per 100g, are empty for a lot of entries.
 
@@ -47,3 +47,9 @@ We also had crashing issues with R (only worked on one of our machines) and exce
 Key nutritional information is missing for many entries. Since nutritional information is among the most interesting attributes for food we may need to find additional sources of data for optimal results. 
 
 That being said, we're confident that we can find interesting results regardless of whether we can locate additional information as we have a decent amount of complete data. 
+
+# 3 - Ideas
+
+#### Related Variables:
+* match sugar / salt / energy content with country or brand
+* 
