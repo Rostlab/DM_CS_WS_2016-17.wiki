@@ -24,6 +24,9 @@ The Open Food facts is a database for food products and is for everyone to use a
 ## Weekly Progress
 [[Week 01 (W46 Nov16) World Food Facts]] -- Summary:
 * Maximum number of food entries are from France.
+* Outliers are present in different attributes , for. e.g `Carbohydrates per 100g` is more than 100.
+* Duplicate or redundant values present for attributes like `Countries`.
+* Some attributes are filled with values `to be completed` which needs to be investigated.
 
 
 ## Long Description
