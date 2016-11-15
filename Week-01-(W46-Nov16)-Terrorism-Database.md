@@ -147,6 +147,11 @@ Groups responsible for most terrorism events. Taliban, Shining Path (SL), Farabu
 Most events caused less $1 million worth of damage.
 ![Damage caused](http://i.imgur.com/tco2ZGH.png)
 
+1 = Catastrophic (likely > $1 billion)
+2 = Major (likely > $1 million but < $1 billion)
+3 = Minor (likely < $1 million)
+4 = Unknown
+
 #### Number of Attackers
 ![Number of attackers](http://i.imgur.com/MaIP0Bt.png)
 
@@ -181,7 +186,8 @@ In most cases hostages are released, but alarmingly the second highest number of
 
 **Major Missing Data**: Events for the year 1993 not available.
 
-Regarding the ratios of missing values in the dataset's columns, some columns had high rates of missing values (>90%). However, these high rates occurred on columns that only applied to very specific situations (e.g. 4th firearm used in the attack, outcome of hostage situation, ...)
+Regarding the ratios of missing values in the dataset's columns, some columns had high rates of missing values (>90%). However, these high rates occurred on columns that only applied to very specific situations (e.g. 4th firearm used in the attack, outcome of hostage situation).
+This points out that some data needs to be merged for the analysis.
 
 ## 1.4 - Outliers
 
