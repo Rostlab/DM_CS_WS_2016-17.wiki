@@ -11,7 +11,7 @@ Many fields, especially relating to nutritional information like lactose per 100
 
 ### 1.1.1 - Dataset summary
 
-[TODO: just copy stuff from the dataset suggestion page here, that's what the Terrorism Database team did]
+[TODO: just copy stuff from the dataset suggestion page here]
 
 ### 1.2.1 - Numeric Attributes
 
