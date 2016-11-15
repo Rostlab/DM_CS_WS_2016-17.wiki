@@ -21,5 +21,5 @@ Many fields, especially relating to nutritional information like lactose per 100
 etc
 
 #### Nutritional score by brand
-
-![Nutritional score by brand](http://imgur.com/a/w5Pjy)
+Average nutritional score of food products by different brands are fairly similar
+![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
