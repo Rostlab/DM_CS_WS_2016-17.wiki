@@ -44,7 +44,7 @@ December is the most peaceful month of the year. Numbers are less than February.
 
 #### Country of the attack
 Iraq has more incidents of terror than other countries. Pakistan, India and Afghanistan complete the top 4.
-![Number of Events per country (TOP 20)](http://i.imgur.com/EagTiWK.png)
+![Number of Events per country (TOP 20)](http://i.imgur.com/UvqCSuA.png)
 #### Region of the attack
 There have been more incidents of terror in the Middle East and North Africa than in the Indian Subcontinent.
 
@@ -52,7 +52,7 @@ There have been more incidents of terror in the Middle East and North Africa tha
 
 #### Nationality of targets
 Iraq, Pakistan, India and Afghanistan again have high numbers.
-![Number of Events per country (TOP 20)](http://i.imgur.com/jWbhTct.png)
+![Number of Events per country (TOP 20)](http://i.imgur.com/jLdUv4e.png)
 
 #### Scatter Map for the Number of Incidents
 The scatter plot on the world map depicts the number of incidents that occurred since 1970. Clearly, as can be seen from the map, **Iraq, India, Pakistan, and Afghanistan** are the most affected.  
