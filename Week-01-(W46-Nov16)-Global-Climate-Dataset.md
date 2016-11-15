@@ -91,8 +91,11 @@ Our goal is to isolate the date of each measurement and the measurement values, 
 8. We observe that due to the outliers the data are not clear and do not provide actual information. Thus, we replaced the outliers (values = -9999) with nan (not a number) and re-visualized. [Figure 2] 
 ![fig2](https://cloud.githubusercontent.com/assets/12871623/20299365/f4d2a3a0-ab1a-11e6-9fbb-1efb1b423b58.png)
 9. We now observe several missing and scattered values, as well as a clustering of Tmax values around 100 and 450, which translates to between 10 and 45 degrees Celsius. This makes sense physically as the workstation is located in Algeria, which is known for its higher temperatures.
-10. Finally we created an histogram with our data to estimate a possible distribution. [Figure 3] Seems like a cosine distribution over the months, which makes sense due to the seasonal effect of temperatures, with exception some high maximums.
+10. Finally we created an histogram with our data to estimate a possible distribution. [Figure 3] Seems like a cosine distribution over the months, which makes sense due to the seasonal effect of temperatures, with exception some high maximums. 
 ![fig3](https://github.com/magiob/DataMining/blob/master/fig3.png)
+
+11. A different diagram of a different dataset (AR000877500) for 2 years interval shows better the cosine distribution of the feature.
+![fig6](https://github.com/magiob/DataMining/blob/master/boxwhisker_Year_Tmax.png?raw=true)
 
 ## Analysis of our approach
 We had some issues at first with the large amount of data (~29 GB), particularly with the .dly formats and how to process them. We decided to merge them into one .dly file for future use. At the same time, we created a function to connect to the dataset server through ftp and download directly single .dly files and process them. However the files contain rows of data in an unstructured data format. Thus we had to process each entry based on characters column-wise, and split the important features then place them into an array. So we created an array of features, which contains the data of a whole month (actually 31 values independent of the days each month has). Eventually we had an array of those arrays that contained all element values for all days/months/years. This array describes all the measurements of a particular station. At the same time we removed the literal flags that were included in the measurements. However, there are flags with integers, which we neglected. This could likely cause faulty values in our data and diagrams. We converted the dates into the datetime datatype of python in order to be able to process it better for our plots. At the same time, we made use of the python calendar library to find out the days of each month and delete the empty cells according to the difference from 31, when necessary. This made our dataset more realistic and plotting against datetime possible. This week we realized that we will have challenges in visualizing the large amount of data in a way that actual information can be derived. Filtering, removing some parts of dataset and selective data mining might be necessary to obtain more clear observations and results. Otherwise visualizing thousands of data is tough.
@@ -107,7 +110,7 @@ Our complementary dataset of World Bank (WB) contains a combination of _Integer_
 5. Merge into one .csv file
 6. Filter out countries and years that contain limited data, further processing
 
-We visualized the Tmax feature of a station from Argentina (AR000877500), as well as the feature of Electricity production from the World Bank dataset for the same country to make some comparisons. Below are the two histograms.
+We visualized the Tmax feature of a station from Argentina (AR000877500), as well as the feature of Electricity production from the World Bank dataset for the same country to make some comparisons. Below are the two histograms. It is clear that we need to convert the daily data to yearly to make the actual comparison, but also scale the missing values.
 
 ![fig4](https://github.com/magiob/DataMining/blob/master/bar_Year_Tmax.png?raw=true)
 
