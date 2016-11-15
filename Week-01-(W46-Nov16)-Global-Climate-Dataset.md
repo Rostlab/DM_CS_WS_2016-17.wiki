@@ -82,6 +82,7 @@ things to improve
 
 ## Datasets Merging
 Our complementary dataset of World Bank (WB) contains a combination of _Integer_, _Nominal_, _interval-scaled_ and _ratio-scaled_ types of features. It contains useful information about the environment, pollution and emissions statistics, population statistics etc which can be combined with our climate data to derive fruitful results and correlate effects. For example the percentage of population growth can be correlated with the increased CO2 emissions and further the rise of average temperature. The WB dataset contains data per year and per country from 1960 to 2015. The GCD dataset contains data per day/month/year and per station/city/country from 1763 to 2016. Our merging steps of the two datasets are the following:
+
 1. Extract data and organize data country-wise for years 1960-2015 from GCD.
 
 2. Compute yearly average values for data
