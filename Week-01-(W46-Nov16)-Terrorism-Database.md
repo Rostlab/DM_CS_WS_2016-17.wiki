@@ -232,7 +232,7 @@ Given the nature and source of the data, the team considered that in a first app
 - See if the add-notes has information
 
 ## 1.6 - Weekly Presentation
-https://docs.google.com/presentation/d/1YviUKBVqz9ZyOOUvwOo_tt849YPutcf-zzXf4hELgaE/edit?usp=sharing
+https://docs.google.com/presentation/d/1XM7Byvb_pBvdXQxRDtKeBdcpYTeBTto2OkslM8JNZP4/edit?usp=sharing
 
 
 
