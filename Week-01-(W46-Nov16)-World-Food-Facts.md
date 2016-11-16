@@ -48,6 +48,10 @@ food[is.na(food)] <- "N/A"`
 Average nutritional score of food products by different brands are fairly similar (score published by the UK Food Standards Administration)
 ![Nutritional score by brand](http://i.imgur.com/vaIVeC1.png)
 
+#### Countries that the food items are from
+
+![Country Wordcloud](http://i.imgur.com/VBTJPCq.png)
+
 #### Nutritional score by country
 The most as well as the least nutritious item are both from France. More items in the dataset are from France than any other country. Country information is more sparse than brand information. This is likely due to the fact that it is often hard to tell which country a food item is from.
 ![Nutritional score by country](http://i.imgur.com/PhoVOi4.png)
