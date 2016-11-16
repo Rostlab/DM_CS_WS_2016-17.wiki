@@ -104,7 +104,7 @@ We used the data visualization tool named Qlik Sense for plotting the geo data o
 * Data cleansing and preparation
 * Join “Crimes” and “Stop and search” datasets by aggregating information about the nearest “Stop and search” tuples located within a given range in km (not specified yet) from the respective crime
 * Write the python script for finding the nearest Stop&Search tuples
-* Further investigation of the possibility of including Neighborhood statistics using LOAs in the final table
+* Further investigation of the possibility of including Neighborhood statistics using LSOAs in the final table
 * Further investigation of the possibility of including Points of Interest (POI) information in the final table 
 
 ## Sources
