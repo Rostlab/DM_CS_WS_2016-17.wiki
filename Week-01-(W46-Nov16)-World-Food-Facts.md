@@ -62,7 +62,7 @@ Most foods contain around 250kJ of energy per 100g, but some outliers reach arou
 
 #### Food entries distribution by country
 Most of the food entries are from France which is depicted in the word cloud.
-[![food.png](http://i.imgur.com/VBTJPCq.png)
+![food.png](http://i.imgur.com/VBTJPCq.png)
 
 # 2 - Difficulties
 
