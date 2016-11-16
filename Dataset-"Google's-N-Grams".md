@@ -3,7 +3,6 @@
   0. Imke Helene Drave @ImkeHelene
   0. Bibigul Shektybaeva @brosequartz
   0. Ishaan Raj @ishaanraj
-  0. Muhammad Asad @muhammadasad1
 * Votes: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
 1. **❗Please all teammates write your username handles**
