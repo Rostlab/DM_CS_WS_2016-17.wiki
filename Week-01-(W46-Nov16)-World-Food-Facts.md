@@ -69,7 +69,7 @@ Most foods contain around 250kJ of energy per 100g, but some outliers reach arou
 ## 2.1 Technical Difficulties
 Visualizations are created with plot.ly and Metabase. Since the original dataset, we worked on smaller dataset to accelerate our process for visulization.
 
-We used R for visualizing the original datasets. After intial hiccups such as frozen screen and slow system response we were able to manage visualizations like world cloud, histograms.
+We used R for visualizing the original datasets. After intial hiccups such as frozen screen and slow system response we were able to manage visualizations like word clouds, bar-chart and scatter plots.
 
 ## 2.2 Difficulties with the Data
 Key nutritional information is missing for many entries. Since nutritional information is among the most interesting attributes for food we may need to find additional sources of data for optimal results. 
