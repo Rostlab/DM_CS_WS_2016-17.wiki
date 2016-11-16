@@ -69,7 +69,7 @@ Most of the food entries are from France which is depicted in the Donut Chart. D
 ## 2.1 Technical Difficulties
 Visualizations are created with plot.ly, which was the only virtualization tool that worked with our dataset after trying several different tools. Even so, it is still slow and prone to freezes and crashes.
 
-We also had crashing issues with R (only worked on one of our machines) and excel / Libreoffice Calc which either froze/crashed when loading the dataset or when trying to create a chart from the data.
+We also had crashing issues with R (only worked on two of our machines) and excel / Libreoffice Calc which either froze/crashed when loading the dataset or when trying to create a chart from the data.
 
 ## 2.2 Difficulties with the Data
 Key nutritional information is missing for many entries. Since nutritional information is among the most interesting attributes for food we may need to find additional sources of data for optimal results. 
