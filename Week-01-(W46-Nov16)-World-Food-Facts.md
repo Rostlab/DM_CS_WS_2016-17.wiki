@@ -60,7 +60,7 @@ Most foods contain around 250kJ of energy per 100g, but some outliers reach arou
 
 #### Food entries distribution by country
 Most of the food entries are from France which is depicted in the Donut Chart. Due to some missing values, there are blank legends present.
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/CMxyZ"><a href="//imgur.com/CMxyZ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Food Distribution](http://imgur.com/a/CMxyZ.png)
 
 # 2 - Difficulties
 
