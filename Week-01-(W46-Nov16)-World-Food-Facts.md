@@ -94,3 +94,5 @@ That being said, we're confident that we can find interesting results regardless
 
 # 3 - Resources
 * This week's presentation can be found [here](http://prezi.com/gx5njo9sk6ru/?utm_campaign=share&utm_medium=copy)
+* Other dataset that can be investigated :
+    1. [United States Department of Agriculture](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR25/dnload/sr25abxl.zip)
