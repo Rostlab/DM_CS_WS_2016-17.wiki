@@ -27,7 +27,8 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Outliers are present in different attributes , for. e.g `Carbohydrates per 100g` is more than 100.
 * Duplicate or redundant values present for attributes like `Countries`.
 * Some attributes are filled with values `to be completed` which needs to be investigated.
-
+* Other datasets required for verification and overcoming missing values.
+* Out of 16 million data cells, more than 10 million cells are missing.
 
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
