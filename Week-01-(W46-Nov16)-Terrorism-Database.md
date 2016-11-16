@@ -234,6 +234,17 @@ Given the nature and source of the data, the team considered that in a first app
 ## 1.6 - Weekly Presentation
 https://docs.google.com/presentation/d/1XM7Byvb_pBvdXQxRDtKeBdcpYTeBTto2OkslM8JNZP4/edit?usp=sharing
 
+## 1.7 - Perceived Feedback
+- In the analysis of the text features it is important to consider the length of the the text (for example compute the Average and Standard deviation of the text fields)
+
+- Relate the occurrence of attacks with a list of historic facts (is there any database with the most important political/belic incidents?)
+
+- In the maps check on other variables:
+    - add different colors to distinguish between attacks in different decades
+    - with different weapons
+    - with different groups
+
+- In the goals of prediction we can also consider the time and space of a new attack.
 
 
 
