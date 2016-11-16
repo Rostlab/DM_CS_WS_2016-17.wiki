@@ -1,9 +1,7 @@
 # 0 - Summary
-We looked for additional related datasets but only found a smaller version of the same [dataset from Kaggle](https://www.kaggle.com/openfoodfacts/world-food-facts), which is cleaner but contains fewer entries. We tried to parse the original dataset (in csv format) using python, which is almost working correctly and used R to parse the dataset successfully.
+During this week, our prime focus was to understand the dataset in great depth. After investigating the dataset one of the straightforward findings was the missing values. Missing values were replaced appropriately so as to continue our data study. We looked for other datasets to fill the missing values and found some, though a detailed investigation is pending. 
 
-Many fields, especially relating to nutritional information like lactose per 100g, are empty for a lot of entries. 
-
-We used R to clean up the dataset e.g. by replacing missing values with an "n/a" value and created some visualizations to get an impression of the data.
+Important fields, such as nutritional information like lactose per 100g, are empty for a lot of records.We used R to clean up the dataset e.g. by replacing missing values with an "n/a" value and created some visualizations to get an impression of the data. Our team utilized R, python and Metabase tools to derive visualization of the data.
 
 # 1 - Weekly Work
 
