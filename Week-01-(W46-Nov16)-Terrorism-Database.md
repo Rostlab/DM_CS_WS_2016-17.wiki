@@ -214,7 +214,7 @@ Given the nature and source of the data, the team considered that in a first app
 
 #### Visualization:
 - Wordclouds
-- Timelapse (video) of the incidents happening
+- Timelapse of the incidents happening
 
 #### Tasks:
 - For every attribute, check the number of instances (NAs) and see if they are going to help us
