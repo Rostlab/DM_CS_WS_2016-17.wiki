@@ -9,7 +9,7 @@ Important fields, such as nutritional information like `lactose per 100g`, are e
 
 ### 1.1.1 - Dataset summary
 
-The Open Food facts is a database for food products and is for everyone to use and contribute. It contains information about origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
+The Open Food facts is a database for food products and are for everyone to use and contribute. It contains information about the origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
 
 ### 1.1.2 - Dataset description
 
@@ -67,12 +67,12 @@ Most foods contain around 250kJ of energy per 100g, but some outliers reach arou
 # 2 - Difficulties
 
 ## 2.1 Technical Difficulties
-Visualizations are created with plot.ly and Metabase. Since the original dataset, we worked on smaller dataset to accelerate our process for visulization.
+Visualizations are created with plot.ly and Metabase. Since the original dataset, we worked on a smaller dataset to accelerate our process for visualization.
 
-We used R for visualizing the original datasets. After intial hiccups such as frozen screen and slow system response we were able to manage visualizations like word clouds, bar-chart and scatter plots.
+We used R for visualizing the original datasets. After initial hiccups such as frozen screen and slow system response, we were able to manage visualizations like word clouds, bar-chart and scatter plots.
 
 ## 2.2 Difficulties with the Data
-Key nutritional information is missing for many entries. Since nutritional information is among the most interesting attributes for food we may need to find additional sources of data for optimal results. 
+Key nutritional information is missing for many entries. Since nutritional information is among the most interesting attributes for the food we may need to find additional sources of data for optimal results. 
 
 That being said, we're confident that we can find interesting results regardless of whether we can locate additional information as we have a decent amount of complete data. 
 
@@ -94,5 +94,5 @@ That being said, we're confident that we can find interesting results regardless
 
 # 3 - Resources
 * This week's presentation can be found [here](http://prezi.com/gx5njo9sk6ru/?utm_campaign=share&utm_medium=copy)
-* Other dataset that can be investigated :
+* Other datasets that can be investigated :
     1. [United States Department of Agriculture](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR25/dnload/sr25abxl.zip)
