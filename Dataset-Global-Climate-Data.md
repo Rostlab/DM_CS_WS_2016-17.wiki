@@ -28,6 +28,11 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Spotted several missing values, clustering of values and clustering towards recent years
   * Some missing values can cause faulty data
 
+* [[Week 02 (W46 Nov23) Global Climate Dataset]] -- Main findings:
+  * 
+  * 
+  * 
+
 ## Long Description
 
 _Summary_
