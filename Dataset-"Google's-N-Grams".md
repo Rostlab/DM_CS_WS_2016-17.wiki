@@ -5,9 +5,6 @@
   0. Ishaan Raj @ishaanraj
 * Votes: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
-1. **❗Please all teammates write your username handles**
-2. **‼️ so far the terrorism dataset had already 4 members. Lothar and I will have to carefully decide on the number of teammates per group. Very much ideally, only one group holds 4 team members**
-
 
 ## Summary
 
