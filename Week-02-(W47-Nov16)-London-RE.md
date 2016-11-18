@@ -1,0 +1,2 @@
+## Zoopla api Issues - workaround for requests
+When requesting the data from the zoopla api we ran into the issue that page numbers > 100 result in status code '400' and cannot be processed. That would mean we could only fetch data for the first 10k properties. As a workaround we included the postcode parameter in the url and are now requesting results per postcode. The list with all postcodes from London can be found at (wikipedia)[https://en.wikipedia.org/wiki/London_postal_district]. That will hopefully allow us to get all the data we need.
