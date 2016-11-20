@@ -1,7 +1,11 @@
 # Dataset 14 / Carola Boettcher
 
 * Proposer: Carola Boettcher - `@carockets` - boettcher.carola@gmail.com
-* Teammembers: Charles Lee `@lonz`, Muhammad Asad `@muhammadasad1`
+* Team members: 
+  0. Carola Boettcher - `@carockets`
+  0. Charles Lee `@lonz`
+  0. Muhammad Asad `@muhammadasad1`
+
 * Project-Repo: The repository for our code etc can be found [here](https://github.com/carockets/DataMiningLondonRE)
 * Slack: We have a slack chat for organisational issues which can be found [here](datamininglondonre.slack.com)
 * Votes 🗳:
