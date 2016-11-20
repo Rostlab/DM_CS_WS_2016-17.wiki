@@ -25,6 +25,11 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * A huge number of Terrorist attacks occurred in the middle-east region.
   * Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant.
   * To solve some missing values we are going to merge related attributes.
+* [[Week 02 (W47-Nov23) Terrorism Database]] -- Main findings:
+  * 
+  * 
+  * 
+  * 
 
 ## Long Description
 
