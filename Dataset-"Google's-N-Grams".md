@@ -40,20 +40,26 @@ An N-gram is a sequence of N consecutive segments of a text, e.g. for the senten
 
 One can now search for all N-grams in an entire book or any other text corpora. What comes out is what is called an N-gram model that can be used for various tasks, as mentioned before.
 
-In 2009 Google started to collect all 1- to 5-grams from the Google Books corpus and established a huge database. 
+From 2009, Google started to collect all 1- to 5-grams from the Google Books corpus and established a huge database. 
 
 The dataset contains multiple tables for various languages, including british and american english, english fiction, german, chinese, hebrew, ... .
 
 The tables are sorted by N (1 to 5) and alphabetically. Within the tables, the N-grams are sorted chronologically and the items of the database are of the following structure:
 
+```tsv
 _ngram_ TAB _year_ TAB _match-count_ TAB _page-count_ TAB _volume_count
+```
 
 So, if we have, for example, these  two lines from a unigram model:
+
+```tsv
 circumvallate   1978   335    91
 circumvallate   1979   261    91, 
+```
  
 we can read it as:
-In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ distinct samples from Google Books.
+
+In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ distinct samples from Google Books. Similar for 1979.
 
 The entire set is very large (2.2 TB) but, it would not make sense to examine across languages. Also, it makes sense to answer the prediction questions to just pick one to two different N's. This would then yield a reasonably sized database (e.g. the british english bigrams data is approximately 100-120 GB of size).
 
