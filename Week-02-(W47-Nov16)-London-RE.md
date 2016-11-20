@@ -24,7 +24,7 @@ The dataset contains 55.313 property instances with 35 attributes for each entry
 * street_name
 
 #### Locations that the listings are located at:
-![location of listings plotted on Google Maps](http://imgur.com/mF0RUcf)
+![location of listings plotted on Google Maps](http://i.imgur.com/mF0RUcf.png)
 
 ### property features
 * available_from_date
