@@ -45,5 +45,7 @@ Given the nature and source of the data, the team considered that in a first app
 ## 1.7 - Action on Previous Feedback
 * Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
 * Missing data report: 
+Around 30 columns are very sparse. 
+![Missing data per column](http://i.imgur.com/OglhADa.png)
 
 ## 1.8 - Perceived Feedback
