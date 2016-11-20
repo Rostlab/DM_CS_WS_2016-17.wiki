@@ -23,6 +23,9 @@ The dataset contains 55.313 property instances with 35 attributes for each entry
 * post_town (note: all 'London')
 * street_name
 
+#### Locations that the listings are located at:
+![location of listings plotted on Google Maps](http://imgur.com/a/crOLs)
+
 ### property features
 * available_from_date
 * description
