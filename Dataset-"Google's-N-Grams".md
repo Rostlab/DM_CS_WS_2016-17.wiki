@@ -31,12 +31,15 @@ N-gram models can be used for various tasks such as spelling correction, text re
 
 ## Long Description
 
-An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are
-* Everyday friendly,
-* friendly cows,
-* cows eat and
-* eat grapes.
-One can now search for all N-grams in an entire book or any other text corpora. What comes out is what is called an N-gram model that can be used for various tasks, as mentioned before. 
+An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are:
+
+* Everyday friendly
+* friendly cows
+* cows eat
+* eat grapes
+
+One can now search for all N-grams in an entire book or any other text corpora. What comes out is what is called an N-gram model that can be used for various tasks, as mentioned before.
+
 In 2009 Google started to collect all 1- to 5-grams from the Google Books corpus and established a huge database. 
 
 The dataset contains multiple tables for various languages, including british and american english, english fiction, german, chinese, hebrew, ... .
