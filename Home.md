@@ -1,6 +1,5 @@
-📊🎯🔮
 
-* [[Chosen Datasets]]
+* 📊🔮🎯 [[Chosen Datasets]]
 
 ---
 
