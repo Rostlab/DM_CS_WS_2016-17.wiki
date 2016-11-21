@@ -30,8 +30,7 @@ This week we digged deeper into our datasets. First we created functions to extr
 ## Pre-Processing Methodology
 Our dataset takes the form of multiple .dly files. Even though we can read these files as documents the format is unstructured. Thus our way of processing them is column-character-wise. The format of each entry is explained in the previous week Wiki. We will explain here our methodology more extensively to turn this unstructured format into a structured one. The steps we follow in Python:
 * Function to download dataset and then read content
-* Iterate on each dataset entry and then process based on the following characters sequence:
-`Variable   Columns   Type`
+* Iterate on each dataset entry and then process based on the following characters sequence (Variable-Columns-Type):
 `ID            0-10   Character`
 `YEAR         11-14   Integer`
 `MONTH        15-16   Integer`
@@ -51,3 +50,6 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 `MFLAG31    266-266   Character`
 `QFLAG31    267-269   Character`
 `SFLAG31    268-268   Character`
+* We split each row based on spaces into an array and then remove flags
+* We create a DataFrame that contains the features indexed with Datetimes (Year-Month-Day)
+* Finally we have functions that extract specific features and create a new DataFrame with them yearwise or monthwise
