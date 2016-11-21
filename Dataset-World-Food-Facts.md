@@ -31,6 +31,10 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Out of 16 million data cells, more than 10 million cells are missing.
 
 [[Week 02 (W47 Nov23) World Food Facts]] -- Summary:
+* 
+* 
+* 
+* 
 
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
