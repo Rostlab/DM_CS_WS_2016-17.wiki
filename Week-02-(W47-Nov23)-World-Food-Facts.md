@@ -24,6 +24,10 @@ On the flip side, fat and energy seem to correlate in general..
 ..but very much so for items with an energy of 0 - 1000 kJ per 100g
 ![fat_by_enegy 0-1000](http://i.imgur.com/5Ks8uur.png)
 
+
+Foods with high sugar content seem to have a low serving size (in gram). This could be due to the fact that sugary items tend to be small snacks and candy. This could be worth looking into for classifying food as candy based on the available data.
+![sugar by serving size](http://i.imgur.com/AYfBH8I.png)
+
 ### 1.3 - Outliers
 [TODO: write all the info we gathered on outliers]
 
