@@ -95,6 +95,9 @@ Our climate data derive from various weather stations. Depending on their ID, lo
 *Map of India with the cities representing the datasets chosen*
 
 
-### Missing values for India
-One of our goal this week was to quantify the missing values in our dataset. 
+### Missing values for India of GCD 
+One of our goals this week was to quantify the missing values in our dataset. For the merged dataset of 7 cities the missing values represent the 43.87% of the total values. The matrix of features showing the missing values is given below.
+
+![missingvaluesindia](https://github.com/magiob/DataMining/blob/master/missingvaluesindia.png?raw=true)
+*Missing values in matrix of features for Indian cities in GCD*
 
