@@ -8,9 +8,9 @@ We managed to remove commata from the end of entries where they didn't belong. [
 
 The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex units like [TODO: look up exact example; it was something with 5 words of text or so]. In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.
 
-### 1.1.1 - Dataset summary
+### 1.2 - Relationships between Attributes
 
-The Open Food facts is a database for food products and are for everyone to use and contribute. It contains information about the origin of the various food items, allergens, ingredients, nutritional content etc. It is developed by a non-profit association of volunteers. This database can help us in planning our diets based on requirements of our body.
+
 
 ### 1.1.2 - Dataset description
 
