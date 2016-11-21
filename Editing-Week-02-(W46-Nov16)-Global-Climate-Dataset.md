@@ -68,4 +68,4 @@ We re-visualized this week Tmin and Tmax yearwise to verify the trend of Tempera
 ### Precipitation (PRCP)
 
 ![PRCP](https://github.com/magiob/DataMining/blob/master/15139538_1384541958224169_1364575817_n.png.jpeg?raw=true)
-*Precipitation for Delhi*
+*Precipitation year wise for Delhi*
