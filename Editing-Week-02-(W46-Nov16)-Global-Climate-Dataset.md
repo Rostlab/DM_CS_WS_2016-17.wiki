@@ -65,6 +65,8 @@ We re-visualized this week Tmin and Tmax yearwise to verify the trend of Tempera
 ![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
 *Maximum Temperature year-wise for Delhi (tenths of degrees C)*
 
+Further, we split the graph for Tmax into four different. Each one of them represent the maximum temperatures per season. The missing values are represented by NaN and are apparent in the graph where the line is discontinuous.
+
 ![SeasonalTemp](https://github.com/magiob/DataMining/blob/master/15174661_1384524088225956_1331934680_n.png?raw=true)
 *Maximum Temperature season-wise for Delhi (tenths of degrees C)*
 
