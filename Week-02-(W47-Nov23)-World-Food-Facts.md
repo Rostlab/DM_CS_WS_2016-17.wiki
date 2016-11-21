@@ -10,7 +10,7 @@ The dataset still requires more cleanup. Some attributes contain entries with di
 
 ### 1.2 - Relationships between Attributes
 
-Each bar in the following graphs represents the average value of 1/20th of the dataset.
+Each bar in the following graphs represents the average value of 1/20th of the dataset, ordered from low to high on the x-axis. (So the left-most bar represents the average y-axis value of the 5% of the dataset with the lowest x-axis value)
 
 Unsurprisingly, the amount of sugars in a food correlates with the amount of carbohydrates.
 ![sugars by carbohydrates](http://i.imgur.com/ktYeLKL.png)
