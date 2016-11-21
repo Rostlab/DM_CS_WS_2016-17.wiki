@@ -103,8 +103,9 @@ One of our goals this week was to quantify the missing values in our dataset. Fo
 
 ### Analyzing WB Dataset
 
-The WB dataset contains important features about pollution, emissions and other interesting factors that can be correlated with our climate data. Thus this week we explored also this dataset and tried to understand more about through visualizations. The total values in the dataset are 4560. The 49.2% of them is missing though and marked as blank cells. Below is the feature matrix showing the missing values. Dark parts represent the existing values.
+The WB dataset contains important features about pollution, emissions and other interesting factors that can be correlated with our climate data. We converted our data in GCD to yearly, since the data in WB dataset are only available yearly for every country. Thus this week we explored also this dataset and tried to understand more about through visualizations. The total values in the dataset are 4560. The 49.2% of them is missing though and marked as blank cells. Below is the feature matrix showing the missing values. Dark parts represent the existing values.
 
 ![wbmissing](https://github.com/magiob/DataMining/blob/master/wbdatamissing.png?raw=true)
 *Missing values in matrix of features for WB dataset*
 
+Following we decided to pick and visualize some specific features. We decided to examine the CO2 emissions, as well as the electricity production sources in India.
