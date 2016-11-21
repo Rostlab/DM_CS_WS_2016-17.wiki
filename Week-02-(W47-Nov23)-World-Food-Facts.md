@@ -6,7 +6,7 @@ During this week we focused on cleaning up the dataset and gaining a more in-dep
 
 We managed to remove commata from the end of entries where they didn't belong. [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
 
-The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex units like [TODO: look up exact example; it was something with 5 words of text or so]. In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.
+The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex units like [TODO: look up exact example; it was something with 5 words of text or so]. In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
 
 ### 1.2 - Relationships between Attributes
 
