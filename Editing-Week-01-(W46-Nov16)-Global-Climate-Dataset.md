@@ -31,23 +31,23 @@ This week we digged deeper into our datasets. First we created functions to extr
 Our dataset takes the form of multiple .dly files. Even though we can read these files as documents the format is unstructured. Thus our way of processing them is column-character-wise. The format of each entry is explained in the previous week Wiki. We will explain here our methodology more extensively to turn this unstructured format into a structured one. The steps we follow in Python:
 * Function to download dataset and then read content
 * Iterate on each dataset entry and then process based on the following characters sequence:
-Variable   Columns   Type
-ID            0-10   Character
-YEAR         11-14   Integer
-MONTH        15-16   Integer
-ELEMENT      17-20   Character
-VALUE1       21-25   Integer
-MFLAG1       26-26   Character
-QFLAG1       27-27   Character
-SFLAG1       28-28   Character
-VALUE2       29-33   Integer
-MFLAG2       34-34   Character
-QFLAG2       35-35   Character
-SFLAG2       36-36   Character
-  .           .          .
-  .           .          .
-  .           .          .
-VALUE31    261-265   Integer
-MFLAG31    266-266   Character
-QFLAG31    267-269   Character
-SFLAG31    268-268   Character
+`Variable   Columns   Type`
+`ID            0-10   Character`
+`YEAR         11-14   Integer`
+`MONTH        15-16   Integer`
+`ELEMENT      17-20   Character`
+`VALUE1       21-25   Integer`
+`MFLAG1       26-26   Character`
+`QFLAG1       27-27   Character`
+`SFLAG1       28-28   Character`
+`VALUE2       29-33   Integer`
+`MFLAG2       34-34   Character`
+`QFLAG2       35-35   Character`
+`SFLAG2       36-36   Character`
+  `.           .          .`
+  `.           .          .`
+  `.           .          .`
+`VALUE31    261-265   Integer`
+`MFLAG31    266-266   Character`
+`QFLAG31    267-269   Character`
+`SFLAG31    268-268   Character`
