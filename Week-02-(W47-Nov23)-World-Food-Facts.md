@@ -11,6 +11,8 @@ The dataset still requires more cleanup. Some attributes contain entries with di
 ### 1.2 - Relationships between Attributes
 
 
+### 1.3 - Outliers
+[TODO: write all the info we gathered on outliers]
 
 ### 1.1.2 - Dataset description
 
