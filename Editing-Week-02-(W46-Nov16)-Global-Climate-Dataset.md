@@ -70,7 +70,7 @@ Further, we split the graph for Tmax into four different. Each one of them repre
 ![SeasonalTemp](https://github.com/magiob/DataMining/blob/master/15174661_1384524088225956_1331934680_n.png?raw=true)
 *Maximum Temperature season-wise for Delhi (tenths of degrees C)*
 
-### Precipitation (PRCP)
+### Precipitation (PRCP) for Delhi, India
 
 Based on the following figures, there is an apparent trend of increasing precipitation. At first sight there could be a correlation between precipitation and temperatures.
 
