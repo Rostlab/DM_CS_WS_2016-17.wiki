@@ -28,6 +28,9 @@ On the flip side, fat and energy seem to correlate in general..
 Foods with high sugar content seem to have a low serving size (in gram). This could be due to the fact that sugary items tend to be small snacks and candy. This could be worth looking into for classifying food as candy based on the available data.
 ![sugar by serving size](http://i.imgur.com/AYfBH8I.png)
 
+On the other hand, energy doesn't seem to correlate much with serving size.
+![energy by serving size](http://i.imgur.com/nsaJHBd.png)
+
 ### 1.3 - Outliers
 [TODO: write all the info we gathered on outliers]
 
