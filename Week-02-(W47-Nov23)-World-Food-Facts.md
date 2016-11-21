@@ -6,10 +6,23 @@ During this week we focused on cleaning up the dataset and gaining a more in-dep
 
 We managed to remove commata from the end of entries where they didn't belong. [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
 
-The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex units like [TODO: look up exact example; it was something with 5 words of text or so]. In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
+The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex values like "250 ml (Ce produit permet de préparer 3 portions) 50 g soit 750 mL de potage". In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
 
 ### 1.2 - Relationships between Attributes
 
+Each bar in the following graphs represents the average value of 1/20th of the dataset.
+
+Unsurprisingly, the amount of sugars in a food correlates with the amount of carbohydrates.
+![sugars by carbohydrates](http://i.imgur.com/ktYeLKL.png)
+
+More of a surprise: the amount of sugars does not correlate with the amount of energy in 100g of a food item.
+![energy by sugars](http://i.imgur.com/tXDYrPQ.png)
+
+On the flip side, fat and energy seem to correlate in general..
+![fat by energy](http://i.imgur.com/tBGapCS.png)
+
+..but very much so for items with an energy of 0 - 1000 kJ per 100g
+![fat_by_enegy 0-1000](http://i.imgur.com/5Ks8uur.png)
 
 ### 1.3 - Outliers
 [TODO: write all the info we gathered on outliers]
