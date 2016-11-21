@@ -60,12 +60,12 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 We re-visualized this week Tmin and Tmax yearwise to verify the trend of Temperatures rise. This time the results are from workstations in Delhi, India. First is the graph about Tmin and second the graph about Tmax yearwise. We observe that there is a slight rise in both maximum and minimum temperature over the years. However, there is a steep max in early years that is not fully accurate because of the big number of missing values in the early years.  
 
 ![Tmin_yearwise](https://github.com/magiob/DataMining/blob/master/Tmin_yearwise.png?raw=true)
-*Minimum Temperature year wise for Delhi*
+*Minimum Temperature year wise for Delhi (tenths of degrees C)*
 
 ![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
-*Maximum Temperature year wise for Delhi*
+*Maximum Temperature year wise for Delhi (tenths of degrees C)*
 
 ### Precipitation (PRCP)
 
 ![PRCP](https://github.com/magiob/DataMining/blob/master/15139538_1384541958224169_1364575817_n.png.jpeg?raw=true)
-*Precipitation year wise for Delhi*
+*Precipitation year wise for Delhi (tenths of mm)*
