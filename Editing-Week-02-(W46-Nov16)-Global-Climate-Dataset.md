@@ -109,3 +109,7 @@ The WB dataset contains important features about pollution, emissions and other 
 *Missing values in matrix of features for WB dataset*
 
 Following we decided to pick and visualize some specific features. We decided to examine the CO2 emissions, as well as the electricity production sources in India.
+
+![electricityproduction](https://github.com/magiob/DataMining/blob/master/electricity.png?raw=true)
+*Electricity production sources for India yearly*
+
