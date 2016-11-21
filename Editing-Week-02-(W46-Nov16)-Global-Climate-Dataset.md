@@ -81,7 +81,7 @@ Based on the following figures, there is an apparent trend of increasing precipi
 *Precipitation year-wise for Delhi (tenths of mm)*
 
 ### Merging Datasets from Cities of India 
-Our climate data derive from various weather stations. Depending on their ID, longitude and latitude we can spot the exact location. In order to represent India we picked weather stations from the 7 biggest cities, located at different parts of India. We collected the data and then merged them. Below in the map the cities chosen are marked with red circles. The cities chosen along with their population are the following:
+Our climate data derive from various weather stations. Depending on their ID, longitude and latitude we can spot the exact location. In order to represent India we picked weather stations from the 7 biggest cities, located at different parts of India. We collected the data and then merged them. The final dataset contains data of the 7 biggest cities from 1901 to 2016. Below in the map the cities chosen are marked with red circles. The cities chosen along with their population are the following:
 
 1. Mumbai (Bombay) - 16,368,000
 2. Kolkata (Calcutta) - 13,217,000
@@ -100,4 +100,11 @@ One of our goals this week was to quantify the missing values in our dataset. Fo
 
 ![missingvaluesindia](https://github.com/magiob/DataMining/blob/master/missingvaluesindia.png?raw=true)
 *Missing values in matrix of features for Indian cities in GCD*
+
+### Analyzing WB Dataset
+
+The WB dataset contains important features about pollution, emissions and other interesting factors that can be correlated with our climate data. Thus this week we explored also this dataset and tried to understand more about through visualizations. The total values in the dataset are 4560. The 49.2% of them is missing though and marked as blank cells. Below is the feature matrix showing the missing values. Dark parts represent the existing values.
+
+![wbmissing](https://github.com/magiob/DataMining/blob/master/wbdatamissing.png?raw=true)
+*Missing values in matrix of features for WB dataset*
 
