@@ -24,8 +24,8 @@ This week we downloaded and explored our datasets. We mainly focused on our main
 ### Core Feautures
 #### _GCD Dataset_
 * ID : _Nominal_ (station identification code)
-* YEAR : _Integer_  (year of the record)
-* MONTH : _Integer_ (month of the record)
+* YEAR : _DateTime_  (year of the record)
+* MONTH : _DateTime_ (month of the record)
 * PRCP : _ratio-scaled_ (Precipitation (tenths of mm))
 * SNOW : _ratio-scaled_ (Snowfall (mm))
 * SNWD : _ratio-scaled_ (Snow depth (mm))
