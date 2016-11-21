@@ -16,13 +16,15 @@ The Global Terrorism Database provides a set of instances that describe terroris
 
 ## 1.2 - Descriptive analysis of the instances and features
 
+### 1.2.1 Correlation analysis
+1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
+![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
 
 ## 1.3 - Missing values
 
 
 ## 1.4 - Outliers
-
-Given the nature and source of the data, the team considered that in a first appraisal there were no outliers in this dataset. However, it could be interesting to find if there are any terrorist attacks that can be considered devious from the rest of the attacks.
+![Missing data per column](http://i.imgur.com/OglhADa.png)
 
 ## 1.5 - Insights and ideas
 
