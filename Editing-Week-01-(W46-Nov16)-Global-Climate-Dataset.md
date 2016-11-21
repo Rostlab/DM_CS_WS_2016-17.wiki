@@ -56,7 +56,8 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 
 ## GCD Findings
 
-### Minimum and Maximum Temperature (Tmin, Tmax)
+### Minimum and Maximum Temperature (Tmin, Tmax) for Delhi, India
+We re-visualized this week Tmin and Tmax yearwise to verify the trend of Temperatures rise. This time the results are from workstations in Delhi, India. First is the graph about Tmin and second the graph about Tmax yearwise. We observe that there is a slight rise in both maximum and minimum temperature over the years.
 ![Tmin_yearwise](https://github.com/magiob/DataMining/blob/master/Tmin_yearwise.png?raw=true)
 
 ![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
