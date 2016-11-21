@@ -1,7 +1,7 @@
 # Editing Week 01 (W47 Nov16) Global Climate Dataset
 
 ## Summary
-This week we digged deeper into our datasets. First we created functions to extract and manipulate our data efficiently and fast. This helped us obtain better control of our data. We then explored more features in our dataset and used various visualization methods to understand better our data, find patterns, outliers and possibly faulty data. Additionally, we quantified the missing values for our datasets and figured out ways to fill them. We applied transformations in the data to convert them into a useful format that can be correlated with features from other datasets. At the same time we merged smaller datasets into one to gather collective information. In particular, besides the features examined in previous week (minimum and maximum Temperatures) we explored the feature of Precipitation. We also decided to focus our analysis to India, as it is a country with big variations and the climate change effect is apparent. We picked datasets derived from the 7 biggest Indian cities, we examined them separately but also merged as one. At the same time we extended our research into the dataset of World Bank. We analysed the dataset and extracted information related to India, to prepare the grounds for features correlation and prediction.
+This week we digged deeper into our datasets. First we created functions to extract and manipulate our data efficiently and fast. This helped us obtain better control of our data. We then explored more features in our dataset and used various visualization methods to understand better our data, find patterns, outliers and possibly faulty data. Additionally, we quantified the missing values for our datasets and figured out ways to fill them. We applied transformations in the data to convert them into a useful format that can be correlated with features from other datasets. At the same time we merged smaller datasets into one to gather collective information. In particular, besides the features examined in previous week (minimum and maximum Temperatures) we explored the feature of Precipitation. We also decided to focus our analysis to India, as it is a country with big variations and the climate change effect is apparent. We picked datasets derived from the 7 biggest Indian cities, we examined them separately but also merged as one. At the same time we extended our research into the dataset of World Bank. We analysed the dataset and extracted information related to India, to prepare the ground for features correlation and prediction.
 
 ## Dataset Stats (Reminder)
 **Global Climate Data (GCD) : Main Dataset**
@@ -17,3 +17,39 @@ This week we digged deeper into our datasets. First we created functions to extr
 * Size: ~15 MB
 * Features: 82
 * Source Date: 1960 - 2015
+
+## Goals Achieved This Week
+* Created functions to process and parse data efficiently
+* Improved visualizations about minimum and maximum Temperatures (Tmin, Tmax)
+* Explored Precipitation feature of GCD
+* Estimated missing values in both datasets  GCD and WB
+* Filled missing values
+* Extracted datasets related to India from GCD and WB. Applied transformations to turn them correlatable
+* Explored features of WB and visualized
+
+## Pre-Processing Methodology
+Our dataset takes the form of multiple .dly files. Even though we can read these files as documents the format is unstructured. Thus our way of processing them is column-character-wise. The format of each entry is explained in the previous week Wiki. We will explain here our methodology more extensively to turn this unstructured format into a structured one. The steps we follow in Python:
+* Function to download dataset and then read content
+* Iterate on each dataset entry and then process based on the following characters sequence:
+------------------------------
+Variable   Columns   Type
+------------------------------
+ID            0-10   Character
+YEAR         11-14   Integer
+MONTH        15-16   Integer
+ELEMENT      17-20   Character
+VALUE1       21-25   Integer
+MFLAG1       26-26   Character
+QFLAG1       27-27   Character
+SFLAG1       28-28   Character
+VALUE2       29-33   Integer
+MFLAG2       34-34   Character
+QFLAG2       35-35   Character
+SFLAG2       36-36   Character
+  .           .          .
+  .           .          .
+  .           .          .
+VALUE31    261-265   Integer
+MFLAG31    266-266   Character
+QFLAG31    267-269   Character
+SFLAG31    268-268   Character
