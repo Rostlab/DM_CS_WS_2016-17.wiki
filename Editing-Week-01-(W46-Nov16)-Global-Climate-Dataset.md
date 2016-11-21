@@ -53,3 +53,8 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 * We split each row based on spaces into an array and then remove flags
 * We create a DataFrame that contains the features indexed with Datetimes (Year-Month-Day)
 * Finally we have functions that extract specific features and create a new DataFrame with them yearwise or monthwise
+
+## GCD Findings
+
+### Minimum and Maximum Temperature (Tmin, Tmax)
+![Tmin_yearwise](https://github.com/magiob/DataMining/blob/master/Tmin_yearwise.png?raw=true)
