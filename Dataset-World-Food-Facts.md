@@ -29,6 +29,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Some attributes are filled with values `to be completed` which needs to be investigated.
 * Other datasets required for verification and overcoming missing values.
 * Out of 16 million data cells, more than 10 million cells are missing.
+
 [[Week 02 (W47 Nov23) World Food Facts]] -- Summary:
 
 ## Long Description
