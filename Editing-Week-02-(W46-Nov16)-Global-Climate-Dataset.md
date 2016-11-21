@@ -64,3 +64,8 @@ We re-visualized this week Tmin and Tmax yearwise to verify the trend of Tempera
 
 ![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
 *Maximum Temperature year wise for Delhi*
+
+### Precipitation (PRCP)
+
+![PRCP](https://github.com/magiob/DataMining/blob/master/15139538_1384541958224169_1364575817_n.png.jpeg?raw=true)
+*Precipitation for Delhi*
