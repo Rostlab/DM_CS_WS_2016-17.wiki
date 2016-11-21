@@ -58,3 +58,5 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 
 ### Minimum and Maximum Temperature (Tmin, Tmax)
 ![Tmin_yearwise](https://github.com/magiob/DataMining/blob/master/Tmin_yearwise.png?raw=true)
+
+![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
