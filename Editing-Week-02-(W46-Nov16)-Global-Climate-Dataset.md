@@ -57,7 +57,7 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 ## GCD Findings
 
 ### Minimum and Maximum Temperature (Tmin, Tmax) for Delhi, India
-We re-visualized this week Tmin and Tmax yearwise to verify the trend of Temperatures rise. This time the results are from workstations in Delhi, India. First is the graph about Tmin and second the graph about Tmax yearwise. We observe that there is a slight rise in both maximum and minimum temperature over the years. However, there is a steep max in early years that is not fully accurate because of the big number of missing values in the early years.  
+We re-visualized this week Tmin and Tmax yearwise to verify the trend of Temperatures rise. This time the results are from workstations in Delhi, India. First is the graph about Tmin and second the graph about Tmax yearwise. We observe that there is a slight rise in both maximum and minimum temperature over the years. However, there is a steep max in early years that is not fully accurate because of the big number of missing values in the early years. In order to estimate the temperatures year-wise we computed the average per month, where existing day values are available and then converted to yearly average. It is apparent that during months or years where most of the values are missing, the error of our estimates grows. 
 
 ![Tmin_yearwise](https://github.com/magiob/DataMining/blob/master/Tmin_yearwise.png?raw=true)
 *Minimum Temperature year-wise for Delhi (tenths of degrees C)*
@@ -71,6 +71,8 @@ Further, we split the graph for Tmax into four different. Each one of them repre
 *Maximum Temperature season-wise for Delhi (tenths of degrees C)*
 
 ### Precipitation (PRCP)
+
+Based on the following figures, there is an apparent trend of increasing precipitation. At first sight there could be a correlation between precipitation and temperatures.
 
 ![PRCP](https://github.com/magiob/DataMining/blob/master/15139538_1384541958224169_1364575817_n.png.jpeg?raw=true)
 *Precipitation year-wise for Delhi (tenths of mm)*
