@@ -79,3 +79,13 @@ Based on the following figures, there is an apparent trend of increasing precipi
 
 ![PRCPmonth](https://github.com/magiob/DataMining/raw/master/rain_formonths.png)
 *Precipitation year-wise for Delhi (tenths of mm)*
+
+### Merging Cities of India 
+Our climate data derive from various weather stations. Depending on their ID, longitude and latitude we can spot the exact location. In order to represent India we picked weather stations from the 7 biggest cities, located at different parts of India. We collected the data and then merged them. Below in the map the cities chosen are marked with red circles.
+
+![indiamap](https://github.com/magiob/DataMining/blob/master/india_sm_2016.gif?raw=true)
+*Map of India with the cities representing the datasets chosen*
+
+### Missing values for India
+One of our goal this week was to quantify the missing values in our dataset. 
+
