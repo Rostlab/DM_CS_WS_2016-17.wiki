@@ -50,7 +50,7 @@ Our dataset takes the form of multiple .dly files. Even though we can read these
 `MFLAG31    266-266   Character`
 `QFLAG31    267-269   Character`
 `SFLAG31    268-268   Character`
-* We split each row based on spaces into an array and then remove flags
+* We split each row based on spaces into an array, remove flags, replace missing values (-9999) with NaN
 * We create a DataFrame that contains the features indexed with Datetimes (Year-Month-Day)
 * Finally we have functions that extract specific features and create a new DataFrame with them yearwise or monthwise
 
