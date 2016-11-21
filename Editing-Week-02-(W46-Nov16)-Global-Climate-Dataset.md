@@ -82,6 +82,7 @@ Based on the following figures, there is an apparent trend of increasing precipi
 
 ### Merging Datasets from Cities of India 
 Our climate data derive from various weather stations. Depending on their ID, longitude and latitude we can spot the exact location. In order to represent India we picked weather stations from the 7 biggest cities, located at different parts of India. We collected the data and then merged them. Below in the map the cities chosen are marked with red circles. The cities chosen along with their population are the following:
+
 1. Mumbai (Bombay) - 16,368,000
 2. Kolkata (Calcutta) - 13,217,000
 3. Delhi - 12,791,000
