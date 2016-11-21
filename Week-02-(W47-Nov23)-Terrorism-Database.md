@@ -34,7 +34,7 @@ Success vs Number of perps
 
 
 ## 1.4 - Outliers
-![Missing data per column](http://i.imgur.com/OglhADa.png)
+Very few events in history have resulted in >1000 deaths.  
 
 ## 1.5 - Insights and ideas
 
