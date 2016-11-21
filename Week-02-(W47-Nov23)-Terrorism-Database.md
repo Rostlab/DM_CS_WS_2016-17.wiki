@@ -17,8 +17,18 @@ The Global Terrorism Database provides a set of instances that describe terroris
 ## 1.2 - Descriptive analysis of the instances and features
 
 ### 1.2.1 Correlation analysis
+Number of Kills vs Attack Type
 1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
 ![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
+
+Number of kills vs Number of perps
+![Number of kills vs Number of perps](http://i.imgur.com/nEpYmiH.png)
+
+Success vs Number of kills
+![Success vs Number of Kills](http://i.imgur.com/7vXHG8k.png)
+
+Success vs Number of perps
+![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
 ## 1.3 - Missing values
 
