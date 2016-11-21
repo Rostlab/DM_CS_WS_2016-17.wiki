@@ -74,3 +74,6 @@ Further, we split the graph for Tmax into four different. Each one of them repre
 
 ![PRCP](https://github.com/magiob/DataMining/blob/master/15139538_1384541958224169_1364575817_n.png.jpeg?raw=true)
 *Precipitation year-wise for Delhi (tenths of mm)*
+
+![PRCPmonth](https://github.com/magiob/DataMining/raw/master/rain_formonths.png)
+*Precipitation year-wise for Delhi (tenths of mm)*
