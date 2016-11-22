@@ -70,10 +70,17 @@ In _1978_ the word _circumvallate_ appeared a total of _335_ times in _91_ disti
 
 The entire set is very large (2.2 TB) but, it would not make sense to examine across languages. Also, it makes sense to answer the prediction questions to just pick one to two different N's. This would then yield a reasonably sized database (e.g. the british english bigrams data is approximately 100-120 GB of size).
 
+## Complementary Dataset
+
+William Shakespeare Plays database will be used as a complementary dataset. This dataset will be used for analysis and classification. The database is a table in the CSV format. It contains a table that lists counts of dialogue parts per chapter, the chapter in which the dialogue part appears, who speaks in the dialogue part and the dialogue part itself. The dataset can be found here: https://datahub.io/dataset/william-shakespeare-plays
+
 ## Links
 
-The datasets can be downloaded here:
+The Google NGrams datasets can be downloaded here:
 http://storage.googleapis.com/books/ngrams/books/datasetsv2.html
+
+Shakespeare Plays dataset can be downloaded here:
+https://datahub.io/dataset/william-shakespeare-plays
 
 There exists a python application that enables downloading user-defined subsets:
 https://pypi.python.org/pypi/google-ngram-downloader/
