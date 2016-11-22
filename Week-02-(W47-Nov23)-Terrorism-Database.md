@@ -1,20 +1,20 @@
 # 0 - Summary:
 
 # 1 - Weekly work
-## 1.1 - Dataset organization & description
 
-### 1.1.1 - Dataset summary
-The Global Terrorism Database provides a set of instances that describe terrorist attacks from 1970 until 2015, worldwide. This topic is very popular nowadays due to the terrorist attacks ocurring in the past years. Despite being a hard task, predict the ocurrence of terrorist attacks is the most thrilling question that this dataset can provide insight about.
+## 1.1 - Terrorism over time 
 
-### 1.1.2 - Dataset description
+In this week the group focus mainly in describing the terrorism in general. We were interested in discover how it has been evolving over time.  In a presential meeting we collect several research questions:
 
-* Size: 73.9 MB
-* Attributes: 137
-* Rows: 156 773
-* Format: xlsx
-* Incidents from 1970 to 2015
+- how is the number of attacks evolving? Are they increasing or decreasing?
+- how is number of kills per attack evolving?
+- how are weapons used evolving?
+- how are attack types evolving?
+- the attacks are changing region over the years?
+- the attacks in the different regions are changing over time? (concerning weapons, type of attack, number of victims, target, group)
+- which groups of terrorists are active between 1970 and the present?
 
-## 1.2 - Descriptive analysis of the instances and features
+Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
 ### 1.2.1 Correlation analysis
 Number of Kills vs Attack Type
