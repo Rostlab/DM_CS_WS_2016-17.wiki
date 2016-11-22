@@ -12,7 +12,7 @@ In this week the group focus mainly in describing the terrorism in general. We w
 - how are attack types evolving?
 - the attacks are changing region over the years?
 - the attacks in the different regions are changing over time? (concerning weapons, type of attack, number of victims, target, group)
-- which groups of terrorists are active between 1970 and the present?
+- which groups of terrorists have been active between 1970 and the present?
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
