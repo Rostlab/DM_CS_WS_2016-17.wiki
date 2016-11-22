@@ -16,20 +16,6 @@ In this week the group focus mainly in describing the terrorism in general. We w
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
-### 1.2.1 Correlation analysis
-Number of Kills vs Attack Type
-1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
-![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
-
-Number of kills vs Number of perps
-![Number of kills vs Number of perps](http://i.imgur.com/nEpYmiH.png)
-
-Success vs Number of kills
-![Success vs Number of Kills](http://i.imgur.com/7vXHG8k.png)
-
-Success vs Number of perps
-![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
-
 ### 1.2.2 Geo-Referential Analysis 
 We considered various cases and tried to visualize them over some **Animation/Video**.
 
@@ -184,18 +170,20 @@ The organizations with a larger number of attacks are:
 * Lord's Resistance Army.
 * African National Congress.
 
-#### Related Variables:
+### 1.2.1 Correlation analysis
+Number of Kills vs Attack Type
+1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
+![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
 
-#### Clustering:
+Number of kills vs Number of perps
+![Number of kills vs Number of perps](http://i.imgur.com/nEpYmiH.png)
 
-#### Possible prediction tasks:
+Success vs Number of kills
+![Success vs Number of Kills](http://i.imgur.com/7vXHG8k.png)
 
-#### Visualization:
+Success vs Number of perps
+![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
-#### Tasks:
-
-
-#### Other: 
 
 
 ## 1.6 - Weekly Presentation
