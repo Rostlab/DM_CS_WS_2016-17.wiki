@@ -30,8 +30,8 @@ London's Real Estate market is known famously for it's non-stop increasing price
   * Inspect the data (which attributes are missing or unnecessary)
 * [[Week 02 (W47-Nov16) London RE ]] -- Main findings:
   * There are some minor issues with the zoopla api which need to be fixed
-  * ...
-  * ...
+  * We inspected and cleaned the data (removed html tags,...)
+  * Made first simple plots for visualising the data
 
 
 ## Long Description
