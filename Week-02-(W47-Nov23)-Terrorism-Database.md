@@ -45,7 +45,10 @@ We can see some tendencies more in detail:
 #### Number of Deaths over the years
 Please check this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
-Here, The Red circles denote incidents with deaths greater than 50, blue for incidents with deaths between 10 - 50 and Yellow for incidents with less than 10 deaths. As we can see from the video and as per the Number of Incidents analysis, though incidents decreased from 1997 to 2005, the incidents happened during this time have more Red circles means that the number of deaths were huge in these events. 
+Here, The Red circles denote incidents with deaths greater than 50, blue for incidents with deaths between 10 - 50 and Yellow for incidents with less than 10 deaths. As we can see from the video we can conclude that:
+- Though incidents decreased from 1997 to 2005, the incidents happened during this time have more Red circles, therefore this means that the number of deaths were huge in these events. 
+- From 2003 to the present the incidents with more victims (blue and red circles) appear mainly in the central part of the globe.
+
 #### Number of Incidents per Region
 Please check this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) for a clear Analysis.
 <img src="http://i.imgur.com/2UiySSN.png?1" width="1600">
