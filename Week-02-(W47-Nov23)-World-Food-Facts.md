@@ -42,7 +42,7 @@ library(wordcloud)`
 2. Output wordcloud of "allergens" after cleaning:   
 ![Wordcloud allergens](http://i.imgur.com/rGbwn3w.png)   
  
-The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex values like "250 ml (Ce produit permet de préparer 3 portions) 50 g soit 750 mL de potage". In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
+The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex values like "250 ml (Ce produit permet de préparer 3 portions) 50 g soit 750 mL de potage". In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait. 
 
 ### 1.2 - Relationships between Attributes
 
@@ -104,11 +104,3 @@ The graph shows the "fat_100g" attribute occurred in each countries, we used onl
 
 * Use GPS data (from a separate dataset) to visualize information by country on a map
 * Try to classify food items by commonalities that aren't an attribute yet (e.g. 'candy', 'meat product' and others)
-
-### 1.1.2 - Dataset description
-
-* Size: 267 MB
-* Attributes: 159
-* Format: csv
-* Entry-count: 106458
-* Missing Values: 12818231 cells 
