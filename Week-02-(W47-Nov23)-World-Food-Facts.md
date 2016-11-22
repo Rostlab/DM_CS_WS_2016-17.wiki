@@ -62,6 +62,13 @@ The relationship between food additives and allergens was explored. Some of the 
 [TODO: write all the info we gathered on outliers]
 
 
+# 2 Plans for next week
+
+## 2.1 Further clean the dataset
+* convert serving sizes into one unit (probably gram since that's what most entries use)
+* Translate multi-language entries to English
+
+## 2.2 Look into more connections between variables
 
 ### 1.1.2 - Dataset description
 
