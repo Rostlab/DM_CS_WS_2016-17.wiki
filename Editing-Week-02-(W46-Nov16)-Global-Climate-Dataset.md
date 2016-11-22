@@ -101,7 +101,7 @@ One of our goals this week was to quantify the missing values in our dataset. Fo
 ![missingvaluesindia](https://github.com/magiob/DataMining/blob/master/missingvaluesindia.png?raw=true)
 *Missing values in matrix of features for Indian cities in GCD*
 
-### Analyzing WB Dataset
+## WB Dataset Findings
 
 The WB dataset contains important features about pollution, emissions and other interesting factors that can be correlated with our climate data. We converted our data in GCD to yearly, since the data in WB dataset are only available yearly for every country. Thus this week we explored also this dataset and tried to understand more about through visualizations. The total values in the dataset are 4560. The 49.2% of them is missing though and marked as blank cells. Below is the feature matrix showing the missing values. Dark parts represent the existing values.
 
@@ -117,3 +117,10 @@ Further we visualized the feature of CO2 emissions in India and compared it with
 
 ![co2](https://github.com/magiob/DataMining/blob/master/co2.png?raw=true)
 *CO2 emissions globally and in India yearly*
+
+At the same time, we attempted to fill in the missing values for electricity production. Our interpolation attempts failed so for now we only did forward filling and backwards for the remaining ones. The visualized results are shown below:
+
+![electricityfilled](https://github.com/magiob/DataMining/blob/master/electricityfilled.png?raw=true)
+*Electricity production sources for India yearly with filled missing values*
+
+## ASHWARI PART HERE
