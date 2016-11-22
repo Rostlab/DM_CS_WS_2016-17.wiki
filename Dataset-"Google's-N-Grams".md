@@ -29,6 +29,13 @@ N-gram models can be used for various tasks such as spelling correction, text re
 * As first test subset uni-grams starting from letter t were explored
 * Visualisations for Google N-Grams and Shakespeare Plays datasets were constructed
 
+[[Week 2 W46 16.11 23.11   Google's N Grams]] --Summary:
+* Formulation of semester project tasks
+* Evolution of diction over time
+* Analysis of Word Replacements
+* Classification of Shakespeare's Plays
+* Prediction of Predecessor and Successor of Words
+
 ## Long Description
 
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are:
