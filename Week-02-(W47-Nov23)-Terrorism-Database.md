@@ -1,8 +1,12 @@
-# 0 - Summary:
+# Summary:
 
-# 1 - Weekly work
+# Weekly work 
 
-## 1.1 - Terrorism over time 
+The work for this week was separated in two different parts. The first one was to describe terrorism over time and the second one was to continue with the exploration of the data, from the last week.
+
+# 1 - Evolution of terrorism over time
+
+## 1.1 - Research Questions
 
 In this week the group focus mainly in describing the terrorism in general. We were interested in discover how it has been evolving over time.  In a presential meeting we collect several research questions:
 
@@ -16,11 +20,11 @@ In this week the group focus mainly in describing the terrorism in general. We w
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
-### 1.1.1 Number of attacks over time 
+### 1.2 Number of attacks over time 
 Terrorist at attacks have been increasing over the last years. However we can see that from 2014 to 2015 this number decreased.
 ![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 
-### 1.1.2 Geo-Referential Analysis 
+### 1.3 Geo-Referential Analysis 
 We considered various cases and tried to visualize them over some **Animation/Video**.
 
 #### Number of Incidents since 1970
@@ -39,16 +43,7 @@ Please check the [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear An
 Please check the [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
 <img src="http://i.imgur.com/VkZg5a1.png?1" width="1600">
 
-## 1.3 - Missing values
-
-
-## 1.4 - Outliers
-Very few events in history have resulted in >1000 deaths.  
-
-## 1.5 - Insights and ideas
-
-....
-## 1.6 - Which groups of terrorists are active between 1970 and the present?
+## 1.4 - Which groups of terrorists are active between 1970 and the present?
 
 In order to understand how terrorist attacks evolved over the years, we decided to analyze the active periods of terrorist groups in several regions. We define here active period of a terrorist group as the time period between the first recorded attack and the last in the terrorism database.
 
@@ -56,7 +51,7 @@ It's important to notice that 44% of the terrorist attacks don't have you inform
 
 For all of the plots present in this chapter, the top 30 terrorist organizations with bigger active periods were considered. Information regarding the number of attacks was also added in the plot (next to the organization's name).
 
-### 1.6.1. Global data
+### 1.4.1. Global data
 
 <img src="http://imgur.com/nFj998P.png" width="1600">
 
@@ -69,7 +64,7 @@ The organizations with a larger number of attacks are:
 * Voluntary Armed Forces of Colombia (guerrilla movement involved in the continuing Colombian armed conflict).
 * New People's Army (armed wing of the Communist Party of the Philippines).
 
-### 1.6.2. Australasia & Oceania
+### 1.4.2. Australasia & Oceania
 
 <img src="http://imgur.com/HxBc26J.png" width="1600">
 
@@ -78,7 +73,7 @@ In Australasia and Oceania both the number of terrorists organizations and the n
 The organizations with a larger number of attacks are:
 * Bougainville Revolutionary Army (armed organization seeking independence from Papua New Guinea).
 
-### 1.6.3. East Asia
+### 1.4.3. East Asia
 
 <img src="http://imgur.com/ki3MmEi.png" width="1600">
 
@@ -87,19 +82,19 @@ Almost all of the terrorist organizations operating on East Asia have small acti
 * Chūkaku-ha (a Japanese far-left revolutionary group).
 * Kakurōkyō (a leftist group in Japan).
 
-### 1.6.4. Central Asia
+### 1.4.4. Central Asia
 
 <img src="http://imgur.com/YBVng8N.png" width="1600">
 
 Almost all of the terrorist organizations operating on Central Asia have small active periods and appeared recently (1990s). The organization with a larger active period (with only two attacks registered) is the Abkhazian Separatists group.
 
-### 1.6.5. South Asia
+### 1.4.5. South Asia
 
 <img src="http://imgur.com/0z6PXG4.png" width="1600">
 
 Most of the terrorists organizations operating on South Asia are fairly recent (first attacks in the 1990s). It's also noticeable the very large number of attacks by the Taliban between 1995-2005.
 
-### 1.6.6. Southeast Asia
+### 1.4.6. Southeast Asia
 
 <img src="http://imgur.com/Ph9XN1d.png" width="1600">
 
@@ -174,7 +169,10 @@ The organizations with a larger number of attacks are:
 * Lord's Resistance Army.
 * African National Congress.
 
-### 1.2.1 Correlation analysis
+# 2 - Exploratory analysis
+
+## 2.1 Correlation analysis
+
 Number of Kills vs Attack Type
 1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
 ![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
@@ -188,9 +186,14 @@ Success vs Number of kills
 Success vs Number of perps
 ![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
+## 2.2 - Outliers
+- Very few events in history have resulted in >1000 deaths.  
+- The correlations charts point out the presence of outliers.
+- Presence of field "doubt terrorist attack"
 
 
-## 1.6 - Weekly Presentation
+
+## 3 - Weekly Presentation
 
 ## 1.7 - Action on Previous Feedback
 * Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
@@ -198,4 +201,3 @@ Success vs Number of perps
 Around 30 columns are very sparse. 
 ![Missing data per column](http://i.imgur.com/OglhADa.png)
 
-## 1.8 - Perceived Feedback
