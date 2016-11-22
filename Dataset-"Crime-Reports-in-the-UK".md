@@ -1,13 +1,7 @@
 # Dataset / Crime in England, Wales and Northern Ireland
 
 * Proposer: Miguel Sandim - @msandim - migsandim@gmail.com
-* Votes:
-
-    1. 🙋 @paulafortuna
-    2. 🙋 @kapoorabhishek24
-    3. 🙋 @ishaanraj
-    4. 🙋 @winduprasetya
-    5. 🙋 @carockets
+* Votes: @paulafortuna, @kapoorabhishek24, @ishaanraj, @winduprasetya, @carockets
 * Team members:
     1. @chaoran-chen
     2. @ssoima
@@ -23,6 +17,9 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
   * Anti social behaviour is the dominant crime type in the UK since 2010. Males get stopped and searched 11 times as often as females
   * Stored the raw data into database using a python script. Joined the “Streets” and “Outcomes” tables in database
   * Discovered opportunities for data enrichment: i) aggregated neighborhood statistics using LSOAs and ii) integration of Points of interests (POI) within a specific range of crimes
+* [[Week 02 (W47-Nov23) Crimes in the UK]] -- Main findings:
+  * The number of points of interest and stops by the police in the near of a crime differs significant between the crime types as well as between the outcome types. E.g. threfts from the person mostly happen at places with a lot of points of interest.
+  * The given location data are anonymised. In order to find out the degree of inaccuracy and to assess the effect for our aproach, we are in contact with the police of UK.
 
 ## Prediction Goals
 
