@@ -84,10 +84,7 @@ The graph shows the "fat_100g" attribute occurred in each countries, we used onl
 * Maximum value described as upper horizontal line
 * Minimum value described as lower horizontal line
 * Mean value described as thick horizontal line in the middle
-* Standard Deviation described as the whitebox
-* Dashed thin line describing a range between max value and SD
-* Outlier described as white circle above the maximum value
-
+* Suspected Outlier described as white circle above the maximum value
 
 # 2 Plans for next week
 
