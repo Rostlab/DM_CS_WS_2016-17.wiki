@@ -35,10 +35,7 @@ We considered various cases and tried to visualize them over some **Animation/Vi
 
 ##### Number of Incidents since 1970
 Please check the [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
-
 <img src="http://i.imgur.com/INw7QrR.png" width="1600">
-
-
 
 ## 1.3 - Missing values
 
