@@ -45,13 +45,63 @@ In order to understand how terrorist attacks evolved over the years, we decided 
 
 It's important to notice that 44% of the terrorist attacks don't have you information regarding the group/individuals behind it, with the field being filled with the keywords "Unknown" or "Other". Also, 3% of the terrorist attacks are not associated with an organized terrorist group ("Unaffiliated Individual(s)"). Given the scope of this analysis both these situations were not considered in this chapter.
 
-For all of the plots present in this chapter, the top 30 terrorist attacks with bigger active periods were considered. Information regarding the number of attacks was also added in the plot (next to the organization's name).
+For all of the plots present in this chapter, the top 30 terrorist organizations with bigger active periods were considered. Information regarding the number of attacks was also added in the plot (next to the organization's name).
 
 ### 1.6.1. Global data
 
+Considering all the attacks around the globe, the top 30 terrorist organizations with bigger active periods are still active in the present (with their last attack happening between 2014 and 2015). It's also noticeable that most of them started operating in the 1970s.
+
+The organizations with a larger number of attacks are:
+* Shining Path (a communist militant group in Peru).
+* Basque Fatherland and Freedom (an armed Basque nationalist and separatist organization in northern Spain and southwestern France, also known as ETA).
+* Irish Republican Army (armed movements who believe in the independence of Ireland).
+* Voluntary Armed Forces of Colombia (guerrilla movement involved in the continuing Colombian armed conflict).
+* New People's Army (armed wing of the Communist Party of the Philippines).
+
+### 1.6.2. Australasia & Oceania
+
+In Australasia and Oceania both the number of terrorists organizations and the number of attacks are very low, when compared with the other regions of the globe. All of these attacks are also very recent (the older one happening in 1991)
+
+The organizations with a larger number of attacks are:
+* Bougainville Revolutionary Army (armed organization seeking independence from Papua New Guinea).
+
+### 1.6.3. East Asia
+
+Almost all of the terrorist organizations operating on East Asia have small active periods, except for 3 (which also conducted the largest number of attacks):
+* Uighur Separatists
+* Chūkaku-ha (a Japanese far-left revolutionary group).
+* Kakurōkyō (a leftist group in Japan).
+
+### 1.6.4. Central Asia
+
+Almost all of the terrorist organizations operating on Central Asia have small active periods and appeared recently (1990s). The organization with a larger active period (with only two attacks registered) is the Abkhazian Separatists group.
+
+### 1.6.5. South Asia
+
+Most of the terrorists organizations operating on South Asia are fairly recent (first attacks in the 1990s). It's also noticeable the very large number of attacks by the Taliban between 1995-2005.
+
+### 1.6.6. Southeast Asia
+
+Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
+
+The organizations with a larger number of attacks are:
+* New People's Army
+* Abu Sayyaf Group
 
 
+### North America
 
+### Central America & Caribbean
+
+### South America
+
+### Eastern Europe
+
+### Western Europe
+
+### Middle East & North Africa
+
+### Sub-Saharan Africa
 
 <img src="http://imgur.com/D381Kcr.png" width="600">
 
