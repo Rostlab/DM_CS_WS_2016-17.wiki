@@ -198,8 +198,10 @@ Success vs Number of perps
 ## 1.7 - Action on Previous Feedback
 * Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
 * Missing data report: 
-Around 30 columns are very sparse. 
-![Missing data per column](http://i.imgur.com/OglhADa.png)
+Distribution of missing percentages.
+![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
+Around 40 columns are very sparse. 
+![Missing data per column](http://i.imgur.com/MSP0gjH.png)
 
 ## 3 - Weekly Presentation
 
