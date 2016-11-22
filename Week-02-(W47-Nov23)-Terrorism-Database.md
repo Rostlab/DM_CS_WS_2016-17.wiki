@@ -136,8 +136,8 @@ The organizations with a larger number of attacks are:
 Terrorist organizations in the Middle East are usually active for large periods, most of them with recent attacks.
 
 The organizations with a larger number of attacks are:
-* Palestinian Organizations.
-* Hamas.
+* Lord's Resistance Army.
+* African National Congress.
 
 <img src="http://imgur.com/D381Kcr.png" width="1600">
 
