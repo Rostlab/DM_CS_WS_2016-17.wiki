@@ -1,5 +1,21 @@
 # 0 - Summary
-During this week we focused on cleaning up the dataset and gaining a more in-depth understanding by looking at relationships between attributes and taking a closer look at outliers. Even though we made good progress on the cleanup, there is still more work to do. We also created a python script that allows us to create wordclouds and bar charts more easily, including the ability to select multiple intervals (e.g. creating a separate wordcloud from the brand-names of all food items that contain 0-1000, 1001-2000, 2001-max kJ of energy per 100g respectively). [TODO: add overview over outliers]
+During this week we focused on cleaning up the dataset and gaining a more in-depth understanding by looking at relationships between attributes and taking a closer look at outliers. Even though we made good progress on the cleanup, there is still more work to do. We also created a python script that allows us to create wordclouds and bar charts more easily, including the ability to select multiple intervals (e.g. creating a separate wordcloud from the brand-names of all food items that contain 0-1000, 1001-2000, 2001-max kJ of energy per 100g respectively).   
+We also found some of the important attributes and not important attributes in the dataset (need to update) for us to work on.   
+* Important attributes:   
+* * countries   
+* * fat_100g   
+* * allergens   
+* * sugar_100g   
+* * carbohydrates_100g   
+* * energy_100g   
+* * serving_size   
+* * additives   
+   
+* Not important attributes:   
+* * nutrition_grade_uk   
+* * ingredients_from_palm_oil   
+* * X.butyric.acid_100g   
+* * X.sucrose_100g
 
 # 1. Weekly Work
 ## 1.1 - Dataset cleanup
@@ -25,9 +41,6 @@ library(wordcloud)`
 2. Output wordcloud of "allergens" after cleaning:   
 ![Wordcloud allergens](http://i.imgur.com/rGbwn3w.png)   
  
-
-    [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
-
 The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex values like "250 ml (Ce produit permet de préparer 3 portions) 50 g soit 750 mL de potage". In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
 
 ### 1.2 - Relationships between Attributes
@@ -56,7 +69,11 @@ On the other hand, energy doesn't seem to correlate much with serving size.
 ### 1.3 Relationship between Allergens and Additives 
 The relationship between food additives and allergens was explored. Some of the countries like Indonesia,Luxembuorg, Saudi Arabia has more mean additive than allergens. Remaining countries (more than 70%) have more mean allergen than mean additive suggesting that more additives might cause more allergen for the food. The total number of countries which was mean additive and mean allergen were 66 in the total of which 50 were plotted for better representation.
 
-![Allergens vs Additves](http://server.myspace-shack.com/d22/groupedbar1.png)
+![Allergens vs Additves](http://server.myspace-shack.com/d22/groupedbar1.png)   
+   
+### 1.4 Histogram   
+![frequency fat_100g value appear](http://i.imgur.com/0tnHwi4.png)   
+The graph shows the frequency of value in "fat_100g" appear in dataset, the most value appear in data set is between 0 -5.
 
 ### 1.4 - Outliers
 
