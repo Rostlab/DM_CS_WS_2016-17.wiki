@@ -36,7 +36,7 @@ UK Police suspects six police forces are duplicating certain types of ASB incide
 
 **Crime type ~ average number of Stop-and-Searches and Points-of-Interest around 500m**
 
-![Crime type statistics](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-02/images/crime_types-statistics.png)
+![Crime type statistics](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-02/images/crime_type-statistics.png)
 
 **Outcome type ~ average number of Stop-and-Searches and Points-of-Interest around 500m**
 
