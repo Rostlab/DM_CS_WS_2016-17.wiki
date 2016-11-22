@@ -165,8 +165,6 @@ The organizations with a larger number of attacks are:
 * Lord's Resistance Army.
 * African National Congress.
 
-<img src="http://imgur.com/D381Kcr.png" width="1600">
-
 #### Related Variables:
 
 #### Clustering:
