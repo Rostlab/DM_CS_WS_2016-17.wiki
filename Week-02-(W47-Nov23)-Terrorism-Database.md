@@ -38,6 +38,11 @@ Very few events in history have resulted in >1000 deaths.
 
 ## 1.5 - Insights and ideas
 
+....
+## 1.6 - lol
+
+<img src="http://imgur.com/D381Kcr" width="600">
+
 #### Related Variables:
 
 #### Clustering:
