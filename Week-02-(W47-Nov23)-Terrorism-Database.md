@@ -28,19 +28,19 @@ Terrorist at attacks have been increasing over the last years. However we can se
 We considered various cases and tried to visualize them over some **Animation/Video**.
 
 #### Number of Incidents since 1970
-Please check the [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
+Please check this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
 <img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
 #### Number of Deaths over the years
-Please check the [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
+Please check this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
 #### Number of Incidents per Region
-Please check the [**Youtube Link**](https://youtu.be/J1qx72aTkW8) for a clear Analysis.
+Please check this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) for a clear Analysis.
 <img src="http://i.imgur.com/2UiySSN.png?1" width="1600">
 #### Type of Attacks evolving since 1970
-Please check the [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear Analysis.
+Please check this [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear Analysis.
 <img src="http://i.imgur.com/dvpfZ3K.png?1" width="1600">
 #### Number of Incidents per Attack Type
-Please check the [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
+Please check this [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
 <img src="http://i.imgur.com/VkZg5a1.png?1" width="1600">
 
 ## 1.4 - Which groups of terrorists are active between 1970 and the present?
