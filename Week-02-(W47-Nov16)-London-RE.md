@@ -50,6 +50,7 @@ The dataset contains 55.313 property instances with 35 attributes for each entry
 * last_published_date
 * property_report_url
 
-
+## Dataset cleanup
+The textual descriptions was present in html format. And since the tags would not have really served any actual purpose for data mining, the data was cleaned up and all html tags removed. This way there is now relatively lesser content to go over, improves readability and lowers chances of errors due to irrelevant text presence.
 
 
