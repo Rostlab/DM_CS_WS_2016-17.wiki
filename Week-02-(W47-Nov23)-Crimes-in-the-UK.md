@@ -2,7 +2,7 @@
 
 ## Summary
 
-During this week, we worked on exploring the crimes data and integrating new datasets. We learned more about i) the feature categories/values (e.g. the different outcome and crime types) ii) the process of data collection by UK Police, and iii) the accuracy of the data, especially the geo locations. In addition, we were able complement the crimes data with the aggregated “stop and search” information and Points of Interests in the UK. Afterwards, we were able to conduct descriptive statistics about crimes with respect to newly integrated information to gain a better understanding of the crimes data and to explore correlations.
+During this week, we worked on exploring the crimes data and integrating new datasets. We learned more about i) the feature categories/values (e.g. the different outcome and crime types) ii) the process of data collection by UK Police, and iii) the accuracy of the data, especially the geo locations. In addition, we were able to complement the crimes data with the aggregated “stop and search” information and Points of Interests in the UK. Afterwards, we were able to conduct descriptive statistics about crimes with respect to newly integrated information to gain a better understanding of the crimes data and to explore correlations.
 
 ## Results
 
@@ -81,7 +81,7 @@ POI categories:
 
 #### Computing Number of Stop-and-Searches and Points-of-Interest surrounding Crimes
 
-In order to detect the nearest stop and search incidents and POIs within the range of 500m from crimes, we used PostGIS, a spatial database extender for PostgreSQL. Because of performance reasons, we used as distance metric the L-infinity norm, so we could build R-tree-indixes with the coordinates of Stop-and-Search and Points-of-Interest points. After it, we could perform a fast search of surrounding points for every crime entry - which still took many hours on our local machines.
+In order to detect the nearest stop and search incidents and POIs within the range of 500m from crimes, we used PostGIS, a spatial database extender for PostgreSQL. Because of performance reasons, we used as distance metric the L-infinity norm, so we could build R-tree-indixes with the coordinates of Stop-and-Search and Points-of-Interest points. Afterwards, we were able to perform a fast search of surrounding points for every crime entry - which still took many hours on our local machines.
 
 #### Visualization with Mapbox
 
