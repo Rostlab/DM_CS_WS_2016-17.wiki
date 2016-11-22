@@ -200,6 +200,7 @@ Success vs Number of perps
 * Missing data report: 
 Distribution of missing percentages.
 ![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
+
 Around 40 columns are very sparse. 
 ![Missing data per column](http://i.imgur.com/MSP0gjH.png)
 
