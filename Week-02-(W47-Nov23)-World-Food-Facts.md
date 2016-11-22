@@ -4,7 +4,12 @@ During this week we focused on cleaning up the dataset and gaining a more in-dep
 # 1. Weekly Work
 ## 1.1 - Dataset cleanup
 
-We managed to remove commata from the end of entries where they didn't belong. [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
+We managed to remove commata from the end of entries where they didn't belong. For example in column "countries" the appropriate value content is "en:2_letter_country_name" but most of the cells value is country name (ex: Germany, Australia, United Kingdom, UK, US, etc.) and wrote in other language (not in English), such as Chinese, Deutsch, Arabic, etc., but we managed to fix the inappropriate cells content to an appropriate one. 
+* First of all, we send the output of "countries" column to a file with a condition not printing the appropriate value that contains "en:", code:
+`sink("countries.txt")
+WorldFood$countries[grep("^[^en:]", WorldFood$countries)]
+sink()`
+    [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
 
 The dataset still requires more cleanup. Some attributes contain entries with different units (e.g. "20g", "23 mL", "1 L") that should be converted into one single unit. Some of these entries contain more complex values like "250 ml (Ce produit permet de préparer 3 portions) 50 g soit 750 mL de potage". In addition, some information is written in different languages (e.g. Plastik and plastic or Milk and Lait) or spelled differently; some entries use accents while others don't, like laît vs lait.  [TODO: write down some ideas on how to solve these problems efficiently]
 
