@@ -14,8 +14,9 @@ We also found some of the important attributes and not important attributes in t
 * Not important attributes:   
 * * nutrition_grade_uk   
 * * ingredients_from_palm_oil   
-* * X.butyric.acid_100g   
-* * X.sucrose_100g
+  * X.butyric.acid_100g   
+  * X.sucrose_100g   
+We decided those attributes to be not important because those attribute have missing values between 90 to 100 %
 
 # 1. Weekly Work
 ## 1.1 - Dataset cleanup
