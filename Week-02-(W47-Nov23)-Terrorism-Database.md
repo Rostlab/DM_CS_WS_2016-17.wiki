@@ -191,13 +191,11 @@ Success vs Number of perps
 - The correlations charts point out the presence of outliers.
 - Presence of field "doubt terrorist attack"
 
-
-
-## 3 - Weekly Presentation
-
 ## 1.7 - Action on Previous Feedback
 * Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
 * Missing data report: 
 Around 30 columns are very sparse. 
 ![Missing data per column](http://i.imgur.com/OglhADa.png)
+
+## 3 - Weekly Presentation
 
