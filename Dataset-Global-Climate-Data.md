@@ -28,7 +28,7 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Spotted several missing values, clustering of values and clustering towards recent years
   * Some missing values can cause faulty data
 
-* [[Week 02 (W47-Nov24) Global Climate Dataset]] -- Main findings:
+*  -- Main findings:
   * PRCP, Tmin, Tmax patterns, for Delhi and merged Indian cities
   * PCA for dataset of Delhi
   * WB %missing values, visualization of features
