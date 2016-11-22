@@ -16,7 +16,9 @@ In this week the group focus mainly in describing the terrorism in general. We w
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
-### 1.2.2 Geo-Referential Analysis 
+### 1.1.1 
+
+### 1.1.2 Geo-Referential Analysis 
 We considered various cases and tried to visualize them over some **Animation/Video**.
 
 #### Number of Incidents since 1970
