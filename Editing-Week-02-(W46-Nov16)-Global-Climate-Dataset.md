@@ -1,8 +1,8 @@
 # Editing Week 02 (W47 Nov16) Global Climate Dataset
 
 ## 1 - Summary
-This week we digged deeper into our datasets. First we created functions to extract and manipulate our data efficiently and fast. This helped us obtain better control of our data. We then explored more features in our dataset and used various visualization methods to understand better our data, find patterns, outliers and possibly faulty data. Additionally, we quantified the missing values for our datasets and figured out ways to fill them. We applied transformations in the data to convert them into a useful format that can be correlated with features from other datasets. At the same time we merged smaller datasets into one to gather collective information. In particular, besides the features examined in previous week (minimum and maximum Temperatures) we explored the feature of Precipitation. We also decided to focus our analysis to India, as it is a country with big variations and the climate change effect is apparent. We picked datasets derived from the 7 biggest Indian cities, we examined them separately but also merged as one. At the same time we extended our research into the dataset of World Bank. We analysed the dataset and extracted information related to India, to prepare the ground for features correlation and prediction.
-
+This week we digged deeper into our datasets. First we created functions to extract and manipulate our data efficiently and fast. This helped us obtain better control of our data. We then explored more features in our dataset and used various visualization methods to understand better our data, find patterns, outliers and possibly faulty data. Additionally, we quantified the missing values for our datasets and figured out ways to fill them. We applied transformations in the data to convert them into a useful format that can be correlated with features from other datasets. At the same time we merged smaller datasets into one to gather collective information. In particular, besides the features examined in previous week (minimum and maximum Temperatures) we explored the feature of Precipitation. We also decided to focus our analysis to India, as it is a country with big variations and the climate change effect is apparent. We picked datasets derived from the 7 biggest Indian cities, we examined them separately but also merged as one. At the same time we extended our research into the dataset of World Bank. We analysed the dataset and extracted information related to India, to prepare the ground for features correlation and prediction. Finally we applied PCA analysis to 3 core features of Delhi (Tmin, Tmax and PRCP).
+.
 ## 2 - Dataset Stats (Reminder)
 **Global Climate Data (GCD) : Main Dataset**
 * Number of files: 100.791
@@ -26,6 +26,7 @@ This week we digged deeper into our datasets. First we created functions to extr
 * Filled missing values
 * Extracted datasets related to India from GCD and WB. Applied transformations to turn them correlatable
 * Explored features of WB and visualized
+* Applied Data Analysis methods to 3 core features of GCD
 
 ## 4 - Pre-Processing Methodology
 Our dataset takes the form of multiple .dly files. Even though we can read these files as documents the format is unstructured. Thus our way of processing them is column-character-wise. The format of each entry is explained in the previous week Wiki. We will explain here shortly our methodology we follow to turn this unstructured format into a structured one. The steps we follow in Python:
@@ -124,7 +125,10 @@ At the same time, we attempted to fill in the missing values for electricity pro
 *Electricity production sources for India yearly with filled missing values*
 
 ## 7 - Data Analysis
+We selected 3 core features of the GCD dataset (Tmin, Tmax and PRCP) for Delhi to apply some data analysis methods.
 
+![box](https://raw.githubusercontent.com/magiob/DataMining/74afada767fd6def6e9b0b02ad588dbeb6ce69e2/Box%20plot.jpg)
+*Box plot of 3 features with daily data (PRCP, Tmax/HT, Tmin/LT) for Delhi*
 
 ## 8 - Next Week Goals
 * Correlate data from the two datasets
