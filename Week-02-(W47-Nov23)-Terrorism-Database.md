@@ -30,6 +30,7 @@ Visualization are done considering diffrent features, we considered number incid
 #### Number of Incidents since 1970
 Please check this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
 <img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
+As we can see from the video, there has been a sudden increase in the number of incidents from mid 1980s and then a decrease from mid 1997 to 2005, after that the incidents increases dramatically.
 #### Number of Deaths over the years
 Please check this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
