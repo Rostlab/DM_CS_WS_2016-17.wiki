@@ -9,9 +9,14 @@ We also found some of the important attributes and not important attributes in t
  * carbohydrates_100g   
  * energy_100g   
  * serving_size   
- * additives   
+ * additives
+ * packaging
+ * sodium_100g   
    
 * Not important attributes:   
+ * code
+ * url
+ * creator
  * nutrition_grade_uk   
  * ingredients_from_palm_oil   
  * X.butyric.acid_100g   
