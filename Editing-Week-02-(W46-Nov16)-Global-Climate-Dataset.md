@@ -125,10 +125,26 @@ At the same time, we attempted to fill in the missing values for electricity pro
 *Electricity production sources for India yearly with filled missing values*
 
 ## 7 - Data Analysis
-We selected 3 core features of the GCD dataset (Tmin, Tmax and PRCP) for Delhi to apply some data analysis methods.
+We selected 3 core features of the GCD dataset (Tmin, Tmax and PRCP) for Delhi to apply some data analysis methods. We present our results in this section.
+First we visualized our feature matrix to examine the sparsity. The figure below is the sparse representation of our matrix. It shows that we have 50205 number of complete data out of 25568*3 of the total, which translates to 65.45% of available data.
+![Sparsity Matrix](https://raw.githubusercontent.com/magiob/DataMining/affca068544477ac744188c5fcdfebd8367a0c05/Sparsity.png)
+
+By applying PCA analysis we created the following graph. This graph is useful if the first two principal coordinates do not explain enough of the variance in the data hence includes all the 3 principle components in the data. All three variables are represented in this tri-plot by a vector, and the direction and length of the vector indicate how each variable contributes to the two principal components in the plot. For example, the first principal component, on the horizontal axis, has positive coefficients for all three variables.The largest coefficients in the first principal component are the third and seventh elements, corresponding to the variables Low temperature and Precipitation.
+
+![3dpca](https://raw.githubusercontent.com/magiob/DataMining/affca068544477ac744188c5fcdfebd8367a0c05/3DPCAwithvariables.jpg)
+
+Next is the Box plot which represents how the values of variables like precipitation , high temperature and low temperature lie around mean in different years.
 
 ![box](https://raw.githubusercontent.com/magiob/DataMining/74afada767fd6def6e9b0b02ad588dbeb6ce69e2/Box%20plot.jpg)
-*Box plot of 3 features with daily data (PRCP, Tmax/HT, Tmin/LT) for Delhi*
+*Box plot of 3 features with yearly data (PRCP, Tmax/HT, Tmin/LT) for Delhi*
+
+In order to explain variance we created a pareto. This screen plot only shows the first 2 (instead of the total 3) components that explain 95% of the total variance. The only clear break in the amount of variance accounted for by each component is between the first and second component. However, the first component by itself explains less than 40% of the variance, so more components might be needed. You can see that the first principal components explain roughly two-thirds of the total variability in the standardized ratings, so that might be a reasonable way to reduce the dimensions. Below the pareto, a figure of the two components scores is also illustrated.
+
+![pareto](https://raw.githubusercontent.com/magiob/DataMining/affca068544477ac744188c5fcdfebd8367a0c05/paretoexplainingvariance.jpg)
+*Pareto of two components for Delhi*
+
+![Score](https://raw.githubusercontent.com/magiob/DataMining/affca068544477ac744188c5fcdfebd8367a0c05/score.png)
+*Score of two components for Delhi*
 
 ## 8 - Next Week Goals
 * Correlate data from the two datasets
