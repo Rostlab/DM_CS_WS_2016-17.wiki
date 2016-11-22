@@ -139,7 +139,7 @@ The organizations with a larger number of attacks are:
 * Palestinian Organizations.
 * Hamas.
 
-<img src="http://imgur.com/D381Kcr.png" width="1500">
+<img src="http://imgur.com/D381Kcr.png" width="1200">
 
 #### Related Variables:
 
