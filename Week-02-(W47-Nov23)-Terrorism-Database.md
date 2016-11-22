@@ -26,11 +26,22 @@ Terrorist attacks have been increasing over the last years. However, we can see 
 
 ### 1.3 Geo-Referential Analysis 
 We considered various cases and tried to visualize them over some **Animation/Video**.
-Visualization are done considering diffrent features, we considered number incidents per year and how they are fluctuating that is increasing or decreasing, number of deaths that happened in these incidents, number of incidents happended per region, type of attacks (Assassination, Bombing, Kidnapping...) terrorists use, and number of incidents relating to the attack type. 
+Visualization are done considering different features, we considered number incidents per year and how they are fluctuating that is increasing or decreasing, number of deaths that happened in these incidents, number of incidents happended per region, type of attacks (Assassination, Bombing, Kidnapping...) terrorists use, and number of incidents relating to the attack type. 
+
 #### Number of Incidents since 1970
 Please check this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
 <img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
 As we can see from the video, there has been a sudden increase in the number of incidents from mid 1980s and then a decrease from mid 1997 to 2005, after that the incidents increases dramatically.
+
+We can see some tendencies more in detail:
+- Terrorism has been a constant in North America, Central Europe and Philippines. 
+- From 1980 to 2000 terrorist attacks ocurred in Latin America countries (like Chile or Peru). But after this period we can see that it is still active until the present in Colombia.
+- Also in South America we can see some significant activities until 2000.
+- In 1977 terrorist attacks become more frequent in the Middle East.
+- In 1988 in India.
+- In 1978 it starts to appear in the Southern part of Africa, becoming more general all over the continent in 1991, and significantly diminuishing in 2004. From 2006 to the present it becomes more common in Central Africa.
+- Finally, in Australia terrorist attacks are quite rare. 
+
 #### Number of Deaths over the years
 Please check this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
