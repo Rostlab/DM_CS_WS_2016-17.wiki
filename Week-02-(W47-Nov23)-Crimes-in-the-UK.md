@@ -48,7 +48,7 @@ This section provides detailed information about the activities and tasks the te
 
 #### Overruled Neighborhood Statistics
 
-We decided not to include the neighborhood statistics based on LSOA, as we found out that the neighborhood statistics are unfortunately not up to date (mostly till 2011)
+We decided not to include the neighborhood statistics based on LSOA, as we found out that the neighborhood statistics are unfortunately not up to date (mostly till 2011).
 
 #### Use of Points-of-Interest
 
