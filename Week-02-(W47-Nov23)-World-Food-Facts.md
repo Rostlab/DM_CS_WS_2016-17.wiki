@@ -6,6 +6,7 @@ During this week we focused on cleaning up the dataset and gaining a more in-dep
 
 We managed to remove commata from the end of entries where they didn't belong. For example in column "countries" the appropriate value content is "en:2_letter_country_name" but most of the cells value is country name (ex: Germany, Australia, United Kingdom, UK, US, etc.) and wrote in other language (not in English), such as Chinese, Deutsch, Arabic, etc., but we managed to fix the inappropriate cells content to an appropriate one. 
 * First of all, we send the output of "countries" column to a file with a condition not printing the appropriate value that contains "en:", code:
+
 `sink("countries.txt")
 WorldFood$countries[grep("^[^en:]", WorldFood$countries)]
 sink()`
