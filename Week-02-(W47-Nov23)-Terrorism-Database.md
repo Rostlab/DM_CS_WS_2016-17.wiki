@@ -194,12 +194,16 @@ The organizations with a larger number of attacks are:
 
 # 2 - Exploratory analysis
 
+In order to have more insights about the data we also continued doing some exploratory of the data. We use pearson correlation and respective plots to check if the several variables are associated.
+
 ## 2.1 Correlation analysis
-This will help to find the related criterion for future analysis tasks and predictions.
+
 ### Number of Kills vs Attack Type
 
-1 = ASSASSINATION 2 = ARMED ASSAULT 3 = BOMBING/EXPLOSION 4 = HIJACKING 5 = HOSTAGE TAKING (BARRICADE INCIDENT) 6 = HOSTAGE TAKING (KIDNAPPING) 7 = FACILITY / INFRASTRUCTURE ATTACK 8 = UNARMED ASSAULT 9 = UNKNOWN
 ![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
+
+Legend
+1 = Assassinations; 2 = Armed Assault; 3 = Bombing/Explosion; 4 = Hijacking; 5 = Hostage taking (barricade incident); 6 = Hostage taking (kidnapping); 7 = Facility / Infrastructure attack; 8 = Unarmed assault; 9 = Unknown
 
 ### Number of kills vs Number of attackers
 ![Number of kills vs Number of perps](http://i.imgur.com/nEpYmiH.png)
