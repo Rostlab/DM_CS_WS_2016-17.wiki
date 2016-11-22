@@ -225,6 +225,7 @@ Besides, we also conducted analysis about all the missing values frequencies. In
 The distribution of missing percentages is presented in the next plot:
 
 ![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
+
 We concluded that around 40 columns are very sparse. 
 
 It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
