@@ -16,7 +16,9 @@ In this week the group focus mainly in describing the terrorism in general. We w
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
-### 1.1.1 
+### 1.1.1 Number of attacks over time 
+Terrorist at attacks have been increasing over the last years. However we can see that from 2014 to 2015 this number decreased.
+![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 
 ### 1.1.2 Geo-Referential Analysis 
 We considered various cases and tried to visualize them over some **Animation/Video**.
