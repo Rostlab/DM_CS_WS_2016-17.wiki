@@ -82,16 +82,22 @@ Most of the terrorists organizations operating on South Asia are fairly recent (
 
 ### 1.6.6. Southeast Asia
 
-Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
+Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions). **Maybe comment on the muslim organizations?**
 
 The organizations with a larger number of attacks are:
-* New People's Army
-* Abu Sayyaf Group
-
+* New People's Army (armed wing of the Communist Party of the Philippines).
+* Abu Sayyaf Group (jihadist group from the southwestern part of the Philippines).
 
 ### North America
 
+Terrorist organizations in North America seem more frequently associated with racist motivations (Ku Klux Klan, White Extremists, Neo-Nazi Group, Black liberation Army). Almost all of the organizations were extinct by 2000.
+
 ### Central America & Caribbean
+
+Most of the terrorist activity in Central America was between 1978 and 1997, with only two groups being active after 2000.
+
+The organizations with a larger number of attacks is:
+* Frente Farabundo Martí para la Liberación Nacional (was one of the two major political parties in El Salvador).
 
 ### South America
 
@@ -103,7 +109,7 @@ The organizations with a larger number of attacks are:
 
 ### Sub-Saharan Africa
 
-<img src="http://imgur.com/D381Kcr.png" width="600">
+<img src="http://imgur.com/D381Kcr.png" width="1000">
 
 #### Related Variables:
 
