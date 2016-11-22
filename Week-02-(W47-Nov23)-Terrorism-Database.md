@@ -121,7 +121,7 @@ Most of the terrorists organizations operating on South Asia are fairly recent (
 
 <img src="http://imgur.com/Ph9XN1d.png" width="1600">
 
-Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions). **Maybe comment on the muslim organizations?**
+Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
 
 The organizations with a larger number of attacks are:
 * New People's Army (armed wing of the Communist Party of the Philippines).
