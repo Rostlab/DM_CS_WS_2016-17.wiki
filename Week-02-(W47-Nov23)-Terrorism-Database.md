@@ -58,6 +58,9 @@ But even important is to notice that the labels in the data do not match the coo
 #### Type of Attacks evolving since 1970
 Please check this [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear Analysis.
 <img src="http://i.imgur.com/dvpfZ3K.png?1" width="1600">
+
+No particular pattern had appear from this video. However it could be interesting to check in the next weeks if the type of attacks correlates with the region or the terrorist group.
+
 #### Number of Incidents per Attack Type
 Please check this [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
 <img src="http://i.imgur.com/VkZg5a1.png?1" width="1600">
