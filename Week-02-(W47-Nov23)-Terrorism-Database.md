@@ -214,20 +214,22 @@ Legend
 ### Success vs Number of perps
 ![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
-## 2.2 - Outliers
+## 2.2 - Action on Previous Feedback - Outliers
 
 From the last week we alread add discovered that there is very few events in history have resulted in >1000 deaths.  
-For this week, from the visual analysis of the correlation plots we can see that there are outliers present in the data. This values can have a great impact in the correlation value, therefore, this should be analysed and solved in the futur.
-It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
+For this week, from the visual analysis of the correlation plots we can see that there are outliers present in the data. This values can have a great impact in the correlation value, therefore, this should be analysed and solved in the future.
+Besides, we also conducted analysis about all the missing values frequencies. In the next plot we can see the percentage of missing values for each variable.
 
-## 1.7 - Action on Previous Feedback
-* Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
-* Missing data report: 
-Distribution of missing percentages.
+![Missing data per column](http://i.imgur.com/MSP0gjH.png)
+
+The distribution of missing percentages is presented in the next plot:
+
 ![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
 
-Around 40 columns are very sparse. 
-![Missing data per column](http://i.imgur.com/MSP0gjH.png)
+We concluded that around 40 columns are very sparse. 
+
+It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
+
 
 ## 3 - Weekly Presentation
 
