@@ -59,7 +59,16 @@ The relationship between food additives and allergens was explored. Some of the 
 ![Allergens vs Additves](http://server.myspace-shack.com/d22/groupedbar1.png)
 
 ### 1.4 - Outliers
-[TODO: write all the info we gathered on outliers]
+
+We managed to find outliers in "fat_100g" based on "countries" attribute, as shows in graph below:   
+![fat_100g outliers based on countries](http://i.imgur.com/Bq1WqAh.png)   
+The graph shows the "fat_100g" attribute occurred in each countries, we used only rows 1 - 5000 because if add more rows, the graph will not be feasible due to increasing the x axis and the filling which is shows the information of countries and plot. Graph above shows the maximum, minimum, mean, standard deviation and outlier.   
+* Maximum value described as upper horizontal line
+* Minimum value described as lower horizontal line
+* Mean value described as thick horizontal line in the middle
+* Standard Deviation described as the whitebox
+* Dashed thin line describing a range between max value and SD
+* Outlier described as white circle above the maximum value
 
 
 # 2 Plans for next week
