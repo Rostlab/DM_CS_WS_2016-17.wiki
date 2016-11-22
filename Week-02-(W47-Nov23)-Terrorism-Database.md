@@ -49,6 +49,8 @@ For all of the plots present in this chapter, the top 30 terrorist organizations
 
 ### 1.6.1. Global data
 
+<img src="http://imgur.com/nFj998P.png" width="1600">
+
 Considering all the attacks around the globe, the top 30 terrorist organizations with bigger active periods are still active in the present (with their last attack happening between 2014 and 2015). It's also noticeable that most of them started operating in the 1970s.
 
 The organizations with a larger number of attacks are:
@@ -60,12 +62,16 @@ The organizations with a larger number of attacks are:
 
 ### 1.6.2. Australasia & Oceania
 
+<img src="http://imgur.com/HxBc26J.png" width="1600">
+
 In Australasia and Oceania both the number of terrorists organizations and the number of attacks are very low, when compared with the other regions of the globe. All of these attacks are also very recent (the older one happening in 1991)
 
 The organizations with a larger number of attacks are:
 * Bougainville Revolutionary Army (armed organization seeking independence from Papua New Guinea).
 
 ### 1.6.3. East Asia
+
+<img src="http://imgur.com/ki3MmEi.png" width="1600">
 
 Almost all of the terrorist organizations operating on East Asia have small active periods, except for 3 (which also conducted the largest number of attacks):
 * Uighur Separatists
@@ -74,13 +80,19 @@ Almost all of the terrorist organizations operating on East Asia have small acti
 
 ### 1.6.4. Central Asia
 
+<img src="http://imgur.com/YBVng8N.png" width="1600">
+
 Almost all of the terrorist organizations operating on Central Asia have small active periods and appeared recently (1990s). The organization with a larger active period (with only two attacks registered) is the Abkhazian Separatists group.
 
 ### 1.6.5. South Asia
 
+<img src="http://imgur.com/0z6PXG4.png" width="1600">
+
 Most of the terrorists organizations operating on South Asia are fairly recent (first attacks in the 1990s). It's also noticeable the very large number of attacks by the Taliban between 1995-2005.
 
 ### 1.6.6. Southeast Asia
+
+<img src="http://imgur.com/Ph9XN1d.png" width="1600">
 
 Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions). **Maybe comment on the muslim organizations?**
 
@@ -90,9 +102,13 @@ The organizations with a larger number of attacks are:
 
 ### North America
 
+<img src="http://imgur.com/pnXqJZx.png" width="1600">
+
 Terrorist organizations in North America seem more frequently associated with racist motivations (Ku Klux Klan, White Extremists, Neo-Nazi Group, Black liberation Army). Almost all of the organizations were extinct by 2000.
 
 ### Central America & Caribbean
+
+<img src="http://imgur.com/JfhM8TN.png" width="1600">
 
 Most of the terrorist activity in Central America was between 1978 and 1997, with only two groups being active after 2000.
 
@@ -100,6 +116,8 @@ The organizations with a larger number of attacks is:
 * Frente Farabundo Martí para la Liberación Nacional (was one of the two major political parties in El Salvador).
 
 ### South America
+
+<img src="http://imgur.com/J4vjM6T.png" width="1600">
 
 Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
 
@@ -109,6 +127,8 @@ The organizations with a larger number of attacks are:
 
 ### Eastern Europe
 
+<img src="http://imgur.com/DI3NLvi.png" width="1600">
+
 The terrorism in Eastern Europe follows a different pattern from the remaining regions, as most of of its terrorism activity happened after 2000.
 
 The organizations with a larger number of attacks are:
@@ -116,6 +136,8 @@ The organizations with a larger number of attacks are:
 * Donetsk People's Republic.
 
 ### Western Europe
+
+<img src="http://imgur.com/jkbxa5H.png" width="1600">
 
 Terrorist organizations in Western Europe are usually active for large periods, some with recent attacks.
 
@@ -125,6 +147,8 @@ The organizations with a larger number of attacks are:
 
 ### Middle East & North Africa
 
+<img src="http://imgur.com/pBRLFMk.png" width="1600">
+
 Terrorist organizations in the Middle East are usually active for large periods, some with recent attacks.
 
 The organizations with a larger number of attacks are:
@@ -132,6 +156,8 @@ The organizations with a larger number of attacks are:
 * Hamas.
 
 ### Sub-Saharan Africa
+
+<img src="http://imgur.com/VNrROzm.png" width="1600">
 
 Terrorist organizations in the Middle East are usually active for large periods, most of them with recent attacks.
 
