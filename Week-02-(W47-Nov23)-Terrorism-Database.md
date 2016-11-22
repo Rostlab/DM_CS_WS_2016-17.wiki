@@ -109,7 +109,7 @@ The organizations with a larger number of attacks is:
 
 ### Sub-Saharan Africa
 
-<img src="http://imgur.com/D381Kcr.png" width="1000">
+<img src="http://imgur.com/D381Kcr.png" width="1200">
 
 #### Related Variables:
 
