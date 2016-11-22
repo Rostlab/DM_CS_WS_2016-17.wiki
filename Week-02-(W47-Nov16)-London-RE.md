@@ -23,9 +23,12 @@ The dataset contains 55.313 property instances with 35 attributes for each entry
 * post_town (note: all 'London')
 * street_name
 
-#### Locations that the listings are located at:
+#### Locations of listings:
 ![location of listings plotted on Google Maps](http://i.imgur.com/mF0RUcf.png)
+From this map plotting it is fairly easy to conclude that the majority of the listings are located in the center of London. Which leads to another conclusion that this is the reason why the average of prices for these listings is higher than the general average.
 
+![Agent locations](http://i.imgur.com/fzNTXtp.png)
+Apart from a few outliers, most of the agents are located in and around the center of London.
 ### property features
 * available_from_date
 * description
