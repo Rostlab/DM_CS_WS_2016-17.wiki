@@ -18,8 +18,8 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
   * Stored the raw data into database using a python script. Joined the “Streets” and “Outcomes” tables in database
   * Discovered opportunities for data enrichment: i) aggregated neighborhood statistics using LSOAs and ii) integration of Points of interests (POI) within a specific range of crimes
 * [[Week 02 (W47-Nov23) Crimes in the UK]] -- Main findings:
-  * The number of points of interest and stops by the police in the near of a crime differs significant between the crime types as well as between the outcome types. E.g. threfts from the person mostly happen at places with a lot of points of interest.
-  * The given location data are anonymised. In order to find out the degree of inaccuracy and to assess the effect for our aproach, we are in contact with the police of UK.
+  * The number of points of interest and stops by the police in the near of a crime differs significantly between the crime types as well as between the outcome types. E.g. thefts from the person mostly happen at places with a lot of points of interest.
+  * The given location data are anonymised. In order to find out the degree of inaccuracy and to assess the effect on our approach, we are in contact with the police of UK.
 
 ## Prediction Goals
 
