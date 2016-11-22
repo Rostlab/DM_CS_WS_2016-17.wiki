@@ -65,10 +65,18 @@ The relationship between food additives and allergens was explored. Some of the 
 # 2 Plans for next week
 
 ## 2.1 Further clean the dataset
+
 * convert serving sizes into one unit (probably gram since that's what most entries use)
-* Translate multi-language entries to English
+* Translate multi-language entries, like packaging, to English
 
 ## 2.2 Look into more connections between variables
+
+* After doing the remaining cleanup look for correlations with the cleaned data, e.g. how packaging correlates with serving size
+
+## 2.3 Others
+
+* Use GPS data (from a separate dataset) to visualize information by country on a map
+* Try to classify food items by commonalities that aren't an attribute yet (e.g. 'candy', 'meat product' and others)
 
 ### 1.1.2 - Dataset description
 
