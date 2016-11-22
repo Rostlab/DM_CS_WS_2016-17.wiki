@@ -53,8 +53,13 @@ Foods with high sugar content seem to have a low serving size (in gram). This co
 On the other hand, energy doesn't seem to correlate much with serving size.
 ![energy by serving size](http://i.imgur.com/nsaJHBd.png)
 
+1.3 Other Observations 
+![Allergens vs Additves](http://i66.tinypic.com/116kkyd.png)
+
 ### 1.3 - Outliers
 [TODO: write all the info we gathered on outliers]
+
+
 
 ### 1.1.2 - Dataset description
 
