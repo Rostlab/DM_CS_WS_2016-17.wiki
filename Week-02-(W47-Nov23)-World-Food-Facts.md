@@ -9,6 +9,9 @@ We managed to remove commata from the end of entries where they didn't belong. F
 `sink("countries.txt")  
 WorldFood$countries[grep("^[^en:]", WorldFood$countries)]  
 sink()`
+* Then, search the 2 letter country name (ex: DE for Germany, etc)
+* Replace the inappropriate values to an appropriate values, code:  
+`dataframe$attribute[dataframe$attribute == "France"] <- "en:FR"`
 
 
     [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
