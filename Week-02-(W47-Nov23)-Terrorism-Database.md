@@ -53,7 +53,7 @@ Here, The Red circles denote incidents with deaths greater than 50, blue for inc
 Please check this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) for a clear Analysis.
 <img src="http://i.imgur.com/2UiySSN.png?1" width="1600">
 The regions which are adversely imapacted are 'Middle east', 'North America', 'South America', 'South and South-east Asia', 'Africa' and 'Western Europe'.
-But even important is to notice that the labels in the data do not match the coordinates in the map. We should check on the reason for this.
+But even important is to notice that the labels in the data do not match the coordinates in the map. We should check on the reason for this and decide if this labels are valid.
 
 #### Type of Attacks evolving since 1970
 Please check this [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear Analysis.
