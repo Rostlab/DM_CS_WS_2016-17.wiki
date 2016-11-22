@@ -101,15 +101,45 @@ The organizations with a larger number of attacks is:
 
 ### South America
 
+Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
+
+The organizations with a larger number of attacks are:
+* Shining Path (a communist militant group in Peru).
+* National Liberation Army (group involved in the Colombian armed conflict).
+
 ### Eastern Europe
+
+The terrorism in Eastern Europe follows a different pattern from the remaining regions, as most of of its terrorism activity happened after 2000.
+
+The organizations with a larger number of attacks are:
+* Chechen Rebels.
+* Donetsk People's Republic.
 
 ### Western Europe
 
+Terrorist organizations in Western Europe are usually active for large periods, some with recent attacks.
+
+The organizations with a larger number of attacks are:
+* Basque Fatherland and Freedom (an armed Basque nationalist and separatist organization in northern Spain and southwestern France, also known as ETA).
+* Irish Republican Army (armed movements who believe in the independence of Ireland).
+
 ### Middle East & North Africa
+
+Terrorist organizations in the Middle East are usually active for large periods, some with recent attacks.
+
+The organizations with a larger number of attacks are:
+* Palestinian Organizations.
+* Hamas.
 
 ### Sub-Saharan Africa
 
-<img src="http://imgur.com/D381Kcr.png" width="1200">
+Terrorist organizations in the Middle East are usually active for large periods, most of them with recent attacks.
+
+The organizations with a larger number of attacks are:
+* Palestinian Organizations.
+* Hamas.
+
+<img src="http://imgur.com/D381Kcr.png" width="1500">
 
 #### Related Variables:
 
