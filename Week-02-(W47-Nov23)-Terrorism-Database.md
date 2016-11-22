@@ -215,9 +215,10 @@ Legend
 ![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
 ## 2.2 - Outliers
-- Very few events in history have resulted in >1000 deaths.  
-- The correlations charts point out the presence of outliers.
-- Presence of field "doubt terrorist attack"
+
+From the last week we alread add discovered that there is very few events in history have resulted in >1000 deaths.  
+For this week, from the visual analysis of the correlation plots we can see that there are outliers present in the data. This values can have a great impact in the correlation value, therefore, this should be analysed and solved in the futur.
+It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
 
 ## 1.7 - Action on Previous Feedback
 * Discrepancies seen in some plots due to ordering used by python dict. Data backs up the plots. The axes need to be sorted. 
