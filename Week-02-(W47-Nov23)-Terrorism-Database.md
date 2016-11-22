@@ -34,7 +34,7 @@ Success vs Number of perps
 We considered various cases and tried to visualize them over some **Animation/Video**.
 
 ##### Number of Incidents since 1970
-Please check the [Youtube Link](https://youtu.be/mLNmxqHeoV8) for a clear Analysis.
+Please check the [![Youtube Link](https://img.youtube.com/vi/mLNmxqHeoV8/0.jpg)](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
 
 ![](http://i.imgur.com/INw7QrR.png) 
 
