@@ -36,7 +36,7 @@ As we can see from the video, there has been a sudden increase in the number of 
 We can see some tendencies more in detail:
 - Terrorism has been a constant in North America, Central Europe and Philippines. 
 - From 1980 to 2000 terrorist attacks ocurred in Latin America countries (like Chile or Peru). But after this period we can see that it is still active until the present in Colombia.
-- Also in South America we can see some significant activities until 2000.
+- Also in South America we can see some significant activities from 1970 and becoming rare after 2000.
 - In 1977 terrorist attacks become more frequent in the Middle East.
 - In 1988 in India.
 - In 1978 it starts to appear in the Southern part of Africa, becoming more general all over the continent in 1991, and significantly diminuishing in 2004. From 2006 to the present it becomes more common in Central Africa.
