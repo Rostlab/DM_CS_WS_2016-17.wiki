@@ -9,10 +9,22 @@ We managed to remove commata from the end of entries where they didn't belong. F
 `sink("countries.txt")  
 WorldFood$countries[grep("^[^en:]", WorldFood$countries)]  
 sink()`
-* Then, search the 2 letter country name (ex: DE for Germany, etc)
-* Replace the inappropriate values to an appropriate values, code:  
+1. Then, search the 2 letter country name (ex: DE for Germany, etc)
+2. Replace the inappropriate values to an appropriate values, code:  
 `dataframe$attribute[dataframe$attribute == "France"] <- "en:FR"`
-
+3. Output countries column before replacement:
+![Before Replacement](http://i.imgur.com/Ahg8UD9.png)  
+4. Output countries column after replacement:  
+![After replacement](http://i.imgur.com/7cEKnxB.png)   
+We also managed to remove words stopword(English), punctuation in "allergens" attribute.   
+1. First, load library NLP (Natural Language Processing), tm (text mining), snowballC, wordcloud, code:   
+`library(NLP)   
+library(tm)   
+library(SnowballC)   
+library(wordcloud)`   
+2. Output wordcloud of "allergens" after cleaning:   
+![Wordcloud allergens](http://i.imgur.com/rGbwn3w.png)   
+ 
 
     [TODO: Describe how we did it, talk about what else we did; I think we cleaned some country info, right?]
 
