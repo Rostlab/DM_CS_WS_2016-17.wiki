@@ -109,7 +109,7 @@ The WB dataset contains important features about pollution, emissions and other 
 ![wbmissing](https://github.com/magiob/DataMining/blob/master/wbdatamissing.png?raw=true)
 *Missing values in matrix of features for WB dataset*
 
-Following we decided to pick and visualize some specific features. We decided to examine the CO2 emissions, as well as the electricity production sources in India. It is obvious from the graph below that India's electricity production depends a lot on coal, which has severe effects on the environment.
+Following we decided to pick and visualize some specific features. We decided to examine the CO2 emissions, as well as the electricity production sources in India. It is obvious from the graph below that India's electricity production depends a lot on coal, which has severe effects on the environment. At the same time, we attempted to fill in the missing values for electricity production. Our interpolation attempts failed so for now we only did forward filling and backwards for the remaining ones. We plan to apply more accurate methods like spline and quadratic next week. What we did for now is repeat the previous available value to the next missing one. 
 
 ![electricityproduction](https://github.com/magiob/DataMining/blob/master/electricity.png?raw=true)
 *Electricity production sources for India yearly*
@@ -118,11 +118,6 @@ Further we visualized the feature of CO2 emissions in India and compared it with
 
 ![co2](https://github.com/magiob/DataMining/blob/master/co2.png?raw=true)
 *CO2 emissions globally and in India yearly*
-
-At the same time, we attempted to fill in the missing values for electricity production. Our interpolation attempts failed so for now we only did forward filling and backwards for the remaining ones. We plan to apply more accurate methods like spline and quadratic next week. What we did for now is repeat the previous available value to the next missing one. The visualized results are shown below:
-
-![electricityfilled](https://github.com/magiob/DataMining/blob/master/electricityfilled.png?raw=true)
-*Electricity production sources for India yearly with filled missing values*
 
 ## 7 - Data Analysis
 We selected 3 core features of the GCD dataset (Tmin, Tmax and PRCP) for Delhi to apply some data analysis methods. We present our results in this section.
