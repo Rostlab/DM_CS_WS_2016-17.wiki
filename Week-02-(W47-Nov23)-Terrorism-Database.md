@@ -45,6 +45,7 @@ Please check this [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear A
 #### Number of Incidents per Attack Type
 Please check this [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
 <img src="http://i.imgur.com/VkZg5a1.png?1" width="1600">
+From the above two videos regarding attack types, we can see that major type of attacks used by terrorists are 'Armed Assault', 'Assassination', 'Bombing/Explosion', 'Infrastructure Attack' and 'Kidnapping'.
 
 ## 1.4 - Which groups of terrorists are active between 1970 and the present?
 
