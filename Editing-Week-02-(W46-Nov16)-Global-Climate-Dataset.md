@@ -116,3 +116,4 @@ Following we decided to pick and visualize some specific features. We decided to
 Further we visualized the feature of CO2 emissions in India and compared it with the global one. The graphs follow the same trend. The emissions increased almost exponentially over the years and tend to stabilize the recent years both globally and in India. 
 
 ![co2](https://github.com/magiob/DataMining/blob/master/co2.png?raw=true)
+*CO2 emissions globally and in India yearly*
