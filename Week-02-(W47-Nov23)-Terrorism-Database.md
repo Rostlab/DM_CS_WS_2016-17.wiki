@@ -30,6 +30,15 @@ Success vs Number of kills
 Success vs Number of perps
 ![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
 
+### 1.2.2 Geo-Referential Analysis 
+We considered various cases and tried to visualize them over some **Animation/Video**.
+
+##### Number of Incidents since 1970
+Please check the [Youtube Link](https://youtu.be/mLNmxqHeoV8) for a clear Analysis.
+
+![](http://i.imgur.com/INw7QrR.png) 
+
+
 ## 1.3 - Missing values
 
 
