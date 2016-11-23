@@ -75,7 +75,7 @@ From the above two videos regarding attack types, we can see that major type of 
 
 In order to understand how terrorist attacks evolved over the years, we decided to analyze the active periods of terrorist groups in several regions. We define here active period of a terrorist group as the time period between the first recorded attack and the last in the terrorism database.
 
-It's important to notice that 44% of the terrorist attacks don't have you information regarding the group/individuals behind it, with the field being filled with the keywords "Unknown" or "Other". Also, 3% of the terrorist attacks are not associated with an organized terrorist group ("Unaffiliated Individual(s)"). Given the scope of this analysis both these situations were not considered in this chapter.
+It's important to notice that 44% of the terrorist attacks do not have information regarding the group/individuals behind it, with the field being filled with the keywords "Unknown" or "Other". Also, 3% of the terrorist attacks are not associated with an organized terrorist group ("Unaffiliated Individual(s)"). Given the scope of this analysis both these situations were not considered in this chapter.
 
 For all of the plots present in this chapter, the top 30 terrorist organizations with bigger active periods were considered. Information regarding the number of attacks was also added in the plot (next to the organization's name).
 
