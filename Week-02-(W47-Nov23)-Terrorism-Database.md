@@ -225,11 +225,11 @@ From the last week we alread add discovered that there is very few events have r
 For this week, from the visual analysis of the correlation plots we can see that there are outliers present in the data. This values can have a great impact in the correlation value, therefore, this should be analysed and solved in the future.
 Besides, we also conducted analysis about all the missing values frequencies. In the next plot we can see the percentage of missing values for each variable.
 
-![Missing data per column](http://i.imgur.com/MSP0gjH.png)
+![Missing data per column](http://i.imgur.com/WdzrAUE.png)
 
 The distribution of missing percentages is presented in the next plot:
 
-![Distribution of missing percentages](http://i.imgur.com/WdzrAUE.png)
+![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
 
 We concluded that around 40 columns are very sparse. 
 
