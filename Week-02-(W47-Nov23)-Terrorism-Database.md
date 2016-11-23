@@ -238,3 +238,4 @@ It is also important to point out the presence of a field called "doubtterr", wh
 
 ## 3 - Weekly Presentation
 
+https://docs.google.com/presentation/d/1sINPJo6x7QrBDslyvvKr03Hi2idQ9oHjR7RoFqgY6bk/
