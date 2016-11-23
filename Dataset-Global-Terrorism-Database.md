@@ -26,11 +26,10 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant.
   * To solve some missing values we are going to merge related attributes.
 * [[Week 02 (W47-Nov23) Terrorism Database]] -- Main findings:
-  * 
-  * 
-  * 
-  * 
-
+  * Terrorist attack localization evolves over time.
+  * There is a huge number of terrorist groups and its activity is evolving over time.
+  * There are around 40 features with a substantial number of missing values.
+ 
 ## Long Description
 
 ### 1 - Dataset Description
