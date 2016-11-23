@@ -145,7 +145,7 @@ In order to explain variance we created a pareto. This screen plot only shows th
 
 ## 8 - Next Week Goals
 * Correlate data from the two datasets
-* Apply interpolation for missing values
+* Apply interpolation to missing values
 * Extend PCA, spectrum analysis 
 
 ## 9 - Presentation Link
