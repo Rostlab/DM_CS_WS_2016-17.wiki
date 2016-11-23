@@ -245,7 +245,7 @@ https://docs.google.com/presentation/d/1sINPJo6x7QrBDslyvvKr03Hi2idQ9oHjR7RoFqgY
 - Make your stories interesting.
 - Explain diagrams well. So that everyone understands. 
 
-## Feedback
+## 4.2 - Feedback
 - Make fonts bigger.
 - Maps: Attacks in populated cities. Check from the data whether you can make the correlation of number of attacks vs population of the city. Attacks in areas where the population is small, find the reason. Maybe because of an oil pipe/other interest.
 - If possible, show the maps on a slider. JS visualization. 
