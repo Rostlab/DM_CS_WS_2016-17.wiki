@@ -235,7 +235,19 @@ We concluded that around 40 columns are very sparse.
 
 It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
 
-
 ## 3 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1sINPJo6x7QrBDslyvvKr03Hi2idQ9oHjR7RoFqgY6bk/
+
+# 4 - Feedback Received
+
+## 4.1 - General Feedback
+- Make your stories interesting.
+- Explain diagrams well. So that everyone understands. 
+
+## Feedback
+- Make fonts bigger.
+- Maps: Attacks in populated cities. Check from the data whether you can make the correlation of number of attacks vs population of the city. Attacks in areas where the population is small, find the reason. Maybe because of an oil pipe/other interest.
+- If possible, show the maps on a slider. JS visualization. 
+- Unknown - Unaffiliated. Are they updated later? 
+- Group Names: Muslims, Tamils, Gunmen, Rebels, Albanians  ~~ They're not organizations. What to do. Heirarchies of groups should be created. 
