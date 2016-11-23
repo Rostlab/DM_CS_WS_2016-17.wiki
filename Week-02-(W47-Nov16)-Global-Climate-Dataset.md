@@ -81,6 +81,8 @@ Based on the following figures, there is an apparent trend of increasing precipi
 ![PRCPmonth](https://github.com/magiob/DataMining/raw/master/rain_formonths.png)
 *Precipitation season-wise for Delhi (tenths of mm)*
 
+The rain cycle seems flawless but after 1980 it has started getting distorted as rainfall has increased in other season as well other than  monsoon.
+
 ### Merging Datasets from Cities of India 
 Our climate data derive from various weather stations. Depending on their ID, longitude and latitude we can spot the exact location. In order to represent India we picked weather stations from the 7 biggest cities, located at different parts of India. We collected the data and then merged them. The final dataset contains data of the 7 biggest cities from 1901 to 2016. Below in the map the cities chosen are marked with red circles. The cities chosen along with their population are the following:
 
