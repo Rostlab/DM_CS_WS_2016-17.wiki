@@ -2,8 +2,8 @@
 * Proposer: Vivek Sethia- @vivek-sethia - sethiavivek2006@gmail.com
 * Team Members:
   0. Vivek Sethia @vivek-sethia 
-  0. @winduprasetya ‼️ please write your full name too
-  0. @Odin94 ‼️ please write your full name too
+  0. Muhammad Triwindu Prasetya @winduprasetya 
+  0. Andreas Kammerloher @Odin94 
 
 * Votes:
   1. 🙋 _ @winduprasetya
