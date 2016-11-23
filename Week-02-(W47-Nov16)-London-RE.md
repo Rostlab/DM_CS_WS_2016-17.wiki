@@ -41,7 +41,7 @@ Apart from a few outliers, most of the agents are located in and around the cent
 * num_bedrooms
 * num_floors
 * num_recepts
-* price
+* price (price per week)
 * rental_prices_accurate
 * rental_prices_per_month
 * rental_prices_per_week
