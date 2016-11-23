@@ -76,8 +76,7 @@ On the other hand, energy doesn't seem to correlate much with serving size.
 The relationship between food additives and allergens was explored. Some of the countries like Indonesia,Luxembuorg, Saudi Arabia has more mean additive than allergens. Remaining countries (more than 70%) have more mean allergen than mean additive suggesting that more additives might cause more allergen for the food. The total number of countries which was mean additive and mean allergen were 66 in the total of which 50 were plotted for better representation.
 
 ![Allergens vs Additves](https://plot.ly/~viveksethia/2.embed)
-(http://server.myspace-shack.com/d22/groupedbar2.png)   
-   
+
 ### 1.4 Histogram   
 ![frequency fat_100g value appear](http://i.imgur.com/0tnHwi4.png)   
 The graph shows the frequency of value in "fat_100g" appear in dataset, the most value appear in data set is between 0 -5.
