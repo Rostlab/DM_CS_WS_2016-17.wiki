@@ -11,6 +11,8 @@
 A data set that contains all N-grams for N from 1 to 5 taken from the Google Books corpus. It is a publicly available data set.  
 N-gram models can be used for various tasks such as spelling correction, text recognition, word breaking, text summarization and even machine learning.
 
+In this course the team will work on the British English Version 2 Uni- and Bigram sub-dataset of the Google N-Gram database.
+
 
 ## Prediction Goals
 
