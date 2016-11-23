@@ -1,4 +1,9 @@
 # Summary:
+During this week the group continued to explore the dataset. The main focus was to have an overview abou how terrorism has been evovling over time. The main findings for this weeks are:
+  * Terrorist attack localization evolves over time.
+  * There is a huge number of terrorist groups and its activity is evolving over time.
+  * There are around 40 features with a substantial number of missing values.
+ 
 
 # Weekly work 
 
