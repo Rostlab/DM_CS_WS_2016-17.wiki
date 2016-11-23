@@ -73,7 +73,9 @@ On the other hand, energy doesn't seem to correlate much with serving size.
 ![energy by serving size](http://i.imgur.com/nsaJHBd.png)
 
 ### 1.3 Relationship between Allergens and Additives 
-The relationship between food additives and allergens was explored. Some of the countries like Indonesia,Luxembuorg, Saudi Arabia has more mean additive than allergens. Remaining countries (more than 70%) have more mean allergen than mean additive suggesting that more additives might cause more allergen for the food. The total number of countries which was mean additive and mean allergen were 66 in the total of which 50 were plotted for better representation.
+The relationship between food additives and allergens was explored. Some of the countries like Indonesia,Luxembourg, Saudi Arabia has more mean additive than allergens, the reason behind it being fewer entries and one of the entries with much higher additive than the allergen. Remaining countries (more than 70%) have more mean allergen than mean additive suggesting that more additives might cause more allergen for the food. The total number of countries which was mean additive and mean allergen were 66 in the total of which 50 were plotted for better representation. 
+
+The main reason behind exploring these attributes were to find the relationship between them and further explore the other attributes contributing to these attributes such as packaging and attributes. Packaging might cause food to be preserved using additives and in turn, might create allergens
 
 ![Allergens vs Additves](http://server.myspace-shack.com/d22/screenshot from 20161123 07095797840.png)
 
