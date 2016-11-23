@@ -14,13 +14,11 @@ N-gram models can be used for various tasks such as spelling correction, text re
 In this course the team will work on the British English Version 2 Uni- and Bigram sub-dataset of the Google N-Gram database.
 
 
-## Prediction Goals
-
-* Which word will most likely follow e.g _Hello_ (or any other example word you choose)?
-* How did our diction change over the years? Meaning, which words or phrases disappeared / changed over the years?
-* Which words are most commonly used? 
-* In which year was a certain text written? How exact is the answer we can retrieve from mining over N-grams?
-* ...
+## Prediction / Description Goals
+1. How did diction change over the years?
+2. Analysis of word replacements
+3. Categrization of theatrical plays into categories history, tragedy and comedy
+4. Given a word, which will it be followed / preceded by?
 
 
 ## Weekly Progress
