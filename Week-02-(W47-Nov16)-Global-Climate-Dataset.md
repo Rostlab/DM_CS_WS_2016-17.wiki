@@ -93,7 +93,7 @@ Our climate data derive from various weather stations. Depending on their ID, lo
 7. Ahmadabad - 4,519,000
 
 ![indiamap](https://github.com/magiob/DataMining/blob/master/india_sm_2016.gif?raw=true)
-*Map of India with the cities representing the datasets chosen*
+*Map of India. Cities marked with red circle are the datasets chosen*
 
 
 ### Missing values for India of GCD 
