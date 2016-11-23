@@ -229,7 +229,7 @@ Besides, we also conducted analysis about all the missing values frequencies. In
 
 The distribution of missing percentages is presented in the next plot:
 
-![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
+![Distribution of missing percentages](http://i.imgur.com/WdzrAUE.png)
 
 We concluded that around 40 columns are very sparse. 
 
