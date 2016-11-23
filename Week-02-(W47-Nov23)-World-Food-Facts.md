@@ -107,3 +107,6 @@ The graph shows the "fat_100g" attribute occurred in each countries, we used onl
 
 * Use GPS data (from a separate dataset) to visualize information by country on a map
 * Try to classify food items by commonalities that aren't an attribute yet (e.g. 'candy', 'meat product' and others)
+
+## Presentation Link 
+The presentation can be found [here](https://docs.google.com/presentation/d/1I_Dy1pKeTnnPCW3o73166Z57zkRVdL_8_tAeRo8fuL8/edit?usp=sharing)
