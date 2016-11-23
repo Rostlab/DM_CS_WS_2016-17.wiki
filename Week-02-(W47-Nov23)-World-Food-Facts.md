@@ -90,7 +90,10 @@ The graph shows the "fat_100g" attribute occurred in each countries, we used onl
 * Maximum value described as upper horizontal line
 * Minimum value described as lower horizontal line
 * Mean value described as thick horizontal line in the middle
-* Suspected Outlier described as white circle above the maximum value
+* Suspected Outlier described as white circle above the maximum value   
+* Lower Quartile (Q1) described as lowest point of the median of lower dataset (lowest point of the box)   
+* Higher Quartile (Q3) described as higher point of the median of higher dataset (higher point of the box)   
+* Interquartile Range (IQR) described as the range of the Q1 to Q3   
 
 # 2 Plans for next week
 
