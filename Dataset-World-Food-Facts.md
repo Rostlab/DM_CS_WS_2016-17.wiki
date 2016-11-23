@@ -1,8 +1,9 @@
 # Dataset World Food Facts
 * Proposer: Vivek Sethia- @vivek-sethia - sethiavivek2006@gmail.com
 * Team Members:
-  1. @winduprasetya
-  2. @Odin94
+  0. Vivek Sethia @vivek-sethia 
+  0. @winduprasetya ‼️ please write your full name too
+  0. @Odin94 ‼️ please write your full name too
 
 * Votes:
   1. 🙋 _ @winduprasetya
@@ -63,7 +64,6 @@ There are lot of food products that exist in the world. It would be interesting 
 
 * [1] Dataset can be found at - http://world.openfoodfacts.org/
 * [2] Slides at - http://prezi.com/8ileqbau4xm_/?utm_campaign=share&utm_medium=copy
-
 
 
 
