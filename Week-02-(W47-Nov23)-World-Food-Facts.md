@@ -85,7 +85,7 @@ The graph shows the frequency of value in "fat_100g" appear in dataset, the most
 ### 1.4 - Outliers
 
 We managed to find outliers in "fat_100g" based on "countries" attribute, as shows in graph below:   
-![fat_100g outliers based on countries](http://i.imgur.com/Bq1WqAh.png)   
+![fat_100g outliers based on countries](http://i.imgur.com/1t23Tns.png)   
 The graph shows the "fat_100g" attribute occurred in each countries, we used only rows 1 - 5000 because if add more rows, the graph will not be feasible due to increasing the x axis and the filling which is shows the information of countries and plot. Graph above shows the maximum, minimum, mean, standard deviation and outlier.   
 * Maximum value described as upper horizontal line
 * Minimum value described as lower horizontal line
