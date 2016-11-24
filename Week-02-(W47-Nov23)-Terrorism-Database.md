@@ -110,9 +110,11 @@ For all of the plots present in this chapter, the top 30 terrorist organizations
 
 ### 1.4.1. Global data
 
+Considering all the attacks around the globe, the top 30 terrorist organizations activity is presented in the [**figure below**](http://imgur.com/nFj998P.png)
+
 <img src="http://imgur.com/nFj998P.png" width="1600">
 
-Considering all the attacks around the globe, the top 30 terrorist organizations with bigger active periods are still active in the present (with their last attack happening between 2014 and 2015). It's also noticeable that most of them started operating in the 1970s.
+From the figure it is possible to conclude that the groups with the bigger active periods are still active in the present (with their last attack happening between 2014 and 2015). It's also noticeable that most of them started operating in the 1970s.
 
 The organizations with a larger number of attacks are:
 * Shining Path (a communist militant group in Peru).
@@ -122,6 +124,8 @@ The organizations with a larger number of attacks are:
 * New People's Army (armed wing of the Communist Party of the Philippines).
 
 ### 1.4.2. Australasia & Oceania
+
+In the [**figure below**](http://imgur.com/nFj998P.png) it is possible to see the top 30 terrorist organizations with more attacks in Australasia & Oceania.
 
 <img src="http://imgur.com/HxBc26J.png" width="1600">
 
