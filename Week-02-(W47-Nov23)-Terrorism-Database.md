@@ -43,7 +43,7 @@ As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click t
 ![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 
 ### 1.3 - Geo-Referential Analysis 
-With the Geo-referential Analysis, our goal was to consider interaction of different attributes and tried to visualize them over some **Animation/Video**.
+With the Geo-referential Analysis, our goal is to consider interaction of different attributes and tried to visualize it in a map over some **Animation/Video**.
 Visualization is done considering different features:
 - The number of incidents per year and how they are fluctuating. 
 - Number of deaths that happened in these incidents.
@@ -51,10 +51,11 @@ Visualization is done considering different features:
 - Number of incidents relating to the attack type. 
 
 #### Number of Incidents since 1970
-Please check this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
-<img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
-As we can see from the video, there has been a sudden increase in the number of incidents from mid 1980s and then a decrease from mid 1997 to 2005, after that the incidents increases dramatically.
+In order to undrstand the evolution os terrorist attacks sence 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) it is possible to see a clear Analysis. In the [**figure below**](http://i.imgur.com/BbzwheT.png) there is a frame of the video. Each yellow dot in the map corresponds to a terrorist attack.
 
+<img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
+
+As we can see from the video, there has been a sudden increase in the number of incidents from mid 1980s and then a decrease from mid 1997 to 2005, after that the incidents increases dramatically.
 We can see some tendencies more in detail:
 - Terrorism has been a constant in North America, Central Europe and Philippines. 
 - From 1980 to 2000 terrorist attacks ocurred in Latin America countries (like Chile or Peru). But after this period we can see that it is still active until the present in Colombia.
