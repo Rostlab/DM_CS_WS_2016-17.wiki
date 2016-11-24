@@ -1,13 +1,16 @@
-# Summary:
+# Summary & Index:
 During this week the group continued to explore the dataset. The main focus was to have an overview abou how terrorism has been evovling over time. The main findings for this weeks are:
   * Terrorist attack localization evolves over time.
   * There is a huge number of terrorist groups and its activity is evolving over time.
   * There are around 40 features with a substantial number of missing values.
- 
+
+## Status - on progress
+
+## Index 
 
 # Weekly work 
 
-The work for this week was separated in two different parts. The first one was to describe terrorism over time and the second one was to continue with the exploration of the data, from the last week.
+The work for this week was separated in two different parts. The first one was to describe terrorism over time and the second one was to continue with the exploration of the data from the last week.
 
 # 1 - Evolution of terrorism over time
 
@@ -25,11 +28,11 @@ In this week the group focus mainly in describing the terrorism in general. We w
 
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
-### 1.2 Number of attacks over time 
+### 1.2 - Number of attacks over time 
 As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. It is possible that the 2015 terrorist attacks increase in next editions of the dataset. 
 ![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 
-### 1.3 Geo-Referential Analysis 
+### 1.3 - Geo-Referential Analysis 
 With the Geo-referential Analysis, our goal was to consider interaction of different attributes and tried to visualize them over some **Animation/Video**.
 Visualization is done considering different features:
 - The number of incidents per year and how they are fluctuating. 
@@ -136,13 +139,13 @@ The organizations with a larger number of attacks are:
 * New People's Army (armed wing of the Communist Party of the Philippines).
 * Abu Sayyaf Group (jihadist group from the southwestern part of the Philippines).
 
-### North America
+### 1.4.7. North America
 
 <img src="http://imgur.com/pnXqJZx.png" width="1600">
 
 Terrorist organizations in North America seem more frequently associated with racist motivations (Ku Klux Klan, White Extremists, Neo-Nazi Group, Black liberation Army). Almost all of the organizations were extinct by 2000.
 
-### Central America & Caribbean
+### 1.4.8. Central America & Caribbean
 
 <img src="http://imgur.com/JfhM8TN.png" width="1600">
 
@@ -151,7 +154,7 @@ Most of the terrorist activity in Central America was between 1978 and 1997, wit
 The organizations with a larger number of attacks is:
 * Frente Farabundo Martí para la Liberación Nacional (was one of the two major political parties in El Salvador).
 
-### South America
+### 1.4.9. South America
 
 <img src="http://imgur.com/J4vjM6T.png" width="1600">
 
@@ -161,7 +164,7 @@ The organizations with a larger number of attacks are:
 * Shining Path (a communist militant group in Peru).
 * National Liberation Army (group involved in the Colombian armed conflict).
 
-### Eastern Europe
+### 1.4.10. Eastern Europe
 
 <img src="http://imgur.com/DI3NLvi.png" width="1600">
 
@@ -171,7 +174,7 @@ The organizations with a larger number of attacks are:
 * Chechen Rebels.
 * Donetsk People's Republic.
 
-### Western Europe
+### 1.4.11. Western Europe
 
 <img src="http://imgur.com/jkbxa5H.png" width="1600">
 
@@ -181,7 +184,7 @@ The organizations with a larger number of attacks are:
 * Basque Fatherland and Freedom (an armed Basque nationalist and separatist organization in northern Spain and southwestern France, also known as ETA).
 * Irish Republican Army (armed movements who believe in the independence of Ireland).
 
-### Middle East & North Africa
+### 1.4.12 Middle East & North Africa
 
 <img src="http://imgur.com/pBRLFMk.png" width="1600">
 
@@ -191,7 +194,7 @@ The organizations with a larger number of attacks are:
 * Palestinian Organizations.
 * Hamas.
 
-### Sub-Saharan Africa
+### 1.4.13 Sub-Saharan Africa
 
 <img src="http://imgur.com/VNrROzm.png" width="1600">
 
@@ -243,7 +246,7 @@ It is also important to point out the presence of a field called "doubtterr", wh
 
 https://docs.google.com/presentation/d/1sINPJo6x7QrBDslyvvKr03Hi2idQ9oHjR7RoFqgY6bk/
 
-# 4 - Feedback Received
+# 4 - Perceived Feedback
 
 ## 4.1 - General Feedback
 - Make your stories interesting.
