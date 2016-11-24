@@ -14,7 +14,8 @@ During this week the group continued to explore the dataset. The main focus was 
 #####[**1.4 - Which groups of terrorists are active between 1970 and the present?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#14---which-groups-of-terrorists-are-active-between-1970-and-the-present-1)
 ####[**2 - Exploratory analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#2---exploratory-analysis-1)
 #####[**2.1 - Correlation analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#21-correlation-analysis)
-#####[**2.2 - Action on Previous Feedback - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
+#####[**2.2 - Action on Previous Feedback - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
+#####[**2.3 - Action on Previous Feedback - Missing Values**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
 ####[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#3---weekly-presentation-1)
 ####[**4 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#4---perceived-feedback-1)
 
@@ -254,11 +255,15 @@ The organizations with a larger number of attacks are:
 
 # 2 - Exploratory analysis
 
-In order to have more insights about the data we also continued doing some exploratory of the data. We use pearson correlation and respective plots to check if the several variables are associated.
+In order to have more insights about the data we also continued doing some exploratory analysis. 
 
 ## 2.1 Correlation analysis
 
+We use pearson correlation and respective plots to check if several variables are associated.
+
 ### Number of Kills vs Attack Type
+
+In the [**figure below**](http://i.imgur.com/PW63PSJ.png) it is possible to see the plot for the obtained values in Number of kills and Attack type, and also the pearson correlation between both variables.
 
 ![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
 
@@ -266,23 +271,37 @@ Legend
 1 = Assassinations; 2 = Armed Assault; 3 = Bombing/Explosion; 4 = Hijacking; 5 = Hostage taking (barricade incident); 6 = Hostage taking (kidnapping); 7 = Facility / Infrastructure attack; 8 = Unarmed assault; 9 = Unknown
 
 ### Number of kills vs Number of attackers
+
+In the [**figure below**](http://i.imgur.com/nEpYmiH.png) it is possible to see the plot for the obtained values in Number of kills and Number of perpetrator, and also the pearson correlation between both variables.
+
 ![Number of kills vs Number of perps](http://i.imgur.com/nEpYmiH.png)
 
 ### Success vs Number of kills
+
+In the [**figure below**](http://i.imgur.com/7vXHG8k.png) it is possible to see the plot for the obtained values in Success  and Number of Kills, and also the pearson correlation between both variables.
+
 ![Success vs Number of Kills](http://i.imgur.com/7vXHG8k.png)
 
 ### Success vs Number of perps
+
+In the [**figure below**](http://i.imgur.com/FFraoc9.png) it is possible to see the plot for the obtained values in Success  and Number of perpetrators, and also the pearson correlation between both variables.
+
 ![Success vs Number of perps](http://i.imgur.com/FFraoc9.png)
+
+In order to achieve conclusions about the correlations it is important to extract outliers, and define which variables are the most important ones.
 
 ## 2.2 - Action on Previous Feedback - Outliers
 
 From the last week we alread add discovered that there is very few events have resulted in >1000 deaths.  
 For this week, from the visual analysis of the correlation plots we can see that there are outliers present in the data. This values can have a great impact in the correlation value, therefore, this should be analysed and solved in the future.
-Besides, we also conducted analysis about all the missing values frequencies. In the next plot we can see the percentage of missing values for each variable.
+
+## 2.3 - Action on Previous Feedback - Missing Values
+
+Besides, we also conducted analysis about all the missing values frequencies. In the [**next plot**](http://i.imgur.com/WdzrAUE.png) we can see the percentage of missing values for each variable.
 
 ![Missing data per column](http://i.imgur.com/WdzrAUE.png)
 
-The distribution of missing percentages is presented in the next plot:
+The distribution of missing percentages is presented in the [**next plot**](http://i.imgur.com/N4Q85G3.png):
 
 ![Distribution of missing percentages](http://i.imgur.com/N4Q85G3.png)
 
