@@ -1,3 +1,4 @@
+
 # 0 - Summary:
 During this week, the team focused on making exploratory analysis of the data.
 We defined a private github repository and used R and Python for the analysis. It was possible to get some analysis with R, however it proved to be time inneficient.
@@ -8,22 +9,23 @@ The three main findings of the week are:
 - Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant. 
 - To solve some missing values we are going to merge related attributes.
 
+### Wiki status - concluded
+
 # Index
 
-###[**1. Weekly work**](http://i.imgur.com/BbzwheT.png)
-####[**1.1 Dataset organization & description**](http://i.imgur.com/BbzwheT.png) 
-#####[1.1.1 - Dataset summary](http://i.imgur.com/BbzwheT.png)
-#####[1.1.2 - Dataset description](http://i.imgur.com/BbzwheT.png)
-####[**1.2 - Descriptive analysis of the instances and features**](http://i.imgur.com/BbzwheT.png) 
-#####[1.2.1 - Numeric Attributes](http://i.imgur.com/BbzwheT.png)
-#####[1.2.2 - Geo-referencial Attributes](http://i.imgur.com/BbzwheT.png)
-#####[1.2.3 - Text Attributes](http://i.imgur.com/BbzwheT.png)
-####[**1.3 - Missing values**](http://i.imgur.com/BbzwheT.png) 
-####[**1.4 - Outliers**](http://i.imgur.com/BbzwheT.png) 
-####[**1.5 - Insights and ideas**](http://i.imgur.com/BbzwheT.png) 
-####[**1.6 - Presentation**](http://i.imgur.com/BbzwheT.png) 
-####[**1.7 - Perceived Feedback**](http://i.imgur.com/BbzwheT.png) 
-####[**1.4 - Outliers**](http://i.imgur.com/BbzwheT.png) 
+###[**1. Weekly work**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#1---weekly-work)
+####[**1.1 Dataset organization & description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#111---dataset-summary-1) 
+#####[1.1.1 - Dataset summary](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#111---dataset-summary-1)
+#####[1.1.2 - Dataset description](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#112---dataset-description-1)
+####[**1.2 - Descriptive analysis of the instances and features**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#12---descriptive-analysis-of-the-instances-and-features-1) 
+#####[1.2.1 - Numeric Attributes](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#121---numeric-attributes-1)
+#####[1.2.2 - Geo-referencial Attributes](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#122---geo-referencial-attributes-1)
+#####[1.2.3 - Text Attributes](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#123---text-attributes-1)
+####[**1.3 - Missing values**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#13---missing-values-1) 
+####[**1.4 - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#14---outliers-2) 
+####[**1.5 - Insights and ideas**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#15---insights-and-ideas-1) 
+####[**1.6 - Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#16---presentation-1) 
+####[**1.7 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#17---perceived-feedback-1) 
 
 # 1 - Weekly work
 ## 1.1 - Dataset organization & description
