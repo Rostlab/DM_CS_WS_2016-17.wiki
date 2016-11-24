@@ -15,7 +15,7 @@ During this week the group continued to explore the dataset. The main focus was 
 ####[**2 - Exploratory analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#2---exploratory-analysis-1)
 #####[**2.1 - Correlation analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#21-correlation-analysis)
 #####[**2.2 - Action on Previous Feedback - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
-#####[**2.3 - Action on Previous Feedback - Missing Values**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
+#####[**2.3 - Action on Previous Feedback - Missing Values**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#23---action-on-previous-feedback---missing-values-1)
 ####[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#3---weekly-presentation-1)
 ####[**4 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#4---perceived-feedback-1)
 
