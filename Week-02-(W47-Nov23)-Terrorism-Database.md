@@ -7,6 +7,34 @@ During this week the group continued to explore the dataset. The main focus was 
 ## Status - on progress
 
 ## Index 
+####[**1 - Evolution of terrorism over time**]()
+#####[**1.1 - Research Questions**]()
+[**1.2 - Number of attacks over time**]()
+[**1.3 - Geo-Referential Analysis **]()
+[**Number of Incidents since 1970**]()
+[**Number of Deaths over the years**]()
+[**Number of Incidents per Region**]()
+[**Type of Attacks evolving since 1970**]()
+[**Number of Incidents per Attack Type**]()
+[**1.4 - Which groups of terrorists are active between 1970 and the present?**]()
+[**1.4.1. Global data**]()
+[**1.4.2. Australasia & Oceania**]()
+[**1.4.3. East Asia**]()
+[**1.4.4. Central Asia**]()
+[**1.4.5. South Asia**]()
+[**1.4.6. Southeast Asia**]()
+[**1.4.7. North America**]()
+[**1.4.8. Central America & Caribbean**]()
+[**1.4.9. South America**]()
+[**1.4.10. Eastern Europe**]()
+[**1.4.11. Western Europe**]()
+[**1.4.12 Middle East & North Africa**]()
+[**1.4.13 Sub-Saharan Africa**]()
+[**2 - Exploratory analysis**]()
+[**2.1 - Correlation analysis**]()
+[**2.2 - Action on Previous Feedback - Outliers**]()
+[**3 - Weekly Presentation**]()
+[**4 - Perceived Feedback**]()
 
 # Weekly work 
 
