@@ -9,7 +9,7 @@ The three main findings of the week are:
 - Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant. 
 - To solve some missing values we are going to merge related attributes.
 
-***
+**
 
 ## Wiki status - concluded
 
