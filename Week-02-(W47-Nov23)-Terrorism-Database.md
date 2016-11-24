@@ -51,7 +51,7 @@ Visualization is done considering different features:
 - Number of incidents relating to the attack type. 
 
 #### Number of Incidents since 1970
-In order to undrstand the evolution os terrorist attacks sence 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) it is possible to see a clear Analysis. In the [**figure below**](http://i.imgur.com/BbzwheT.png) there is a frame of the video. Each yellow dot in the map corresponds to a terrorist attack.
+In order to understand the evolution os terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/BbzwheT.png) there is a frame of the video. Each yellow dot in the map corresponds to a terrorist attack.
 
 <img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
 
@@ -66,9 +66,16 @@ We can see some tendencies more in detail:
 - Finally, in Australia terrorist attacks are quite rare. 
 
 #### Number of Deaths over the years
-Please check this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) for a clear Analysis.
+
+In order to understand the evolution os deaths in terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://youtu.be/UYDoxP36P1w) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/VzdvGqj.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
+
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
-Here, The Red circles denote incidents with deaths greater than 50, blue for incidents with deaths between 10 - 50 and Yellow for incidents with less than 10 deaths. As we can see from the video we can conclude that:
+However the dots have size and colour depending on the number of deaths:
+- Red are incidents with more than 50  deaths.
+- Blue are incidents with deaths between 10 - 50 
+- Yellow are incidents with less than 10 deaths.
+
+ As we can see from the video we can conclude that:
 - Though incidents decreased from 1997 to 2005, the incidents happened during this time have more Red circles, therefore this means that the number of deaths were huge in these events. 
 - From 2003 to the present the incidents with more victims (blue and red circles) appear mainly in the central part of the globe.
 
