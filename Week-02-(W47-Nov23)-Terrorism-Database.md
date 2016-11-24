@@ -12,11 +12,11 @@ During this week the group continued to explore the dataset. The main focus was 
 #####[**1.2 - Number of attacks over time**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#12---number-of-attacks-over-time-1)
 #####[**1.3 - Geo-Referential Analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#13---geo-referential-analysis-1)
 #####[**1.4 - Which groups of terrorists are active between 1970 and the present?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#14---which-groups-of-terrorists-are-active-between-1970-and-the-present-1)
-####[**2 - Exploratory analysis**]()
-#####[**2.1 - Correlation analysis**]()
-#####[**2.2 - Action on Previous Feedback - Outliers**]()
-####[**3 - Weekly Presentation**]()
-####[**4 - Perceived Feedback**]()
+####[**2 - Exploratory analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#2---exploratory-analysis-1)
+#####[**2.1 - Correlation analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#21-correlation-analysis)
+#####[**2.2 - Action on Previous Feedback - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#22---action-on-previous-feedback---outliers-1)
+####[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#3---weekly-presentation-1)
+####[**4 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#4---perceived-feedback-1)
 
 # Weekly work 
 
