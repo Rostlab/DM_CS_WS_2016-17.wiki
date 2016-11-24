@@ -80,19 +80,23 @@ However the dots have size and colour depending on the number of deaths:
 - From 2003 to the present the incidents with more victims (blue and red circles) appear mainly in the central part of the globe.
 
 #### Number of Incidents per Region
-Please check this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) for a clear Analysis.
+
+In order to understand the number of incidents per region we conceived one more video. In this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/2UiySSN.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
 <img src="http://i.imgur.com/2UiySSN.png?1" width="1600">
+
 The regions which are adversely imapacted are 'Middle east', 'North America', 'South America', 'South and South-east Asia', 'Africa' and 'Western Europe'.
-But even important is to notice that the labels in the data do not match the coordinates in the map. We should check on the reason for this and decide if this labels are valid.
+But even more important is to notice that the labels in the data do not match the coordinates in the map. We should check on the reason for this and decide if this labels are valid.
 
 #### Type of Attacks evolving since 1970
-Please check this [**Youtube Link**](https://youtu.be/psDytnHMu2g) for a clear Analysis.
+
+In order to understand how the types of attacks are being evolving since 1970 per region, we conceived one more video. In this [**Youtube Link**](https://youtu.be/psDytnHMu2g) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/dvpfZ3K.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack. And the colors correspond to different atack types.
 <img src="http://i.imgur.com/dvpfZ3K.png?1" width="1600">
 
-No particular pattern had appear from this video. However it could be interesting to check in the next weeks if the type of attacks correlates with the region or the terrorist group.
+No particular pattern had appear from this video. However it could be interesting to check in the next weeks if the type of attacks correlates with the terrorist group.
 
 #### Number of Incidents per Attack Type
-Please check this [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) for a clear Analysis.
+
+In order to understand the number of incidents per Attack Type per region, we conceived one more video. In this [**Youtube Link**](https://youtu.be/4aMtWhy-gnA) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/VkZg5a1.png?1) there is a frame of the video. 
 <img src="http://i.imgur.com/VkZg5a1.png?1" width="1600">
 From the above two videos regarding attack types, we can see that major type of attacks used by terrorists are 'Armed Assault', 'Assassination', 'Bombing/Explosion', 'Infrastructure Attack' and 'Kidnapping'.
 
