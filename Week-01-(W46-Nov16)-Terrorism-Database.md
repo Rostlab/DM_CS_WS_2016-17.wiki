@@ -22,7 +22,7 @@ The three main findings of the week are:
 #####[1.2.2 - Geo-referencial Attributes](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#122---geo-referencial-attributes-1)
 #####[1.2.3 - Text Attributes](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#123---text-attributes-1)
 ####[**1.3 - Missing values**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#13---missing-values-1) 
-####[**1.4 - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#14---outliers-2) 
+####[**1.4 - Outliers**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#14---outliers-1) 
 ####[**1.5 - Insights and ideas**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#15---insights-and-ideas-1) 
 ####[**1.6 - Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#16---presentation-1) 
 ####[**1.7 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#17---perceived-feedback-1) 
