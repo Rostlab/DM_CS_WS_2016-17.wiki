@@ -1,5 +1,5 @@
 
-# 0 - Summary:
+# 0 - Summary & index:
 During this week, the team focused on making exploratory analysis of the data.
 We defined a private github repository and used R and Python for the analysis. It was possible to get some analysis with R, however it proved to be time inneficient.
 Frequencies, plots and wordclouds were computed allowing us to make brainstorming.
@@ -9,9 +9,9 @@ The three main findings of the week are:
 - Groups responsible for most terrorism events are Taliban, Shining Path (SL), Farabundo Marti National Liberation Front, Islamic State of Iraq and the Levant. 
 - To solve some missing values we are going to merge related attributes.
 
-### Wiki status - concluded
+## Wiki status - concluded
 
-# Index
+## Index
 
 ###[**1. Weekly work**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#1---weekly-work)
 ####[**1.1 Dataset organization & description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-(W46-Nov16)-Terrorism-Database#111---dataset-summary-1) 
