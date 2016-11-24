@@ -110,7 +110,7 @@ For all of the plots present in this chapter, the top 30 terrorist organizations
 
 ### 1.4.1. Global data
 
-Considering all the attacks around the globe, the top 30 terrorist organizations activity is presented in the [**figure below**](http://imgur.com/nFj998P.png)
+Considering all the attacks around the globe, the top 30 terrorist organizations activity is presented in the [**figure below**](http://imgur.com/nFj998P.png).
 
 <img src="http://imgur.com/nFj998P.png" width="1600">
 
@@ -125,7 +125,7 @@ The organizations with a larger number of attacks are:
 
 ### 1.4.2. Australasia & Oceania
 
-In the [**figure below**](http://imgur.com/nFj998P.png) it is possible to see the top 30 terrorist organizations with more attacks in Australasia & Oceania.
+In the [**figure below**](http://imgur.com/HxBc26J.png) it is possible to see the top 30 terrorist organizations with more attacks in Australasia & Oceania.
 
 <img src="http://imgur.com/HxBc26J.png" width="1600">
 
@@ -136,6 +136,8 @@ The organizations with a larger number of attacks are:
 
 ### 1.4.3. East Asia
 
+In the [**figure below**](http://imgur.com/ki3MmEi.png) it is possible to see the top 30 terrorist organizations with more attacks in East Asia.
+
 <img src="http://imgur.com/ki3MmEi.png" width="1600">
 
 Almost all of the terrorist organizations operating on East Asia have small active periods, except for 3 (which also conducted the largest number of attacks):
@@ -145,17 +147,23 @@ Almost all of the terrorist organizations operating on East Asia have small acti
 
 ### 1.4.4. Central Asia
 
+In the [**figure below**](http://imgur.com/YBVng8N.png) it is possible to see the top 30 terrorist organizations with more attacks in Central Asia.
+
 <img src="http://imgur.com/YBVng8N.png" width="1600">
 
 Almost all of the terrorist organizations operating on Central Asia have small active periods and appeared recently (1990s). The organization with a larger active period (with only two attacks registered) is the Abkhazian Separatists group.
 
 ### 1.4.5. South Asia
 
+In the [**figure below**](http://imgur.com/0z6PXG4.png) it is possible to see the top 30 terrorist organizations with more attacks in South Asia.
+
 <img src="http://imgur.com/0z6PXG4.png" width="1600">
 
 Most of the terrorists organizations operating on South Asia are fairly recent (first attacks in the 1990s). It's also noticeable the very large number of attacks by the Taliban between 1995-2005.
 
 ### 1.4.6. Southeast Asia
+
+In the [**figure below**](http://imgur.com/Ph9XN1d.png) it is possible to see the top 30 terrorist organizations with more attacks in Southeast Asia.
 
 <img src="http://imgur.com/Ph9XN1d.png" width="1600">
 
@@ -167,11 +175,15 @@ The organizations with a larger number of attacks are:
 
 ### 1.4.7. North America
 
+In the [**figure below**](http://imgur.com/pnXqJZx.png) it is possible to see the top 30 terrorist organizations with more attacks in North America.
+
 <img src="http://imgur.com/pnXqJZx.png" width="1600">
 
 Terrorist organizations in North America seem more frequently associated with racist motivations (Ku Klux Klan, White Extremists, Neo-Nazi Group, Black liberation Army). Almost all of the organizations were extinct by 2000.
 
 ### 1.4.8. Central America & Caribbean
+
+In the [**figure below**](http://imgur.com/JfhM8TN.png) it is possible to see the top 30 terrorist organizations with more attacks in Central America & Caribbean.
 
 <img src="http://imgur.com/JfhM8TN.png" width="1600">
 
@@ -182,15 +194,19 @@ The organizations with a larger number of attacks is:
 
 ### 1.4.9. South America
 
+In the [**figure below**](http://imgur.com/J4vjM6T.png) it is possible to see the top 30 terrorist organizations with more attacks in South America.
+
 <img src="http://imgur.com/J4vjM6T.png" width="1600">
 
-Terrorist organizations in Southeast Asia usually have a reduced active period, when compared to the other regions (although with a few exceptions).
+Terrorist organizations in South America usually have a reduced active period, when compared to the other regions (although with a few exceptions).
 
 The organizations with a larger number of attacks are:
 * Shining Path (a communist militant group in Peru).
 * National Liberation Army (group involved in the Colombian armed conflict).
 
 ### 1.4.10. Eastern Europe
+
+In the [**figure below**](http://imgur.com/DI3NLvi.png) it is possible to see the top 30 terrorist organizations with more attacks in Eastern Europe.
 
 <img src="http://imgur.com/DI3NLvi.png" width="1600">
 
@@ -202,6 +218,8 @@ The organizations with a larger number of attacks are:
 
 ### 1.4.11. Western Europe
 
+In the [**figure below**](http://imgur.com/jkbxa5H.png) it is possible to see the top 30 terrorist organizations with more attacks in Western Europe.
+
 <img src="http://imgur.com/jkbxa5H.png" width="1600">
 
 Terrorist organizations in Western Europe are usually active for large periods, some with recent attacks.
@@ -211,6 +229,8 @@ The organizations with a larger number of attacks are:
 * Irish Republican Army (armed movements who believe in the independence of Ireland).
 
 ### 1.4.12 Middle East & North Africa
+
+In the [**figure below**](http://imgur.com/pBRLFMk.png) it is possible to see the top 30 terrorist organizations with more attacks in Middle East & North Africa.
 
 <img src="http://imgur.com/pBRLFMk.png" width="1600">
 
@@ -222,9 +242,11 @@ The organizations with a larger number of attacks are:
 
 ### 1.4.13 Sub-Saharan Africa
 
+In the [**figure below**](http://imgur.com/VNrROzm.png) it is possible to see the top 30 terrorist organizations with more attacks in Sub-Saharan Africa.
+
 <img src="http://imgur.com/VNrROzm.png" width="1600">
 
-Terrorist organizations in the Middle East are usually active for large periods, most of them with recent attacks.
+Terrorist organizations in the Sub-Saharan Africa are usually active for large periods, most of them with recent attacks.
 
 The organizations with a larger number of attacks are:
 * Lord's Resistance Army.
