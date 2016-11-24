@@ -4,7 +4,7 @@ During this week the group continued to explore the dataset. The main focus was 
   * There is a huge number of terrorist groups and its activity is evolving over time.
   * There are around 40 features with a substantial number of missing values.
 
-## Status - on progress
+## Wiki Status - on progress
 
 ## Index 
 ####[**1 - Evolution of terrorism over time**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#1---evolution-of-terrorism-over-time-1)
