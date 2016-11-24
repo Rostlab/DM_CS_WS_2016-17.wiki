@@ -10,8 +10,8 @@ The three main findings of the week are:
 
 # Index
 
--[**1 - Weekly work**](http://i.imgur.com/BbzwheT.png)
--[**1.1 - Dataset organization & description**](http://i.imgur.com/BbzwheT.png)
+[**1 - Weekly work**](http://i.imgur.com/BbzwheT.png)
+<\b>[**1.1 - Dataset organization & description**](http://i.imgur.com/BbzwheT.png)
 -[**1.1.1 - Dataset summary**](http://i.imgur.com/BbzwheT.png)
 
 
