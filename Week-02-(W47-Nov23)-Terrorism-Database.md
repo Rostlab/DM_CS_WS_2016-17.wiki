@@ -252,7 +252,7 @@ We concluded that around 40 columns are very sparse.
 
 It is also important to point out the presence of a field called "doubtterr", which indicates if there is doubt about an incident being classified as terrorism. We choose that we will leave the incidents with doubt out of analysis. 
 
-## 3 - Weekly Presentation
+# 3 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1sINPJo6x7QrBDslyvvKr03Hi2idQ9oHjR7RoFqgY6bk/
 
