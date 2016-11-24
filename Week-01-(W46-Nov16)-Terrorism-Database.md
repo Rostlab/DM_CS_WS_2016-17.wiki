@@ -13,7 +13,17 @@ The three main findings of the week are:
 ###[**1. Weekly work**](http://i.imgur.com/BbzwheT.png)
 ####[**1.1 Dataset organization & description**](http://i.imgur.com/BbzwheT.png) 
 #####[**1.1.1 - Dataset summary**](http://i.imgur.com/BbzwheT.png)
-
+#####[**1.1.2 - Dataset description**](http://i.imgur.com/BbzwheT.png)
+####[**1.2 - Descriptive analysis of the instances and features**](http://i.imgur.com/BbzwheT.png) 
+#####[**1.2.1 - Numeric Attributes**](http://i.imgur.com/BbzwheT.png)
+#####[**1.2.2 - Geo-referencial Attributes**](http://i.imgur.com/BbzwheT.png)
+#####[**1.2.3 - Text Attributes**](http://i.imgur.com/BbzwheT.png)
+####[**1.3 - Missing values**](http://i.imgur.com/BbzwheT.png) 
+####[**1.4 - Outliers**](http://i.imgur.com/BbzwheT.png) 
+####[**1.5 - Insights and ideas**](http://i.imgur.com/BbzwheT.png) 
+####[**1.6 - Presentation**](http://i.imgur.com/BbzwheT.png) 
+####[**1.7 - Perceived Feedback**](http://i.imgur.com/BbzwheT.png) 
+####[**1.4 - Outliers**](http://i.imgur.com/BbzwheT.png) 
 
 # 1 - Weekly work
 ## 1.1 - Dataset organization & description
@@ -238,7 +248,7 @@ Given the nature and source of the data, the team considered that in a first app
 - Property damage: analyze it
 - See if the add-notes has information
 
-## 1.6 - Weekly Presentation
+## 1.6 - Presentation
 https://docs.google.com/presentation/d/1XM7Byvb_pBvdXQxRDtKeBdcpYTeBTto2OkslM8JNZP4/edit?usp=sharing
 
 ## 1.7 - Perceived Feedback
