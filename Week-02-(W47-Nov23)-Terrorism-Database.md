@@ -10,7 +10,7 @@ During this week the group continued to explore the dataset. The main focus was 
 ####[**1 - Evolution of terrorism over time**]()
 #####[**1.1 - Research Questions**]()
 #####[**1.2 - Number of attacks over time**]()
-#####[**1.3 - Geo-Referential Analysis **]()
+#####[**1.3 - Geo-Referential Analysis**]()
 #####[Number of Incidents since 1970]()
 #####[Number of Deaths over the years]()
 #####[Number of Incidents per Region]()
