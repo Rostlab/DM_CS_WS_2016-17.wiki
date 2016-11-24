@@ -26,12 +26,16 @@ In this week the group focus mainly in describing the terrorism in general. We w
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
 ### 1.2 Number of attacks over time 
-As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. Despite we can see that from 2014 to 2015 this number has decreased, we can not make inference based on this finding, because there is no information about if data in 2015 is complete.
+As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. It is possible that the 2015 terrorist attacks increase in next editions of the dataset. 
 ![Number of Events per year](http://i.imgur.com/BbzwheT.png)
 
 ### 1.3 Geo-Referential Analysis 
-We considered various cases and tried to visualize them over some **Animation/Video**.
-Visualization are done considering different features, we considered number incidents per year and how they are fluctuating that is increasing or decreasing, number of deaths that happened in these incidents, number of incidents happended per region, type of attacks (Assassination, Bombing, Kidnapping...) terrorists use, and number of incidents relating to the attack type. 
+With the Geo-referential Analysis, our goal was to consider interaction of different attributes and tried to visualize them over some **Animation/Video**.
+Visualization is done considering different features:
+- The number of incidents per year and how they are fluctuating. 
+- Number of deaths that happened in these incidents.
+- Number of incidents happened per region, type of attacks (Assassination, Bombing, Kidnapping...) terrorists use.
+- Number of incidents relating to the attack type. 
 
 #### Number of Incidents since 1970
 Please check this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) for a clear Analysis.
