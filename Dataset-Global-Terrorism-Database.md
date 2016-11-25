@@ -29,7 +29,12 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * Terrorist attack localization evolves over time.
   * There is a huge number of terrorist groups and its activity is evolving over time.
   * There are around 40 features with a substantial number of missing values.
- 
+
+* [[Week 03 (W48-Nov30) Terrorism Database]] -- Main findings:
+  * ... 
+  * ...
+  * ...
+
 ## Long Description
 
 ### 1 - Dataset Description
