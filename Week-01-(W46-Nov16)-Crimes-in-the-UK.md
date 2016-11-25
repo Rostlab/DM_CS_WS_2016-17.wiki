@@ -1,5 +1,7 @@
 # Week 01 (W46 Nov16) Crimes in the UK
 
+Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
+
 ## Dataset - General Information
 
 #### Data organization
