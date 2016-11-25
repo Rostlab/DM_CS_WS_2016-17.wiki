@@ -1,5 +1,7 @@
 # Week 02 (W47 Nov23) Crimes in the UK
 
+Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
+
 ## Summary
 
 During this week, we worked on exploring the crimes data and integrating new datasets. We learned more about i) the feature categories/values (e.g. the different outcome and crime types) ii) the process of data collection by UK Police, and iii) the accuracy of the data, especially the geo locations. In addition, we were able to complement the crimes data with the aggregated “stop and search” information and Points of Interests in the UK. Afterwards, we were able to conduct descriptive statistics about crimes with respect to newly integrated information to gain a better understanding of the crimes data and to explore correlations.
