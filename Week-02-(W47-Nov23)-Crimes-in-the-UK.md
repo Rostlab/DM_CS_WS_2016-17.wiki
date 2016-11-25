@@ -93,3 +93,6 @@ While searching for visualization approaches on the map, we came across the plat
 * Cluster counties into regions to conduct region specific statistics
 * Data cleaning and preparation
 * Implement an informative visualization approach
+
+[1] http://www.pocketgpsworld.com/modules.php?name=POIs 
+https://www.cps.gov.uk/victims_witnesses/going_to_court/sentencing.html
