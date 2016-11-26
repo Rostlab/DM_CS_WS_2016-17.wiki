@@ -2,6 +2,22 @@
 
 Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
 
+## Content
+
+1. [Summary](#summary)
+2. [Results](#results)
+    1. [Data in general](#data-in-general)
+    2. [Statistics](#statistics)
+3. [Work Log](#work-log)
+    1. [Overruled Neighborhood Statistics](#overruled-neighborhood-statistics)
+    2. [Use of Points-of-Interest](#use-of-points-of-interest)
+    3. [Computing Number of Stop-and-Searches and Points-of-Interest surrounding Crimes](#computing-number-of-stop-and-searches-and-points-of-interest-surrounding-crimes)
+    4. [Visualization with Mapbox](#visualization-with-mapbox)
+4. [Future Plans](#future-plans)
+5. [Links and Sources](#links-and-sources)
+
+___
+
 ## Summary
 
 During this week, we worked on exploring the crimes data and integrating new datasets. We learned more about i) the feature categories/values (e.g. the different outcome and crime types) ii) the process of data collection by UK Police, and iii) the accuracy of the data, especially the geo locations. In addition, we were able to complement the crimes data with the aggregated “stop and search” information and Points of Interests in the UK. Afterwards, we were able to conduct descriptive statistics about crimes with respect to newly integrated information to gain a better understanding of the crimes data and to explore correlations.
@@ -43,6 +59,8 @@ UK Police suspects six police forces are duplicating certain types of ASB incide
 **Outcome type ~ average number of Stop-and-Searches and Points-of-Interest around 500m**
 
 ![Outcome type statistics](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-02/images/outcome_type-statistics.png)
+
+___
 
 ## Work Log
 
@@ -89,6 +107,8 @@ In order to detect the nearest stop and search incidents and POIs within the ran
 
 While searching for visualization approaches on the map, we came across the platform Mapbox. We were able to set up a Node.js server and attach the map to an html page. We also found an existing library for clustering  geo points according to the zoom levels on the map and could paint about 50,000 points on a map. We still did not decide yet if we should go with Mapbox, as we are not sure whether an interactive map is the best visualization approach for our use case. In case yes, we still have to figure out whether mapbox would be the right tool for the job.
 
+___
+
 ## Future Plans
 
 * Gather more information about the accuracy of the data in cooperation with the UK police
@@ -96,5 +116,8 @@ While searching for visualization approaches on the map, we came across the plat
 * Data cleaning and preparation
 * Implement an informative visualization approach
 
+## Links and Sources
+
 [1] http://www.pocketgpsworld.com/modules.php?name=POIs 
-https://www.cps.gov.uk/victims_witnesses/going_to_court/sentencing.html
+
+[2] https://www.cps.gov.uk/victims_witnesses/going_to_court/sentencing.html
