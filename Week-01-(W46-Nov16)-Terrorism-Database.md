@@ -50,13 +50,13 @@ We focus on getting frequencies and plots for the main variables.
 
 #### Year of the attacks
 Most Terrorism related events occurred in 2014, not 2015. Hopefully the trend continues.
-![Number of Events per year](http://i.imgur.com/BbzwheT.png)
+![Number of Events per year](http://i.imgur.com/6LZpsBm.png)
 #### Month of the attacks
 December is the most peaceful month of the year. Numbers are less than February.
-![Number of Events per month](http://i.imgur.com/WDuBkbz.png)
+![Number of Events per month](http://i.imgur.com/bUJdU0c.png)
 #### Month day of the attacks
 1st and 15th of the Month are frequent dates for attacks.
-![Number of Events per day](http://i.imgur.com/lTdqYPM.png)
+![Number of Events per day](http://i.imgur.com/jEpinqD.png)
 
 
 ### 1.2.2 - Geo-referencial Attributes
