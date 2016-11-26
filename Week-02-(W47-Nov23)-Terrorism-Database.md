@@ -40,8 +40,8 @@ In this week the group focus mainly in describing the terrorism in general. We w
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
 ### 1.2 - Number of attacks over time 
-As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. It is possible that the 2015 terrorist attacks increase in next editions of the dataset. 
-![Number of Events per year](http://i.imgur.com/BbzwheT.png)
+As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. 
+![Number of Events per year](http://i.imgur.com/6LZpsBm.png)
 
 ### 1.3 - Geo-Referential Analysis 
 With the Geo-referential Analysis, our goal is to consider interaction of different attributes and tried to visualize it in a map over some **Animation/Video**.
