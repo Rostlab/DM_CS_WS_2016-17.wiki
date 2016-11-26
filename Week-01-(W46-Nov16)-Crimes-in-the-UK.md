@@ -2,9 +2,30 @@
 
 Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
 
+## Content
+
+1. [Dataset - General Information](#dataset---general-information)
+    1. [Data Organization](#data-organization)
+    2. [Data Description](#data-description)
+2. [Results](#results)
+    1. [Data Quality with Respect to Outcome](#data-quality-with-respect-to-outcome)
+    2. [Crimes (Join of Outcome and streets)](#crimes-join-of-outcome-and-streets)
+    3. [Stop and search](#stop-and-search)
+3. [Ideas for Data Enrichment](#ideas-for-data-enrichment)
+4. [Working Log](#working-log)
+    1. [Reading row data into database](#reading-row-data-into-database)
+    2. [Problems with MySQL](#problems-with-mysql)
+    3. [Join of Outcome and Street](#join-of-outcome-and-street)
+    4. [Drawing samples and then throwing them away](#drawing-samples-and-then-throwing-them-away)
+    5. [Visualization Tools](#visualization-tools)
+5. [Plan for Next Week](#plan-for-next-week)
+6. [Sources](#sources)
+
+___
+
 ## Dataset - General Information
 
-#### Data organization
+#### Data Organization
 
 The dataset is structured in 70 folders. Each folder represents the crime data for a single month of the respective year, broken down by territorial police force. The data range starts from december 2010 till September 2016 . Each folder comprises the following three types of data sets for each police force:
 
@@ -12,7 +33,7 @@ The dataset is structured in 70 folders. Each folder represents the crime data f
 2. Outcome
 3. Stop and search information
 
-#### Data description
+#### Data Description
 
 * The total size of the data is around 13.2 GB.
 * Format of the source files is csv.
@@ -31,7 +52,7 @@ The dataset is structured in 70 folders. Each folder represents the crime data f
 
 This section represents descriptive statistics about each of the tables “Crimes” and “Stop and search” separately as well as information about further potential enrichment datasets. Salient properties will be highlighted with a different background colour to serve as a finding and a reference for the team in later stages of the course.
 
-#### Data Quality with respect to outcome
+#### Data Quality with Respect to Outcome
 
 * Crimes without outcome type: 20,765,675 (53.87%)
 * Street without last_outcome_category: 18,535,646 (52.96%)
@@ -80,25 +101,28 @@ This section represents descriptive statistics about each of the tables “Crime
     - …
 * Weather data: A possible attribute to be considered would be the weather on the day of the crime. Here are some links to potential apis and data for historical weather reports[4]
 
+___
+
 ## Working Log
 
 This section provides detailed information about the activities and tasks the team achieved this week in terms of our followed approach, faced challenges, implementation details, and justification for our decisions.
 
-#### Reading row data into database:
+#### Reading row data into database
 We wrote a python script for reading the row data from the files structure described above into MySQL database. We encountered a problem with the first version of the script while reading tuples with cells which includes quotation marks. As a result we lost about 20.000 tuples. However, we were able to solve this problem in the latest version of the script by escaping the quotation marks in the cells and were therefore able to read the full dataset into the database.
 
-#### Problems with MySQL:
+#### Problems with MySQL
 We faced performance issues while executing SQL queries for statistical purposes in MySQL. Furthermore we were not able to join the two tables “Outcome” and “street” on MySQL. As a potential solution for this issue, we tried to access database systems on the student server but we didn’t have the rights to use them.
 
 #### Join of Outcome and Street
 Given the absolute similarity between the two tables “Street” and “Outcome”, we decided to join the two tables to conduct more informative, redundancy free, statistics. After failing to execute the join on our machines with MySQL, we decided to give it a try with another Database system: It finally worked with PostgreSQL.
 
-#### Drawing samples and then throwing them away:
+#### Drawing samples and then throwing them away
 After failing to execute SQL queries on the database in MySQL, which we needed for conducting the statistics, we decided to draw smaller dataset to work with. The first sample was for only 6 police forces, the second was for London, and the last was for Cleveland. After solving the db performance issues by working with PostgreSQL, we decided not to use those samples but the whole dataset in order to conduct more representative statistics. 
  
-#### Visualization Tools:
+#### Visualization Tools
 We used the data visualization tool named Qlik Sense for plotting the geo data of the crimes on the map. For the other graphs we used R and Excel graphs.  
 
+___
 
 ## Plan for Next Week
 
