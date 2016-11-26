@@ -40,7 +40,7 @@ In this week the group focus mainly in describing the terrorism in general. We w
 Concerning these questions, we conducted several analysis that are presented in the next subchapters.
 
 ### 1.2 - Number of attacks over time 
-As we can see in the [**figure below**](http://i.imgur.com/BbzwheT.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. 
+As we can see in the [**figure below**](http://i.imgur.com/6LZpsBm.png) (click the link to have a better view over the image), terrorist attacks have been increasing over the last years. However this was not the case from 2014 to 2015. 
 ![Number of Events per year](http://i.imgur.com/6LZpsBm.png)
 
 ### 1.3 - Geo-Referential Analysis 
@@ -263,12 +263,9 @@ We use pearson correlation and respective plots to check if several variables ar
 
 ### Number of Kills vs Attack Type
 
-In the [**figure below**](http://i.imgur.com/PW63PSJ.png) it is possible to see the plot for the obtained values in Number of kills and Attack type, and also the pearson correlation between both variables.
+In the [**figure below**](http://i.imgur.com/pug5eAX.png) it is possible to see the plot for the obtained values in Number of kills and Attack type, and also the pearson correlation between both variables.
 
-![Number of kills vs attack type](http://i.imgur.com/PW63PSJ.png)
-
-Legend
-1 = Assassinations; 2 = Armed Assault; 3 = Bombing/Explosion; 4 = Hijacking; 5 = Hostage taking (barricade incident); 6 = Hostage taking (kidnapping); 7 = Facility / Infrastructure attack; 8 = Unarmed assault; 9 = Unknown
+![Number of kills vs attack type](http://i.imgur.com/pug5eAX.png)
 
 ### Number of kills vs Number of attackers
 
