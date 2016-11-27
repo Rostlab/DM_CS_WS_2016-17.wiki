@@ -20,7 +20,7 @@
 ## 3 - Goals Achieved This Week
 
 ## HERE
-
+43.87% (GCD) + 49.19% (WB)
 
 
 ## 8 - Next Week Goals
