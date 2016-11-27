@@ -20,8 +20,14 @@
 ## 3 - Goals Achieved This Week
 * Merged the datasets GCD and WB from 1960 to 2015 
 
-## HERE
+## 4 - Merging of Datasets
+
+We extracted the data of the 5 core features of the GCD dataset for the 7 biggest cities of India. 
 43.87% (GCD) + 49.19% (WB)
+This visualization will comfortably accommodate up to 50 labelled variables. Past that range labels begin to overlap or become unreadable, and by default large displays omit them.
+
+
+
 
 
 ## 8 - Next Week Goals
