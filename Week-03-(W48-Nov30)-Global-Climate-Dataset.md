@@ -18,6 +18,7 @@
 * Source Date: 1960 - 2015
 
 ## 3 - Goals Achieved This Week
+* Merged the datasets GCD and WB from 1960 to 2015 
 
 ## HERE
 43.87% (GCD) + 49.19% (WB)
