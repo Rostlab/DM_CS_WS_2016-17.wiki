@@ -33,6 +33,11 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * PCA for dataset of Delhi
   * WB %missing values, visualization of features
 
+* [[Week 03 (W48 Nov30) Global Climate Dataset]] -- Main findings:
+  * 
+  * 
+  * 
+
 ## Long Description
 
 _Summary_
