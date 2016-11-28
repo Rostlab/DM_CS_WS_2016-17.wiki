@@ -40,7 +40,7 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Classification of Shakespeare's Plays
 * Prediction of Predecessor and Successor of Words
 
-[[Week 3 23.11 30.11 Google's N Grams]] --Summary:
+[[Week 3 W47 23.11 30.11 Google's N Grams]] --Summary:
 *
 
 ## Long Description
