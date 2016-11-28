@@ -12,7 +12,7 @@ ___
 
 ## Geographical Inspection
 
-Up to now, we knew beside of the coordinates the Lower Layer Super Output Areas (LSOA) of the crimes, which only have about 1,500 citizens. They are too small as that they could be visualized on a map and also not appropriate to discover location-based patterns. Therefore, we loaded [more data about the geography](https://data.gov.uk/dataset/national-statistics-postcode-lookup-uk/resource/3206f3b9-854a-46ec-8fd2-a6823e836b65), so that we now have the following attributes about the geography:
+Up to now, in addition to the coordinates, we also had the Lower Layer Super Output Areas (LSOA) code of the area where a crime happened. LSOAs have an average population size of around 1.500 citizens. This low granularity was i) too small to be visualized on a map in an informative manner ii) not enough to discover location-based patterns. Therefore, we integrated [more geographical data] (https://data.gov.uk/dataset/national-statistics-postcode-lookup-uk/resource/3206f3b9-854a-46ec-8fd2-a6823e836b65). This allowed us to come up with the following geographical structure and therefore derive new features about the crime locations:
 
 | Area Type                              | Description                                                                                                                                                                           |
 |----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -22,7 +22,7 @@ Up to now, we knew beside of the coordinates the Lower Layer Super Output Areas 
 | Postcode Area                          | There are 121 postcode areas in the UK. We have data about crimes in 105 areas.                                                                                                       |
 | Region                                 | England can be divided into 9 regions ([Wikipedia](https://en.wikipedia.org/wiki/Regions_of_England)). Furthermore, we also consider Wales, Scotland and Northern Ireland as regions. |
 
-Having those data, we could generate our first map visualizations. The following two images show the absolute number of crimes in the regarding areas.
+Having those data, we could generate our first map visualizations. The following two images show the absolute number of crimes in the respective areas. The first image is the map of the regions of the UK, while the second is the map of postcode areas.
 
 ![regions ~ total crimes](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-03/images/regions-total_crimes.png)
 
@@ -48,7 +48,7 @@ Since we already have two categorical features in our sitting i) crime type as a
 
 Afterwards, we concatenated the 15 binary features of the transformed “crime type” feature together with the other input features to use them as an input for training the random forest. The total number of decision trees used in the random forest was 10.
 
-In order to get an estimate of the generalization error on new crime samples, we used cross validation during training phase. We calculated the mean of the resulting scores: 59%. We then used our trained random forest to predict the test dataset and got an accuracy of 95.9% (... why so high?....). In addition we calculated the weighted F1-score for the prediction model and achieved: 0.76478.
+In order to get an estimate of the generalization error on new crime samples, we used cross validation during training phase. We calculated the mean of the resulting scores: 59%. We then used our trained random forest to predict the test dataset and got an accuracy of 95.9%. In addition we calculated the weighted F1-score for the prediction model and achieved: 0.76478.
 
 [Link to Code](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/tree/master/city_of_london)
 
