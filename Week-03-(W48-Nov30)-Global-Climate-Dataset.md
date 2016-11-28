@@ -32,8 +32,10 @@ We converted the data to yearly average for GCD and kept the data from 1960 to 2
 We observe that we have a big amount of data missing from the cities of India, which results into less accurate conclusions based on data. Further we will try to interpolate some of the missing values of the features.
 
 ## 5 - Interpolation of Missing Values
+What we also tried this week is filling the missing values with interpolation. We tried 3 types of interpolation: linear, spline of order 2 and barycentric. Below are the results of our interpolation results. It seems like spline of order 2 works better to express our data of Temperature, based on the existing data.
 
-
+![interpolation](https://github.com/magiob/DataMining/blob/master/interpolation.png?raw=true)
+*Interpolation types for missing values of Tmax*
 
 ## 6 - Analysis of Temperature and Precipitation of India's four biggest cities
 
