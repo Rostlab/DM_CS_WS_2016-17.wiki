@@ -66,7 +66,7 @@ We re-visualized this week Tmin and Tmax yearwise to verify the trend of Tempera
 ![Tmax_yearwise](https://github.com/magiob/DataMining/blob/master/Tmax_Yearwise.png?raw=true)
 *Maximum Temperature year-wise for Delhi (tenths of degrees Celsius)*
 
-Further, we split the graph for Tmax into four different. Each one of them represent the maximum temperatures per season. The missing values are represented by NaN and are apparent in the graph where the line is discontinuous. It is observed that there is a trend towards the shrinking of the seasons, as spring, summer and autumn temperatures approach each other over the years.
+Further, we split the graph for Tmax into four different. Each one of them represent the maximum temperatures per season. The missing values are represented by NaN and are apparent in the graph where the line is discontinuous. It is not clear from the graph that there is a trend towards the shrinking of the seasons but it seems as if spring, summer and autumn temperatures approach each other over the years.
 
 ![SeasonalTemp](https://github.com/magiob/DataMining/blob/master/15174661_1384524088225956_1331934680_n.png?raw=true)
 *Maximum Temperature season-wise for Delhi (tenths of degrees Celsius)*
