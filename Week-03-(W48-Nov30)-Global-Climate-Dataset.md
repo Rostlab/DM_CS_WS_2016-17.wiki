@@ -185,9 +185,7 @@ Blue bars: Precipitation
           
 
 ## 8 - Next Week Goals
-* Correlate data from the two datasets
-* Apply interpolation to missing values
-* Extend PCA, spectrum analysis    
+* Make predictive models for both datasets
 
 ## 9 - Presentation Link
 
