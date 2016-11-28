@@ -4,9 +4,9 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Geographical Inspection](geographical-inspection)
-2. [First Approach for Predicting Crime Outcome Types](first-approach-for-predicting-crime-outcome-types)
-3. [Communication with UK Police](communication-with-uk-police)
+1. [Geographical Inspection](#geographical-inspection)
+2. [First Approach for Predicting Crime Outcome Types](#first-approach-for-predicting-crime-outcome-types)
+3. [Communication with UK Police](#communication-with-uk-police)
 
 ___
 
