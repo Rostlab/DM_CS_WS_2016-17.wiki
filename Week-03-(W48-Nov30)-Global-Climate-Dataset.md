@@ -38,7 +38,6 @@ We observe that we have a big amount of data missing from the cities of India, w
 
 ### Mumbai 
 The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as moderately hot with high level of humidity. **Its coastal nature** and **tropical location** ensure temperatures won't fluctuate much throughout the year. The climate station of Mumbai is station IN012070800 (Bombay santacruz).
-
 1. Average Maximum Temperature for Mumbai(santacruz)
 The Data for Maximum Temperature (TMAX) is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below represents the mean average maximum temperature for all the available years(1957-1962,1973-2015) 
 
@@ -76,7 +75,7 @@ Also, the red color line at 23.04 Celsius is the mean of overall data. The maxim
 ![Histogram for mumbai(Data Distribution for min temperature)](https://github.com/magiob/DataMining/blob/master/HIST_MIN_MUM.png)
 *Histogram for Mumbai (Data Distribution for min temperature)*
 
-3.Average  Precipitation for Mumbai(santacruz)
+3. Average  Precipitation for Mumbai(santacruz)
 The Data for Precipitation (PRCP) is available for the years 1957 - 1962, then from 1973 - 2015.
 The Graph Below is represents the mean average maximum temperature for all the available years (1957-1962,1973-2015).
 
@@ -112,8 +111,8 @@ Bangalore has a tropical savanna climate (Köppen climate classification Aw) wit
 1. Average Maximum Temperature for Banglore
 The Data for Maximum Temperature (TMAX)is available for the years  from 1973 - 2015. The Graph Below is represent the mean average maximum temperature for all the available years(1973-2015) 
 
-![Average Maximum Temperature of Bangalore(Celcius)](https://github.com/magiob/DataMining/blob/master/avg_temp_blr1.png
-*Average Maximum Temperature of Bangalore(Celsius)*
+![Average Maximum Temperature of Bangalore(Celcius)](https://github.com/magiob/DataMining/blob/master/avg_temp_blr1.png)
+*Average Maximum Temperature of Bangalore (Celsius)*
 
 Let's examine the percentage change from 1973 to 2015:
 The Graph below represents the average maximum temperature for Bangalore in the intervals of ten. In 1973 ,the TMAX was 27.8 Celsius and in 2015 it was 30.25.
