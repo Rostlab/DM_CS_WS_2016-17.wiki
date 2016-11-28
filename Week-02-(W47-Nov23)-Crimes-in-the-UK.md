@@ -2,6 +2,8 @@
 
 Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
 
+[Slides](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/raw/master/wiki/week-02/week-02.pdf)
+
 ## Content
 
 1. [Summary](#summary)
