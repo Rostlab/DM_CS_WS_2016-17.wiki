@@ -38,7 +38,8 @@ We observe that we have a big amount of data missing from the cities of India, w
 
 ### Mumbai 
 The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as moderately hot with high level of humidity. **Its coastal nature** and **tropical location** ensure temperatures won't fluctuate much throughout the year. The climate station of Mumbai is station IN012070800 (Bombay santacruz).
-1. Average Maximum Temperature for Mumbai(santacruz)
+
+* Average Maximum Temperature for Mumbai(santacruz)
 The Data for Maximum Temperature (TMAX) is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below represents the mean average maximum temperature for all the available years(1957-1962,1973-2015) 
 
 ![Average Maximum Temperature of Mumbai(santacruz)(Celcius)](https://github.com/magiob/DataMining/blob/master/avg_max_mum.png)
@@ -55,7 +56,7 @@ The histogram below represents the data distribution of max. temperature for Mum
 ![Histogram for mumbai(Data Distribution for max temperature)](https://github.com/magiob/DataMining/blob/master/hist_mum.png)
 *Histogram for Mumbai (Data Distribution for max temperature)*
 
-2. Average Minimum Temperature for Mumbai(santacruz)
+* Average Minimum Temperature for Mumbai(santacruz)
 
 The Data for Minimum Temperature (TMIN)is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below represents the mean average minimum temperature for all the available years(1957-1962,1973-2015).
 
@@ -75,7 +76,7 @@ Also, the red color line at 23.04 Celsius is the mean of overall data. The maxim
 ![Histogram for mumbai(Data Distribution for min temperature)](https://github.com/magiob/DataMining/blob/master/HIST_MIN_MUM.png)
 *Histogram for Mumbai (Data Distribution for min temperature)*
 
-3. Average  Precipitation for Mumbai(santacruz)
+* Average  Precipitation for Mumbai(santacruz)
 The Data for Precipitation (PRCP) is available for the years 1957 - 1962, then from 1973 - 2015.
 The Graph Below is represents the mean average maximum temperature for all the available years (1957-1962,1973-2015).
 
@@ -97,19 +98,19 @@ Also, the red color line at 27.36 is the mean of overall data. The maximum distr
 *Histogram for Mumbai(Data Distribution for precipitation)*
 
 In conclusion, the mean maximum average temperatures is about 31.99°C (90 °F), while the average minimums are 23.05°C  (77 °F). Average precipitation is 27.36 cm.The report according to the Indira Gandhi Institute of Development Research, Mumbai. About 7.1 million people in India would be affected by submergence of coastal lands if temperatures rise by 2 degree Celsius. The economic loss, quite naturally, would be high in urban zones such as Mumbai and Chennai. Studies conclude that Mumbai alone could suffer loses up to $48 billion due to projected submergence. Below is the concluding graph which represents TMAX, TMIN and PRCP together for Mumbai: 
-Red line : TMAX
-Yellow line : TMIN
-Blue bars : Precipitation
+Red line: TMAX
+Yellow line: TMIN
+Blue bars: Precipitation
 
 ![MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)](https://github.com/magiob/DataMining/blob/master/maxminprcp_mum.png)
-*MAX TEMPERATURE(RED), MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)*
+*Max Temperature (red), Minimum Temperature (yellow), Precipitation (blue)*
 
-## 2. Bangalore : (It is in South part of India)
+### 2. Bangalore : (It is in South part of India)
     
 Bangalore has a tropical savanna climate (Köppen climate classification Aw) with distinct wet and dry seasons. Due to its high elevation, Bangalore usually enjoys a more moderate climate throughout the year, although occasional heat waves can make summer somewhat uncomfortable. The climate station of Bangalore station IN009010100 (Bangalore).
 
-1. Average Maximum Temperature for Banglore
-The Data for Maximum Temperature (TMAX)is available for the years  from 1973 - 2015. The Graph Below is represent the mean average maximum temperature for all the available years(1973-2015) 
+* Average Maximum Temperature for Bangalore
+The Data for Maximum Temperature (TMAX) is available for the years  from 1973 - 2015. The Graph Below is represent the mean average maximum temperature for all the available years(1973-2015) 
 
 ![Average Maximum Temperature of Bangalore(Celcius)](https://github.com/magiob/DataMining/blob/master/avg_temp_blr1.png)
 *Average Maximum Temperature of Bangalore (Celsius)*
@@ -127,7 +128,7 @@ The histogram below represents the data distribution of max. temperature for Mum
 ![Histogram for BANGALORE(Data Distribution for max temperature)](https://github.com/magiob/DataMining/blob/master/hist_tmax_blr.png)
 *Histogram for BANGALORE(Data Distribution for max temperature)*
 
-2. Average Minimum Temperature for Bangalore
+* Average Minimum Temperature for Bangalore
 The Data for Minimum Temperature (TMIN) is available for the years  from 1973 - 2015. The Graph Below is represents the mean average minimum temperature for all the available years (1973-2015).
 
 ![Averga Minimum Temperature for Bangalore](https://github.com/magiob/DataMining/blob/master/avg_tmin_blr1.png)
@@ -145,7 +146,7 @@ The histogram below represents the data distribution of min. temperature for Ban
 ![Histogram for Bangalore(Data Distribution for min temperature)](https://github.com/magiob/DataMining/blob/master/hist_tmin_blr.png)
 *Histogram for Bangalore (Data Distribution for min temperature)*
 
-3.Average  Precipitation for Bangalore
+* Average  Precipitation for Bangalore
 The Data for Precipitation (PRCP) is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below is represents the mean average maximum temperature for all the available years (1957-1962,1973-2015).
 
 ![Average precipitation for mumbai for all the years](https://github.com/magiob/DataMining/blob/master/prcp_mum.png)
