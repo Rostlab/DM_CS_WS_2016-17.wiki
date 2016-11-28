@@ -141,6 +141,19 @@ We observe that we have a big amount of data missing from the cities of India, w
           The economic loss, quite naturally, would be high in urban zones such as Mumbai and Chennai. Studies  
           conclude that Mumbai alone could suffer loses up to $48 billion due to projected submergence.
 
+          Below is the Concluding graph which represents TMAX TMIN and PRCP together for Mumbai : 
+
+           Red line : TMAX
+           yellow : TMIN
+           blue bars : Precipitation
+
+          ![MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)](https://github.com/magiob/DataMining/blob/master/maxminprcp_mum.png)
+
+          
+ 
+          
+
+
           
    
     
