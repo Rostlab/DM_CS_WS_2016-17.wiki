@@ -37,7 +37,7 @@ We observe that we have a big amount of data missing from the cities of India, w
 ## 6 - Analysis of Temperature and Precipitation of India's four biggest cities
 
 ### Mumbai 
-The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as moderately hot with high level of humidity. **Its coastal nature** and **tropical location** ensure temperatures won't fluctuate much throughout the year. The climate station of Mumbai is station IN012070800 (Bombay santacruz).
+The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as moderately hot with high level of humidity. Its coastal nature and tropical location ensure temperatures won't fluctuate much throughout the year. The climate station of Mumbai is station IN012070800 (Bombay santacruz).
 
 * Average Maximum Temperature for Mumbai(santacruz)
 The Data for Maximum Temperature (TMAX) is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below represents the mean average maximum temperature for all the available years(1957-1962,1973-2015) 
@@ -171,7 +171,7 @@ Yellow line: TMIN
 Blue bars: Precipitation
 
 ![MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)](https://github.com/magiob/DataMining/blob/master/maxminprcp_mum.png)
-*MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)*
+*Max Temperature (red), Minimum Temperature (yellow), Precipitation (blue)*
 
 
              
