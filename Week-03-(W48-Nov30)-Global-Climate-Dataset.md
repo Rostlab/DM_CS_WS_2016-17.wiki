@@ -118,17 +118,14 @@ Let's examine the percentage change from 1973 to 2015:
 The Graph below represnts the average maximum temperature for Bangalore in the intervals of ten. In 1973 ,the TMAX was 27.8 celcius and in 2015 it was 30.25.
 ![Average Maximum Temperature in intervals of 10](https://github.com/magiob/DataMining/blob/master/avg_temp_blr.png)
 
-             The percentage change of mean maximum temeprature =( 30.25 - 27.8/30.25) * 100 = 8.09 %  👍 
+The percentage change of mean maximum temeprature =( 30.25 - 27.8/30.25) * 100 = 8.09 %  👍 
+Let's examine the data distribution for  maximum temperature for Bangalore Station : 
+The histogram below represents the data distribution of max. temperature for mumbai with bins =10
+Also, the red color line at 29.55 celcius is the mean of overall data. The maximum distribution of data is around mean from 29.25 to 30.
 
-             Let's examine the data distribution for  maximum temperature for Bangalore Station : 
+![Histogram for BANGALORE(Data Distribution for max temperature)](https://github.com/magiob/DataMining/blob/master/hist_tmax_blr.png)
 
-             The histogram below represents the data distribution of max. temperature for mumbai with bins =10
-             Also, the red color line at 29.55 celcius is the mean of overall data.
-             The maximum distribution of data is around mean from 29.25 to 30.
-
-             ![Histogram for BANGALORE(Data Distribution for max temperature)](https://github.com/magiob/DataMining/blob/master/hist_tmax_blr.png)
-
-          2. Average Minimum Temperature for Bangalore
+2. Average Minimum Temperature for Bangalore
 
              The Data for Minimum Temperature (TMIN)is available for the years  from 1973 -   
              2015
