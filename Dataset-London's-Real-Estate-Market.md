@@ -32,7 +32,10 @@ London's Real Estate market is known famously for it's non-stop increasing price
   * There are some minor issues with the zoopla api which need to be fixed
   * We inspected and cleaned the data (removed html tags,...)
   * Made first simple plots for visualising the data
-
+* [[Week 03 (W48-Nov16) London RE ]] -- Main findings:
+  * calculated number of different property types
+  * calculated avg prices per region (postcode), number of rooms, agents
+  * ...
 
 ## Long Description
 
