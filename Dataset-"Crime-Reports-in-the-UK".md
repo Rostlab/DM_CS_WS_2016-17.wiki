@@ -20,6 +20,9 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 * [[Week 02 (W47-Nov23) Crimes in the UK]] -- Main findings:
   * The number of points of interest and stops by the police in the near of a crime differs significantly between the crime types as well as between the outcome types. E.g. thefts from the person mostly happen at places with a lot of points of interest.
   * The given location data are anonymised. In order to find out the degree of inaccuracy and to assess the effect on our approach, we are in contact with the police of UK.
+* [[Week-03-(W48-Nov30)-Crimes-in-the-UK]] -- Main finding:
+  * 
+  * 
 
 ## Prediction Goals
 
