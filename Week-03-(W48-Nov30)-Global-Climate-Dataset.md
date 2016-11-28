@@ -105,7 +105,7 @@ Blue bars: Precipitation
 ![MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)](https://github.com/magiob/DataMining/blob/master/maxminprcp_mum.png)
 *Max Temperature (red), Minimum Temperature (yellow), Precipitation (blue)*
 
-### 2. Bangalore : (It is in South part of India)
+### 2. Bangalore: South part of India
     
 Bangalore has a tropical savanna climate (Köppen climate classification Aw) with distinct wet and dry seasons. Due to its high elevation, Bangalore usually enjoys a more moderate climate throughout the year, although occasional heat waves can make summer somewhat uncomfortable. The climate station of Bangalore station IN009010100 (Bangalore).
 
