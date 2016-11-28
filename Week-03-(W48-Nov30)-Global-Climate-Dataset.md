@@ -19,7 +19,9 @@
 
 ## 3 - Goals Achieved This Week
 * Merged the datasets GCD and WB from 1960 to 2015
-*  
+* Applied interpolation to missing values
+* Analysis of 3 core features (Tmin, Tmax, PRCP) for 4 big cities of India
+
 
 ## 4 - Merging of Datasets
 
