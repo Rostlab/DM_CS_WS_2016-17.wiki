@@ -43,7 +43,106 @@ We observe that we have a big amount of data missing from the cities of India, w
 * Extend PCA, spectrum analysis 
 
 
-    
+## Analysis of Temperature , Precipitation of India's four biggest cities
+
+                    
+    ### 1. Mumbai 
+           The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as     
+           moderately hot with high level of humidity. **Its coastal nature** and **tropical location** ensure   
+           temperatures won't fluctuate much throughout the year 👍 
+
+           The climate station of Mumbai is station IN012070800 (Bombay santacruz)
+         
+           1. Average Maximum Temperature for Mumbai(santacruz)
+
+              The Data for Maximum Temperature (TMAX)is available for the years 1957 - 1962 , then from 1973 -   
+              2015
+
+              The Graph Below is represnt the mean average maximum temperature for all the available years(1957-    
+              1962,1973-2015) 
+           ![Average Maximum Temperature of Mumbai(santacruz)(Celcius)]        (https://github.com/magiob/DataMining/blob/master/avg_max_mum.png)
+
+             Let's examine the percentage change from 1957 to 2015:
+             
+             The Graph below represnts the average maximum temperature for mumbai in the intervals of ten.
+             In 1957 ,the TMAX was 30.91 celcius and in 2015 it was 33.27.
+             ![Average Maximum Temperature in intervals of 10](https://github.com/magiob/DataMining/blob/master/avg_max_mum1.png)
+
+             The percentage change of mean maximum temeprature = 33.27-30.91/33.27 * 100 = 7.093 %  👍 
+
+             Let's examine the data distribution for  maximum temperature for mumbai santacruz : 
+
+             The histogram below represents the data distribution of max. temperature for mumbai with bins =10
+             Also, the red color line at 31.99 celcius is the mean of overall data.
+             The maximum distribution of data is around mean from 31.5 to 32.5
+
+             ![Histogram for mumbai(Data Distribution for max temperature)](https://github.com/magiob/DataMining/blob/master/hist_mum.png)
+
+          2. Average Minimum Temperature for Mumbai(santacruz)
+
+             The Data for Minimum Temperature (TMIN)is available for the years 1957 - 1962 , then from 1973 -   
+             2015
+
+             The Graph Below is represents the mean average minimum temperature for all the available years(1957-    
+             1962,1973-2015)
+
+             ![Averga Minimum Temperature for Mumbai](https://github.com/magiob/DataMining/blob/master/avg_min_temp.png)
+
+             Let's examine the percentage change from 1957 to 2015:
+             
+             The Graph below represnts the average minimum temperature for mumbai in the intervals of ten.
+             In 1957 ,the TMAX was 23.92celcius and in 2015 it was 24.42.
+
+             ![AVG_MINIMUM TEMPERATURE(IN INTERVALS OF 10)](https://github.com/magiob/DataMining/blob/master/avg_min_temp1.png)
+
+             The percentage change of mean minimum temeprature = 24.42 - 23.92/24.42 * 100 = 2.04 % 
+
+             Let's examine the data distribution for  minimum temperature for mumbai santacruz : 
+
+             The histogram below represents the data distribution of min. temperature for mumbai with bins =10
+             Also, the red color line at 23.04 celcius is the mean of overall data.
+             The maximum distribution of data is ON left side of mean from 22 to 23
+
+             ![Histogram for mumbai(Data Distribution for min temperature)](https://github.com/magiob/DataMining/blob/master/HIST_MIN_MUM.png)
+
+
+           3.Average  Precipitation for Mumbai(santacruz)
+
+             The Data for Precipitation  (PRCP)is available for the years 1957 - 1962 , then from 1973 -   
+             2015
+
+             The Graph Below is represents the mean average maximum temperature for all the available years(1957-    
+             1962,1973-2015)
+
+             ![Average precipitation for mumbai for all the years](https://github.com/magiob/DataMining/blob/master/prcp_mum.png)
+
+             Let's examine the percentage change from 1957 to 2015:
+             
+             The Graph below represnts the average maximum temperature for mumbai in the intervals of ten.
+             In 1957 ,the TMAX was 26.73 and in 2015 it was 29.44.
+
+             ![Average precipitaion(years in the interval of 10)](https://github.com/magiob/DataMining/blob/master/prcp_mum1.png)
+
+             The percentage change of mean maximum temeprature = 29.44 - 26.73/29.44 * 100 = 9.2 % 
+
+             Let's examine the data distribution for  Precipitaion for mumbai santacruz : 
+
+             The histogram below represents the data distribution of precipitation for mumbai with bins =10
+             Also, the red color line at 27.36 is the mean of overall data.
+             The maximum distribution of data is on the left side of mean from 26.5 to 28
+
+             ![Histogram for mumbai(Data Distribution for precipitation)](https://github.com/magiob/DataMining/blob/master/prcp_mum-hist.png)
+
+          In conclusion, 
+          The mean maximum average temperatures is about 31.99°C (90 °F), while the average minimums are 23.05 °C     
+          (77 °F) .average precipitation is 27.36 cm.The report acoording to the Indira Gandhi Institute of    
+          Development Research, Mumbai ,About 7.1 million people in India      
+          would be affected by submergence of coastal lands if temperatures rise by 2 degree celsius.
+          The economic loss, quite naturally, would be high in urban zones such as Mumbai and Chennai. Studies  
+          conclude that Mumbai alone could suffer loses up to $48 billion due to projected submergence.
+
+          
+   
     
 
 ## 9 - Presentation Link
