@@ -42,6 +42,10 @@ We observe that we have a big amount of data missing from the cities of India, w
 * Apply interpolation to missing values
 * Extend PCA, spectrum analysis 
 
+## Analysis of Temperature , Precipitation of India's four biggest cities
+    ![](http://images.google.de/imgres?imgurl=http%3A%2F%2Fhansacequity.com%2Fimages%2Fmap.jpg&imgrefurl=http%3A%2F%2Fhansacequity.com%2F&h=497&w=1352&tbnid=O1O2tPTkYiYaJM%3A&vet=1&docid=2q_px8wfoBpebM&ei=bRg8WKqZC-fUgAbSlIDgBQ&tbm=isch&iact=rc&uact=3&dur=431&page=0&start=0&ndsp=26&ved=0ahUKEwjqg-Ddr8vQAhVnKsAKHVIKAFwQMwg4KBcwFw&bih=726&biw=1280)
+    
+
 ## 9 - Presentation Link
 
 
