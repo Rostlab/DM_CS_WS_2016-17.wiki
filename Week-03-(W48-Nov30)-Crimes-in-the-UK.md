@@ -4,9 +4,9 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Geographical Inspection](#geographical-inspection)
-2. [First Approach for Predicting Crime Outcome Types](#first-approach-for-predicting-crime-outcome-types)
-3. [Communication with UK Police](#communication-with-uk-police)
+1. [Geographical Inspection](geographical-inspection)
+2. [First Approach for Predicting Crime Outcome Types](first-approach-for-predicting-crime-outcome-types)
+3. [Communication with UK Police](communication-with-uk-police)
 
 ___
 
@@ -14,11 +14,12 @@ ___
 
 Up to now, we knew beside of the coordinates the Lower Layer Super Output Areas (LSOA) of the crimes, which only have about 1,500 citizens. They are too small as that they could be visualized on a map and also not appropriate to discover location-based patterns. Therefore, we loaded [more data about the geography](https://data.gov.uk/dataset/national-statistics-postcode-lookup-uk/resource/3206f3b9-854a-46ec-8fd2-a6823e836b65), so that we now have the following attributes about the geography:
 
-| Latitude/Longitude                     | The anonymised coordinates. (~800.000 values)                                                                                     |
-|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Lower Layer Super Output Area (LSOA)   | Small areas defined by the Office for National Statistics with about 1,500 citizens. (~35,000 values)                            |
-| Middle Layer Super Output Areas (MSOA) | Like LSOA but with about 7,200 citizens. (~7,200 values)                                                                          |
-| Postcode Area                          | There are 121 postcode areas in the UK. We have data about crimes in 105 areas.                                                   |
+| Area Type                              | Description                                                                                                                                                                           |
+|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Latitude/Longitude                     | The anonymised coordinates. (~800.000 values)                                                                                                                                         |
+| Lower Layer Super Output Area (LSOA)   | Small areas defined by the Office for National Statistics with about 1,500 citizens. (~35,000 values)                                                                                 |
+| Middle Layer Super Output Areas (MSOA) | Like LSOA but with about 7,200 citizens. (~7,200 values)                                                                                                                              |
+| Postcode Area                          | There are 121 postcode areas in the UK. We have data about crimes in 105 areas.                                                                                                       |
 | Region                                 | England can be divided into 9 regions ([Wikipedia](https://en.wikipedia.org/wiki/Regions_of_England)). Furthermore, we also consider Wales, Scotland and Northern Ireland as regions. |
 
 Having those data, we could generate our first map visualizations. The following two images shows the absolute number of crimes in the regarding areas.
