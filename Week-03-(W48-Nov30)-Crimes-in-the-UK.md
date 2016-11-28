@@ -22,7 +22,7 @@ Up to now, we knew beside of the coordinates the Lower Layer Super Output Areas 
 | Postcode Area                          | There are 121 postcode areas in the UK. We have data about crimes in 105 areas.                                                                                                       |
 | Region                                 | England can be divided into 9 regions ([Wikipedia](https://en.wikipedia.org/wiki/Regions_of_England)). Furthermore, we also consider Wales, Scotland and Northern Ireland as regions. |
 
-Having those data, we could generate our first map visualizations. The following two images shows the absolute number of crimes in the regarding areas.
+Having those data, we could generate our first map visualizations. The following two images show the absolute number of crimes in the regarding areas.
 
 ![regions ~ total crimes](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-03/images/regions-total_crimes.png)
 
