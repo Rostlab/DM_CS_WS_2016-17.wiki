@@ -16,8 +16,8 @@ Of course these averages can be misleading. For example if cake and pies contain
 
 To avoid that mistake we created histograms to examine the distribution of sweets regarding their nutritional values.
 
-![candy_carbs_histo](http://i.imgur.com/4s5NY0G.png)
+![candy_sugar_histo](http://i.imgur.com/4s5NY0G.png)
 
-![candy_sugar_histo](http://i.imgur.com/dhBxs0a.png)
+![candy_carbs_histo](http://i.imgur.com/dhBxs0a.png)
 
 ![candy_fat_histo](http://i.imgur.com/tBhJETS.png)
