@@ -31,7 +31,7 @@ In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is po
 **1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
 **2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
 **3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
-**4. Terrorists/Non-State Militia ** 
+**4. Terrorists/Non-State Militia**  
 **5. Abortion Related**
 
 <img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
