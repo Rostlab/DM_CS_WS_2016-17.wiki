@@ -16,13 +16,21 @@
 ### 1.3 - Geo-Referential Analysis 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 
-This time we considered the Type of Targets or Victims. When a victim is attacked specifically because of his or her relationship to a particular person, such as a prominent figure, the target type reflects that motive. **For**
+This time we considered the Type of Targets or Victims. As per the codebook, When a victim is attacked specifically because of his or her relationship to a particular person, such as a prominent figure, the target type reflects that motive. **For**
 **example**, if a family member of a government official is attacked because of his or her relationship to that individual, the type of target is **“government.”**
 
 #### Incidents per Target Type or Victims
 In order to understand the particular Targets or Victims of terrorist attacks, we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=LyVSrcq-v8o) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/NfLmw5E.png) there is a frame of the video. Each red dot on the map corresponds to a terrorist attack.
 
 <img src="http://i.imgur.com/NfLmw5E.png" width="1600">
+
+As we can see from the video, major targets were Business, Government, Journalists & Media, Military, Police, Private Citizens & Property, Religious figures and Institutions, and Transportation.
+Victims/Targets in most affected countries are:
+1. Pakistan: Business, Education Instituition, Government(General), Journalists and Media, Military, Non-State Militia, Telecomunication, Police, Utilities, Transportation, and Violent Political Parties.
+2. India: Business, Government(General), Police, Military, Private Citizens & Property, Transportation,and Violent Political Parties.
+3. Iraq: Business, Education Instituition, Government, Military, Non-State Militia, Police, Private citizens and property, Utilities, Religious figures and Institutions, Transportation,and Violent Political Parties.
+4. Abortion-Related incidents are mostly confined around United States.
+
 
 #### Major Terrorist Targets or Victims since 1970
 In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
