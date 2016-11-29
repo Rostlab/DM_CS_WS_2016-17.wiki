@@ -107,7 +107,7 @@ In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of th
 
 <img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
 
-### 1.5 When there are hostages, are they released? Analysis of Hijacking or Kidnapping Events
+### 1.5 In which situations there are hostages? Are they released? Analysis of Hijacking or Kidnapping Events
 
 We found that the Hijacking and Kidnapping events are interesting because it may help predict behavior in ongoing situations, especially when the perpetrators are open to negotiations. 
 
