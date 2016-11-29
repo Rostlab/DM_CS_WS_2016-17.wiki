@@ -41,9 +41,8 @@ What we also tried this week is filling the missing values with interpolation. W
 
 ## 6 - Analysis of Temperature and Precipitation of India's four biggest cities
 
-   ![DELHI(NORTH) BANGALORE(SOUTH) MUMBAI(CENTRAL WEST) CHENNAI(SOUTH EAST)]   
-    (https://github.com/magiob/DataMining/blob/bba9d4986640ec431c8fc1f71faf487b4c65df65/map_India.jpg)
-
+![DELHI(NORTH) BANGALORE(SOUTH) MUMBAI(CENTRAL WEST) CHENNAI(SOUTH EAST)](https://github.com/magiob/DataMining/blob/bba9d4986640ec431c8fc1f71faf487b4c65df65/map_India.jpg)
+*Map of India that shows 4 cities examined*
 
 ### Mumbai :  West Coast of India 
 The Climate of Mumbai is a tropical wet and dry climate. Mumbai's climate can be best described as moderately hot with high level of humidity. Its coastal nature and tropical location ensure temperatures won't fluctuate much throughout the year. The climate station of Mumbai is station IN012070800 (Bombay santacruz).
@@ -56,6 +55,7 @@ The Data for Maximum Temperature (TMAX) is available for the years 1957 - 1962 ,
 
 Let's examine the percentage change from 1957 to 2015:
 The Graph below represents the average maximum temperature for Mumbai in the intervals of ten. In 1957, the TMAX was 30.91 degrees Celsius and in 2015 it was 33.27.
+
 ![Average Maximum Temperature in intervals of 10](https://github.com/magiob/DataMining/blob/master/avg_max_mum1.png)
 *Average Maximum Temperature in intervals of 10*
 
@@ -114,7 +114,7 @@ Blue bars: Precipitation
 ![MAX TEMPERATURE(RED),MINIMUM TEMPERATURE(YELLOW), PRECIPITATION(BLUE)](https://github.com/magiob/DataMining/blob/master/maxminprcp_mum.png)
 *Max Temperature (red), Minimum Temperature (yellow), Precipitation (blue)*
 
-### 2. Bangalore: South part of India
+### Bangalore : South part of India
     
 Bangalore has a tropical savanna climate (Köppen climate classification Aw) with distinct wet and dry seasons. Due to its high elevation, Bangalore usually enjoys a more moderate climate throughout the year, although occasional heat waves can make summer somewhat uncomfortable. The climate station of Bangalore station IN009010100 (Bangalore).
 
@@ -149,7 +149,7 @@ The Graph below represents the average minimum temperature for Bangalore in the 
 ![AVG_MINIMUM TEMPERATURE(IN INTERVALS OF 10)](https://github.com/magiob/DataMining/blob/master/avg_tmin_blr.png)
 *Average minimum temperature (in intervals of 10)*
 
-The percentage change of mean minimum temperature = 19.88 - 18.48/19.88 * 100 = 7.04%. Let's examine the data distribution for minimum temperature for BANGALORE : 
+The percentage change of mean minimum temperature = 19.88 - 18.48/19.88 * 100 = 7.04%. Let's examine the data distribution for minimum temperature for Bangalore : 
 The histogram below represents the data distribution of min. temperature for Bangalore with 10 bins. Also, the red color line at 19.01 Celsius is the mean of overall data. The maximum distribution of data is ON left side of mean from 19 to 19.5
 
 ![Histogram for Bangalore(Data Distribution for min temperature)](https://github.com/magiob/DataMining/blob/master/hist_tmin_blr.png)
@@ -159,7 +159,6 @@ The histogram below represents the data distribution of min. temperature for Ban
 The Data for Precipitation (PRCP) is available for the years 1957 - 1962 , then from 1973 - 2015. The Graph Below is represents the mean average PRCP for all the available years (1957-1962,1973-2015).
 
 ![Average precipitation for Bangalore for all the years](https://github.com/magiob/DataMining/blob/master/avg_prcp_blr1.png)
-
 *Average precipitation for Bangalore for all the years*
 
 Let's examine the percentage change from 1957 to 2015:
@@ -172,7 +171,7 @@ The percentage change of precipitation = 24.06 - 23.47/24.06 * 100 = 2.45 %. Let
 The histogram below represents the data distribution of precipitation for Bangalore with 10 bins. Also, the red color line at 23.64 is the mean of overall data. The maximum distribution of data is on the right side of mean from 23.5 to 24.
 
 ![Histogram for Banagalore (Data Distribution for precipitation)](https://github.com/magiob/DataMining/blob/master/hist_blr_prcp.png)
-*Histogram for Bangalore(Data Distribution for precipitation)*
+*Histogram for Bangalore (Data Distribution for precipitation)*
 
 In conclusion, The mean maximum average temperatures is about 29.55 Celsius, while the average minimums are 19.01 Celsius. Average precipitation is 23.64 cm. 
 Below is the Concluding graph which represents TMAX, TMIN and PRCP together for Bangalore : 
@@ -184,11 +183,10 @@ Blue bars: Precipitation
 *Max Temperature (red), Minimum Temperature (yellow), Precipitation (blue)*
 
 
-### 2. CHENNAI: South eastern coast of India
+### CHENNAI : South eastern coast of India
     
-Chennai has a tropical wet and dry climate (Köppen: Aw). The city lies on the thermal equator and is also on the coast, which prevents extreme variation in seasonal temperature.
+Chennai has a tropical wet and dry climate (Köppen: Aw). The city lies on the thermal equator and is also on the coast, which prevents extreme variation in seasonal temperature. Only Precipitation data available for Chennai from 1929 - 1966.
 
- Only Precipitation data available for Chennai from 1929 - 1966
 * Average  Precipitation for Chennai
 
 ![Average precipitation for Chennai for all the years](https://github.com/magiob/DataMining/blob/master/Chennai_prcp.png)
@@ -198,7 +196,7 @@ Let's examine the percentage change from 1929 to 1966:
 The Graph below represents the Precipitation for Chennai in the intervals of ten. In 1929, the PRCP was 13.2 mm and in 1966 it was 10.4 mm.
 
 ![Average precipitation(years in the interval of 10)](https://github.com/magiob/DataMining/blob/master/prcp_mum1.png)
-
+*Average precipitation (years in the interval of 10)*
 
 The percentage change of mean precipitation = 10.4 - 13.2/13.2 * 100 = -9.2 %. Let's examine the data distribution for Precipitation for Chennai: 
 The histogram below represents the data distribution of precipitation for chennai with 10 bins. Also, the red color line at 22.496 is the mean of overall data. The maximum distribution of data is on the left side of mean from 15 to 20.5.
@@ -208,11 +206,11 @@ The histogram below represents the data distribution of precipitation for chenna
 
 In conclusion, The average annual rainfall is about around 200 cm .
  
-### 2. DELHI: North India      
-       DELHI has been presented in the last week presentation.
+### DELHI : North India      
+Analysis for data about Delhi have been presented thoroughly during week 02.
 
 ## 8 - Next Week Goals
-* Make predictive models for both datasets
+* Try create predictive models for data of both datasets
 
 ## 9 - Presentation Link
 
