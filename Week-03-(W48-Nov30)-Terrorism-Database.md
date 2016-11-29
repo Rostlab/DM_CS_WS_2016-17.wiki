@@ -31,7 +31,6 @@ Victims/Targets in most affected countries are:
 3. Iraq: Business, Education Instituition, Government, Military, Non-State Militia, Police, Private citizens and property, Utilities, Religious figures and Institutions, Transportation,and Violent Political Parties.  
 4. Abortion-Related incidents are mostly confined around United States.  
 
-
 #### Major Terrorist Targets or Victims since 1970
 In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
 
