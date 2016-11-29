@@ -84,7 +84,7 @@ We know that descriptions are often reused by agents to advertise for apartments
 The highest amounts of identical descriptions were: (top 10)
 63, 47, 38, 29, 18, 16, 13, 12 ,12, 11.
 
-However a lot of the top repeated descriptions were very similar (as in same descriptions with slight changes such as agent name).  This might indicate that they might be scam emails.  Furthur analysis on this will be done. 
+However a lot of the top repeated descriptions were very similar (as in same descriptions with slight changes such as agent name).  This might indicate that they might be scam adverts or just really lazy agents.  Furthur analysis on this will be done. 
 
 ### Bigram Analysis
 Continuing with the analysis of the ad descriptions.  We have started compiling a list of bigrams.  Eventually in the future weeks we may consider making trigrams, quadgrams, or other N-grams.  The bigram was compiling using the [Natural Language Toolkit] (https://www.nltk.org).
