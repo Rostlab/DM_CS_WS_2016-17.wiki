@@ -27,3 +27,8 @@ We inspected the differences between the sugar and the carbohydrate histogram an
 The spike between 30g and 40g of fat contains many items containing nuts (Hazelnuts, almonds, coconut) and cookies like Oreo and cookie-chocolate. The spike at less than 5g contains jelly based sweets and mints like TicTacs.
 
 ![candy_fat_histo](http://i.imgur.com/tBhJETS.png)
+
+# 2 - Future Work
+
+* Find more candy using the information we gained by inspecting the tagged items, possibly using machine learning
+* Do what we did with candy for other types of food like bakery items or meat
