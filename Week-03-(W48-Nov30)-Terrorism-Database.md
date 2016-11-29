@@ -14,7 +14,6 @@
 In this week the group intended to explore the following research questions:
 - Who are the targets of terrorism? Is there some specific categories of tagets?
 - How many victims die in terrorist attacks?
-- How extensive are the damages of terrorism?  
 - When there are hostages, are they released?
 
 
@@ -107,6 +106,12 @@ In the [**figure below**](http://i.imgur.com/v1aaHGx.png) we plot the mean value
 
 #### 1.6.6 Number of persons held hostage, released and killed.
 Only ~250 events have all of the information and hence does not seem useful for further analysis.
+
+### 1.7 - How many victims die in terrorist attacks?
+
+Our findings allowed us to clonclude that the number of victims per year verifies the same pattern as the number of incidents, as we can see in the [**figure below**](http://i.imgur.com/HkGrRZ1.png).
+
+![Number of victims](http://i.imgur.com/HkGrRZ1.png)
 
 # 2 - Exploratory analysis - continuation
 
