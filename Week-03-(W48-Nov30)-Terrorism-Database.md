@@ -18,9 +18,36 @@ In this week the group intended to explore the following research questions:
 - When there are hostages, are they released?
 
 
-### 1.2 - ...
+### 1.2 - Who are the targets of terrorism? Is there some specific categories of tagets?
+
+The target of terrorism, presented in this dataset are:
+
+- "Private Citizens & Property"    
+- "Government (Diplomatic)"       
+- "Journalists & Media"            
+- "Police"                        
+- "Utilities"                      
+- "Military"                      
+- "Government (General)"           
+- "Airports & Aircraft"           
+- "Business"                       
+- "Educational Institution"       
+- "Violent Political Party"        
+- "Religious Figures/Institutions"
+- "Unknown"                        
+- "Transportation"                
+- "Tourists"                       
+- "NGO"                           
+- "Telecommunication"             
+- "Food or Water Supply"          
+- "Terrorists/Non-State Militia"                            
+- "Maritime"                       
+- "Abortion Related"   
+- "Other" 
+
 
 ### 1.3 - Geo-Referential Analysis 
+
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 
 This time we considered the Type of Targets or Victims. As per the codebook, When a victim is attacked specifically because of his or her relationship to a particular person, such as a prominent figure, the target type reflects that motive. **For**
