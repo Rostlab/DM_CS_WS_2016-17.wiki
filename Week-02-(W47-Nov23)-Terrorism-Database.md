@@ -72,9 +72,9 @@ In order to understand the evolution os deaths in terrorist attacks since 1970 w
 
 <img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
 However the dots have size and colour depending on the number of deaths:
-- Red are incidents with more than 50  deaths.
-- Blue are incidents with deaths between 10 - 50 
-- Yellow are incidents with less than 10 deaths.
+- Red are incidents with more than 50 deaths.
+- Blue are incidents with deaths between 10 - 50. 
+- Yellow are incidents with less than 10 deaths.  
 
  As we can see from the video we can conclude that:
 - Though incidents decreased from 1997 to 2005, the incidents happened during this time have more Red circles, therefore this means that the number of deaths were huge in these events. 
