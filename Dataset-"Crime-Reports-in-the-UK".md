@@ -21,8 +21,8 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
   * The number of points of interest and stops by the police near crimes differs significantly with respect to the crime types as well as crime outcomes. E.g. thefts from the person mostly happen at places with a lot of points of interest.
   * The given location data are anonymised. In order to find out the degree of inaccuracy and to assess the effect on our approach, we are in contact with the police of UK.
 * [[Week-03-(W48-Nov30)-Crimes-in-the-UK]] -- Main finding:
-  * 
-  * 
+  * Crime rate on regional level: London (73.76%), North East (69.70%), and Yorkshire and Humber (67.13%) are considered to be the regions with the highest crime rates in the UK. 
+  * First approach for predicting crime outcome types in the city of London using a random forest classifier. The weighted F1-score for the prediction model: 0.76478
 
 ## Prediction Goals
 
