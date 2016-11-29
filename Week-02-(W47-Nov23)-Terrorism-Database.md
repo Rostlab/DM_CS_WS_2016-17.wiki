@@ -89,8 +89,8 @@ The regions which are adversely impacted are 'Middle east', 'North America', 'So
 
 #### Type of Attacks evolving since 1970
 
-In order to understand how the types of attacks are being evolving since 1970 per region, we conceived one more video. In this [**Youtube Link**](https://youtu.be/psDytnHMu2g) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/dvpfZ3K.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack. And the colors correspond to different atack types.
-<img src="http://i.imgur.com/dvpfZ3K.png?1" width="1600">
+In order to understand how the types of attacks are being evolving since 1970 per region, we conceived one more video. In this [**Youtube Link**](https://youtu.be/psDytnHMu2g) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/nPPAASd.png) there is a frame of the video. Each dot in the map corresponds to a terrorist attack. And the colors correspond to different atack types.
+<img src="http://i.imgur.com/nPPAASd.png" width="1600">
 
 No particular pattern had appear from this video. However it could be interesting to check in the next weeks if the type of attacks correlates with the terrorist group.
 
