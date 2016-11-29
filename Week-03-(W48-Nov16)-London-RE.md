@@ -26,5 +26,15 @@ There were certain special characters that were just taking up space in the text
   a) _
   b) !
   c) *
+  d) .
+  e) ,
+  f) ( and )
+  g) 
 
 * **Removing stop words:**
+In order to remove words that do not add substance to the description, stop words were removed from the property descriptions. Some further tweaking is, of course, still needed, and a word cloud for the remaining descriptions words was done by use of converting all strings into Bag of Words and term frequency. A threshold level of minimum frequency was used to filter the top most occurring words and then used for making the word cloud, which gave the following result: 
+
+![Word cloud](http://i.imgur.com/QqPkfIu.png)
+
+* **Feature derivations:**
+
