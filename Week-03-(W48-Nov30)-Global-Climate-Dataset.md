@@ -258,7 +258,7 @@ We observe that some of the features are positively or negatively correlated, wh
 
 ## 8 - Next Week Goals
 * Do correlation for the rest of the features
-* Attempt create predictive models for data of both datasets
+* Attempt to create predictive models for data of both datasets
 
 ## 9 - Presentation Link
 
