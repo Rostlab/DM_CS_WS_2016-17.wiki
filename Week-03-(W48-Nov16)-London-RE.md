@@ -5,6 +5,8 @@ This week we focused on gathering useful numerical derivations from our dataset.
 Further text pre-processing on the textual description was done and appropriate visualizations developed. 
 * Feature derivation:
 Apart from that we have also discovered that there are some important features that are not distinctly available in our dataset, but can be derived for the listings from the description.
+* Description analysis:
+Analysis of the descriptions have started to be done in the form of n-grams.  
 
 # Details of work in week 03:
 
