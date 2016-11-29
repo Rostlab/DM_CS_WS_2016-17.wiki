@@ -2,6 +2,8 @@
 
 ## 1 - Summary
 
+Last week we presented the analysis of data for the city of Delhi and also presented our procedure to merge data from 7 big cities of India, as well as analyzed the data from the supplementary WB dataset. Finally, we did correlation for a few features. This week we merged the datasets from the 7 big cities of India, executed interpolation to fill in the missing values, analyzed of data for the core features Tmin, Tmax, PRCP for 3 more cities of India (Mumbai, Bangalore and Chennai), as well as did correlation of features Tmin, Tmax, PRCP with 8 more from the WB dataset (%Aerable land, % Agriculture land, Cereal yield, Forest area, Agriculture value added, CO2 emissions, Access to Electricity, Methane Emissions). We observed that some features are positively correlated, some negatively and some others we cannot really make any valid predictions. The findings of this week will help us create more precise predictive models in the upcoming weeks.
+
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
 * Number of files: 100.791
@@ -209,8 +211,34 @@ In conclusion, The average annual rainfall is about around 200 cm .
 ### DELHI : North India      
 Analysis for data about Delhi have been presented thoroughly during week 02.
 
+## 7 - Correlation
+
+In correlation analysis, we estimate a sample correlation coefficient, more specifically the Pearson Product Moment correlation coefficient. The sample correlation coefficient, denoted r, ranges between -1 and +1 and quantifies the direction and strength of the linear association between the two variables. The correlation between two variables can be positive (i.e., higher levels of one variable are associated with higher levels of the other) or negative (i.e., higher levels of one variable are associated with lower levels of the other) [5].
+
+The sign of the correlation coefficient indicates the direction of the association. The magnitude of the correlation coefficient indicates the strength of the association.
+
+For example, a correlation of r = 0.9 suggests a strong, positive association between two variables, whereas a correlation of r = -0.2 suggest a weak, negative association. A correlation close to zero suggests no linear association between two continuous variables.
+
+This week we did correlation for the features of Tmax, Tmin, PRCP from the GCD dataset with the following features from WB dataset:
+
+* % Aerable land
+* % Agriculture land
+* Cereal yield (per hectare)
+* Forest area (sq. km.)
+* Agriculture value added (% of GDP)
+* CO2 emissions (metric tons per capita)
+* Access to Electricity (% of population)
+* Methane Emissions (% change)
+
+We observe that some of the features are positively or negatively correlated, while some others we cannot really predict them.
+
+![2222222](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Aerablelandcorrelation.jpg)
+
+![33333333](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Agriculture.jpg)
+
 ## 8 - Next Week Goals
-* Try create predictive models for data of both datasets
+* Do correlation for the rest of the features
+* Attempt create predictive models for data of both datasets
 
 ## 9 - Presentation Link
 
@@ -225,3 +253,4 @@ Daily (GHCN-Daily), Version 3. [indicate subset used following decimal,
 e.g. Version 3.12]. NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ
 3. http://data.worldbank.org
 4. https://www.co2.earth/global-co2-emissions
+5. http://sphweb.bumc.bu.edu/otlt/MPH-Modules/BS/BS704_Multivariable/BS704_Multivariable5.html
