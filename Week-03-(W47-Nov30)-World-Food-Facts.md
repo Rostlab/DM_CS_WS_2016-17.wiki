@@ -20,6 +20,8 @@ The graphs for sugar and carbohydrates are very similar. We divided the data int
 
 ![candy_sugar_histo](http://i.imgur.com/4s5NY0G.png)
 
+We inspected the differences between the sugar and the carbohydrate histogram and found that around 80g there were more items with that level of carbohydrates than sugars and around 25g there were more foods with that level of sugars than carbohydrates. The items with ~80g carbohydrates but different sugar values are jelly-based candy with a sugar level of around 40-55g, while the foods with ~25g sugars but different carbohydrate values are sweets that contained dough like chocolate cakes with a carbohydrate level of around 35-40.
+
 ![candy_carbs_histo](http://i.imgur.com/dhBxs0a.png)
 
 
