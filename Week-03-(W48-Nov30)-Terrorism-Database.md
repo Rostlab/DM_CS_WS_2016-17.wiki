@@ -15,18 +15,19 @@
 
 # 2 - Exploratory analysis - continuation
 
-### 2.1 - Variable doubtterrorism analysis 
+### 2.1 - Variable doubtterrorism 
 
-##### Analyse some instances
+The doubtterrorism variable from our dataset informs if there is certainty about the instance being a terrorist attack.
+In the analysis on this variable it is important to clarify that it is encoded as: no doubt that is terrorism (0), doubt that is terrorism (1) and data not present in the year (-9).
 
-In the analysis on this variable it is important to clarify that it is encoded as: no doubt (0), doubt (1) and data not present in the year (-9).
-
-The analysis of this variable allowed us to conclude that there is one instance with empty value, and this must be replaced with 0. Besides, a lot of data was having the value -9. In this case this data should be kept, because they belong to years without data. In the case of doub terrorism we check on the alternative to terrorism variable. We can see the results foun in the [**next figure**](http://i.imgur.com/yBI9Lyb.png). 
+The analysis of this variable allowed us to conclude that there is one instance with empty value, and this must be replaced with 0. 
+Besides, a lot of data was having the value -9. In this case this data should be kept, because they belong to years without data. 
+In the case of there is douba about being terrorism (1) we check on the alternative to terrorism variable. We can see the results found in the [**next figure**](http://i.imgur.com/yBI9Lyb.png). 
 
 <img src="http://i.imgur.com/yBI9Lyb.png" width="1600">
 
-We can see that in the majority of the cases there is some confounding between guerrilla actions and terrorism.
-Conclusion: the terrorist attacks with doubterrorism equal to 1 must be removed, because there is uncertainty in their categorization as terrorism attack. 
+In the majority of the cases te doub about being terrorism is because of some confounding within guerrilla actions.
+Conclusion: In this case, we prefer to remove the terrorist attacks with doubterrorism equal to 1, because there is uncertainty in their categorization as terrorism attack and we can be mixing the two phenomena (terrorism and guerrilla incidents). 
 
 ### 2.2 - Define main variables
 
