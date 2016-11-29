@@ -24,6 +24,18 @@ In order to understand the particular Targets or Victims of terrorist attacks, w
 
 <img src="http://i.imgur.com/NfLmw5E.png" width="1600">
 
+#### Major Terrorist Targets or Victims since 1970
+In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
+
+Here, We have grouped the Targets/Victims into 5 groups i.e 
+1. "Government and Military" comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
+2. "Infrastructure and Transportation" comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
+3. "People and Public Institutions" comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
+4. Terrorists/Non-State Militia  
+5. Abortion Related  
+
+<img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
+
 # 2 - Exploratory analysis - continuation
 
 ### 2.1 - Variable doubtterrorism 
