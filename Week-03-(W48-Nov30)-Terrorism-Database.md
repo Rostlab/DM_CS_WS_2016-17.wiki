@@ -11,6 +11,13 @@
 
 ### 1.1 - Research Questions
 
+In this week the group intended to explore the following research questions:
+- Who are the targets of terrorism? Is there some specific categories of tagets?  Target Type (video) - ABHISHEK
+- How many victims die in terrorist attacks?
+- How extensive are the damages of terrorism?  
+- When there are hostages, are they released?
+
+
 ### 1.2 - ...
 
 ### 1.3 - Geo-Referential Analysis 
