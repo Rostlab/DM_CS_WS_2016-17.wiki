@@ -36,7 +36,12 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Relationship between the attributes such `additives & allergens`,`sugars_100g` & `carbohydarats_100g`,
  `fat_100g` & `energy_100g`
 * Classification of important and non-important attributes
-* Finding outliers using Box plot.
+* Finding outliers using Box plot.   
+   
+[[Week 03 (W47 Nov30) World Food Facts -- Summary:   
+*    
+*    
+
 
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
