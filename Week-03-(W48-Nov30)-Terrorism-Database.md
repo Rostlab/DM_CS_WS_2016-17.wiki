@@ -3,7 +3,7 @@
 ## Wiki Status - on progress
 
 ## Index 
-###[**1 - Targets of terrorism description**](...)
+###[**1 - Targets of terrorism description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30)-Terrorism-Database#1---targets-of-terrorism-description-1)
 ####[**1.1 - Research Questions**](...)
 ####[**1.2 - Who are the targets of terrorism?**](...)
 ####[**1.3 - How many victims die in terrorist attacks?**](...)
