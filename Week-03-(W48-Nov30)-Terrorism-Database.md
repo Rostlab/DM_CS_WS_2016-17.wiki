@@ -45,13 +45,6 @@ The target of terrorism, presented in this dataset are (distinc values for the v
 - "Abortion Related"   
 - "Other" 
 
-We have grouped the Targets/Victims into 5 groups i.e  
-**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
-**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
-**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
-**4. Terrorists/Non-State Militia**  
-**5. Abortion Related** 
-
 ### 1.3 - Geo-Referential Analysis 
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
@@ -60,7 +53,14 @@ This time we considered the Type of Targets or Victims. As per the codebook, Whe
 **example**, if a family member of a government official is attacked because of his or her relationship to that individual, the type of target is **“government.”**
 
 #### Incidents per Target Type or Victims
-In order to understand the particular Targets or Victims of terrorist attacks, we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=LyVSrcq-v8o) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/NfLmw5E.png) there is a frame of the video. Each red dot on the map corresponds to a terrorist attack.
+In order to understand the particular Targets or Victims of terrorist attacks, we have grouped the Targets/Victims into 5 groups:
+**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
+**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
+**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
+**4. Terrorists/Non-State Militia**  
+**5. Abortion Related** 
+
+In this [**Youtube Link**](https://www.youtube.com/watch?v=LyVSrcq-v8o) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/NfLmw5E.png) there is a frame of the video. Each red dot on the map corresponds to a terrorist attack.
 
 <img src="http://i.imgur.com/NfLmw5E.png" width="1600">
 
