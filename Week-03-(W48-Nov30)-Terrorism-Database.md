@@ -44,6 +44,12 @@ The target of terrorism, presented in this dataset are (distinc values for the v
 - "Abortion Related"   
 - "Other" 
 
+### 1.7 - How many victims die in terrorist attacks?
+
+Our findings allowed us to clonclude that the number of victims per year verifies the same pattern as the number of incidents, as we can see in the [**figure below**](http://i.imgur.com/HkGrRZ1.png).
+
+![Number of victims](http://i.imgur.com/HkGrRZ1.png)
+
 ### 1.3 - Geo-Referential Analysis 
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
@@ -106,12 +112,6 @@ In the [**figure below**](http://i.imgur.com/v1aaHGx.png) we plot the mean value
 
 #### 1.6.6 Number of persons held hostage, released and killed.
 Only ~250 events have all of the information and hence does not seem useful for further analysis.
-
-### 1.7 - How many victims die in terrorist attacks?
-
-Our findings allowed us to clonclude that the number of victims per year verifies the same pattern as the number of incidents, as we can see in the [**figure below**](http://i.imgur.com/HkGrRZ1.png).
-
-![Number of victims](http://i.imgur.com/HkGrRZ1.png)
 
 # 2 - Exploratory analysis - continuation
 
