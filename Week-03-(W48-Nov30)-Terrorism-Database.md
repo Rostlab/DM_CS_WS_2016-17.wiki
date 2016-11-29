@@ -21,7 +21,6 @@
 [**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#12---number-of-attacks-over-time-1)
 
 - They only go a bit too fast and so are difficult to follow. Perhaps more gradual transitions would ease the interpretation. Also, the legend of used colors is too tiny to notice and by themselves the meaning of the colors is not obvious. Plus, what does the size mean then? That is, explain all your visual cues.
-[**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#12---number-of-attacks-over-time-1)
 
 - Figure "Type of Attacks evolving since 1970", again the legend is too small to read
 
