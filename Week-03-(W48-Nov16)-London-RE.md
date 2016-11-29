@@ -13,6 +13,7 @@ We have decided to analyze the type of housing for each ad.
 
 | Type                   | Number  |
 |------------------------|---------|
+| Flat                   | 41227   |
 | Studio                 | 4089    |
 | Terraced house         | 2331    |
 | Maisonette             | 1069    |
