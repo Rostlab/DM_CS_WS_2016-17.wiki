@@ -37,4 +37,4 @@ In order to remove words that do not add substance to the description, stop word
 ![Word cloud](http://i.imgur.com/QqPkfIu.png)
 
 * **Feature derivations:**
-
+In case of properties, the per unit area measurements is very important for making meaningful conclusions about the listing. However, our data does not distinctly provide this information. However, a lot of the agents in their ads have mentioned the area measurements of the property in the property descriptions. We decided to extract this data from the description and record it as new feature for the properties in our dataset. There are, however, certain issues that we face in taking this approach.
