@@ -15,7 +15,7 @@
 
 # 2 - Exploratory analysis - continuation
 
-### Variable doubtterrorism analysis 
+### 2.1 - Variable doubtterrorism analysis 
 
 ##### Analyse some instances
 
@@ -28,7 +28,7 @@ http://i.imgur.com/yBI9Lyb.png
 We can see that in the majority of the cases there is some confounding between guerrilla actions and terrorism.
 Conclusion: the terrorist attacks with doubterrorism equal to 1 must be removed, because there is uncertainty in their categorization as terrorism attack. 
 
-### Define main variables
+### 2.2 - Define main variables
 
 In this week we also decided which variables are central to us, in order to explore this variables to outliers (e. g. found in the correlations) and to have a better idea on the dataset. We concluded that the central variables are:
 
@@ -36,7 +36,7 @@ In this week we also decided which variables are central to us, in order to expl
 
 We found some variables without explanation: ingroup, ingroup2, ingroup3, related
 
-### Variables that shoould be handle as one:
+### 2.3 - Variables that shoould be handle as one:
 none. Conclusion: it is important to put the table in the third normal form, or else we are loosing information.
 
 # 3 - Action on Previous Feedback 
