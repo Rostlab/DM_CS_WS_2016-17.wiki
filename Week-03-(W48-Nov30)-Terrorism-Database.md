@@ -23,6 +23,8 @@ In the analysis on this variable it is important to clarify that it is encoded a
 
 The analysis of this variable allowed us to conclude that there is one instance with empty value, and this must be replaced with 0. Besides, a lot of data was having the value -9. In this case this data should be kept, because they belong to years without data. In the case of doub terrorism we check on the alternative to terrorism variable. We can see the results foun in the [**next figure**](http://i.imgur.com/yBI9Lyb.png). 
 
+<img src="http://i.imgur.com/yBI9Lyb.png" width="1600">
+
 We can see that in the majority of the cases there is some confounding between guerrilla actions and terrorism.
 Conclusion: the terrorist attacks with doubterrorism equal to 1 must be removed, because there is uncertainty in their categorization as terrorism attack. 
 
