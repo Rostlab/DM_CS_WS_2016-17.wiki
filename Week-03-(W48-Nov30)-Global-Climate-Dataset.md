@@ -230,14 +230,31 @@ This week we did correlation for the features of Tmax, Tmin, PRCP, SNWD of Delhi
 * Access to Electricity (% of population)
 * Methane Emissions (% change)
 
-We observe that some of the features are positively or negatively correlated, while some others we cannot really predict them.
-Arable land is land able to be plowed and used to grow crops. 
+We observe that some of the features are positively or negatively correlated, while some others we cannot really predict them. It is also important to understand that just because a correlation is shown positive or negative does not necessarily mean there is an actual correlation of features with physical meaning.
 
 ![2222222](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Aerablelandcorrelation.jpg)
-*Correlation between % Arable land and Tmin, Tmax, PRCP, SNWD for Delhi*
+*Correlation between % Arable land and Tmin, Tmax, PRCP, SNWD for Delhi (Arable land: land able to be plowed and used to grow crops)*
 
 ![33333333](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Agriculture.jpg)
 *Correlation between % Agriculture land and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![444444](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Cereal.jpg)
+*Correlation between Cereal yield (per hectare) and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![555555](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/ForestArea.jpg)
+*Correlation between Forest area (sq. km.) and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![66666](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/agriculture.jpg)
+*Correlation between Agriculture value added (% of GDP) and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![77777](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/co2%20emissions.jpg)
+*Correlation between CO2 emissions (metric tons per capita) and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![88888888](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/electricity.jpg)
+*Correlation between Access to Electricity (% of population) and Tmin, Tmax, PRCP, SNWD for Delhi*
+
+![9999999999](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/untitled.jpg)
+*Correlation between Methane Emissions (% change) and Tmin, Tmax, PRCP, SNWD for Delhi*
 
 ## 8 - Next Week Goals
 * Do correlation for the rest of the features
