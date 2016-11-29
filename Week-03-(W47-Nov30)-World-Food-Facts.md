@@ -12,6 +12,7 @@
  * additives   
  * packaging   
  * sodium_100g   
+   
 We decided to choose these attributes to become important attributes, because from those attributes we could derived information about which countries that sell foods that contains high fat per 100g, which allergens are contains in foods and we could visualize relationship between attributes for example sugar_100g and energy_100g, from that we could make a statement is it true high sugar contains more energy, etc.   
    
 * Not important attributes:   
@@ -22,6 +23,7 @@ We decided to choose these attributes to become important attributes, because fr
  * ingredients_from_palm_oil   
  * X.butyric.acid_100g   
  * X.sucrose_100g   
+   
 We decided those attributes to be not important because for example, attributes code, url and creator, we could not find any important information from that attributes (for now) and for ingredients_from_palm_oil, nutrition_grade_uk, X.butyric.acid_100g and X.sucrose_100g, we found that the missing values are 106340 cells which is all the cells in those attributes are missing.
 
 # 1 - Weekly Work
