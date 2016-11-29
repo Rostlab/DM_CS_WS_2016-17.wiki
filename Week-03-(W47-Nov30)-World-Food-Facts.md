@@ -14,10 +14,14 @@ To achieve that we inspected the sweets we found through tags and compared them 
 
 Of course these averages can be misleading. For example if cake and pies contain a large amount of carbohydrates and other sweets contain a low amount, the average will show a medium amount of carbohydrates. If we look for items with medium amounts of carbohydrates we will miss both cake/pies and other sweets.
 
-To avoid that mistake we created histograms to examine the distribution of sweets regarding their nutritional values.
+To avoid that mistake we created histograms to examine the distribution of sweets regarding their nutritional values. Since there are only a fairly small amount of items, they can be examined manually to an extent. We used that to determine what types of candy are in interesting positions of the graphs.
+
+The graphs for sugar and carbohydrates are very similar. We divided the data into three separate sets: The spike in the middle (~45 - 55), the top and the bottom. The many items in the middle seem to be mostly milk-chocolate and other chocolate based sweets, the bottom ones tend to be cream, fruit based sweets and dark chocolate, while the top items seem to contain more jelly-based candy. This is the case for both carbohydrates and sugar.
 
 ![candy_sugar_histo](http://i.imgur.com/4s5NY0G.png)
 
 ![candy_carbs_histo](http://i.imgur.com/dhBxs0a.png)
+
+
 
 ![candy_fat_histo](http://i.imgur.com/tBhJETS.png)
