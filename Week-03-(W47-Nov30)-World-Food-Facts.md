@@ -1,9 +1,28 @@
-# DISCLAIMER: due to internet issues Windu won't be able to update the wiki until later
-
 # 0 - Summary
 
-* Gathered foods classified as "sweets" or "candy", inspected those sweets & compared them to the rest of our dataset
-
+* Gathered foods classified as "sweets" or "candy", inspected those sweets & compared them to the rest of our dataset   
+* Important attributes:   
+ * countries   
+ * fat_100g   
+ * allergens   
+ * sugar_100g   
+ * carbohydrates_100g   
+ * energy_100g   
+ * serving_size   
+ * additives   
+ * packaging   
+ * sodium_100g   
+We decided to choose these attributes to become important attributes, because from those attributes we could derived information about which countries that sell foods that contains high fat per 100g, which allergens are contains in foods and we could visualize relationship between attributes for example sugar_100g and energy_100g, from that we could make a statement is it true high sugar contains more energy, etc.   
+   
+* Not important attributes:   
+ * code   
+ * url   
+ * creator   
+ * nutrition_grade_uk   
+ * ingredients_from_palm_oil   
+ * X.butyric.acid_100g   
+ * X.sucrose_100g   
+We decided those attributes to be not important because for example, attributes code, url and creator, we could not find any important information from that attributes (for now) and for ingredients_from_palm_oil, nutrition_grade_uk, X.butyric.acid_100g and X.sucrose_100g, we found that the missing values are 106340 cells which is all the cells in those attributes are missing.
 
 # 1 - Weekly Work
 
@@ -28,7 +47,31 @@ We inspected the differences between the sugar and the carbohydrate histogram an
 
 The spike between 30g and 40g of fat contains many items containing nuts (Hazelnuts, almonds, coconut) and cookies like Oreo and cookie-chocolate. The spike at less than 5g contains jelly based sweets and mints like TicTacs.
 
-![candy_fat_histo](http://i.imgur.com/tBhJETS.png)
+![candy_fat_histo](http://i.imgur.com/tBhJETS.png)   
+   
+## 1.2 Make a wordcloud of 'packaging' attributes   
+   
+![Wordcloud packaging](http://i.imgur.com/Fs3br4C.png)   
+   
+The graph of wordcloud shows that most of the food use plastic packaging, carton, glass. But we need to do some fixing the values (translating to English word).   
+   
+## 1.3 Sugar_100g distribution based on Countries (only row 1 - 5000)   
+   
+![Sugar_100g based on Countries](http://i.imgur.com/LJJ43E1.png)   
+   
+The graph shows that sugar_100g in food based on countries which the food were bought, from that we tried to find the maximum of sugar contains in food for each country and do some bar plot also dividing it into developed countries and developing countries.   
+   
+### 1.3.1 Highest sugar per 100g in food based on developing countries (only rows 1 - 5000)   
+   
+![Sugar per 100g based on Developing Countries](http://i.imgur.com/CRxW9q1.png)   
+   
+The graph shows that Turkey has the highest sugar in food.   
+   
+### 1.3.2 highest sugar per 100g in food based on developed countries (only rows 1 - 5000)   
+   
+![Sugar per 100g based on Developed Countries ](http://i.imgur.com/d0YCaas.png)   
+   
+The graph shows that Australia has the highest sugar in food.   
 
 # 2 - Future Work
 
