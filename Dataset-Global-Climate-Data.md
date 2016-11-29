@@ -34,9 +34,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * WB %missing values, visualization of features
 
 * [[Week 03 (W48 Nov30) Global Climate Dataset]] -- Main findings:
-  * 
-  * 
-  * 
+  * Merging of GCD and WB - interpolation to missing values
+  * Analysis of Tmin, Tmax, PRCP for Mumbai, Bangalore and Chennai
+  * Correlation of GCD and WB features
 
 ## Long Description
 
