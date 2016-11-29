@@ -17,7 +17,7 @@ In this week the group intended to explore the following research questions:
 - When there are hostages, are they released?
 
 
-### 1.2 - Who are the targets of terrorism? Is there some specific categories of tagets?
+### 1.2 - Who are the targets of terrorism?
 
 The target of terrorism, presented in this dataset are (distinc values for the variable targtype1_txt):
 
