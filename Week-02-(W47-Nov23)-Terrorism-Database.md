@@ -52,7 +52,7 @@ Visualization is done considering different features:
 - Number of incidents relating to the attack type. 
 
 #### Number of Incidents since 1970
-In order to understand the evolution os terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/BbzwheT.png) there is a frame of the video. Each yellow dot in the map corresponds to a terrorist attack.
+In order to understand the evolution of terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=mLNmxqHeoV8) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/BbzwheT.png) there is a frame of the video. Each yellow dot in the map corresponds to a terrorist attack.
 
 <img src="http://i.imgur.com/INw7QrR.png?1" width="1600">
 
@@ -82,11 +82,10 @@ However the dots have size and colour depending on the number of deaths:
 
 #### Number of Incidents per Region
 
-In order to understand the number of incidents per region we conceived one more video. In this [**Youtube Link**](https://youtu.be/J1qx72aTkW8) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/2UiySSN.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
-<img src="http://i.imgur.com/2UiySSN.png?1" width="1600">
+In order to understand the number of incidents per region we conceived one more video. In this [**Youtube Link**](https://www.youtube.com/watch?v=ejZTZoh0ycc) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/50Wmbig.png) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
+<img src="http://i.imgur.com/50Wmbig.png" width="1600">
 
-The regions which are adversely imapacted are 'Middle east', 'North America', 'South America', 'South and South-east Asia', 'Africa' and 'Western Europe'.
-But even more important is to notice that the labels in the data do not match the coordinates in the map. We should check on the reason for this and decide if this labels are valid.
+The regions which are adversely impacted are 'Middle east', 'North America', 'South America', 'South and South-east Asia', 'Africa' and 'Western Europe'.
 
 #### Type of Attacks evolving since 1970
 
