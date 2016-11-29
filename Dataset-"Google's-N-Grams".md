@@ -41,7 +41,10 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Prediction of Predecessor and Successor of Words
 
 [[Week 3 W47 23.11 30.11 Google's N Grams]] --Summary:
-*
+* Enhancement of the cleaning strategy
+* Count normalization of uni- and bi-grams
+* New attribute of n-gram for part of speech
+* Attributes for categories for Shakespeare n-grams 
 
 ## Long Description
 
