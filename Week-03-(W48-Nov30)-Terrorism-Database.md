@@ -81,7 +81,32 @@ In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of th
 
 ### 1.4 How many victims die in terrorist attacks?
 ### 1.5 How extensive are the damages of terrorism?
-### 1.6 When there are hostages, are they released?
+### 1.6 When there are hostages, are they released? Analysis of Hijacking or Kidnapping Events
+
+We found that the Hijacking and Kidnapping events are interesting because it may help predict behavior in ongoing situations, especially when the perpetrators are open to negotiations. 
+
+#### 1.6.1 Number of kidnappings/hijackings per year
+In the [**figure below**](http://i.imgur.com/byaMhCo.png) we can see the number of kidnapping or hijacking related events occurring every year. 
+![Number of kid/hij Events](http://i.imgur.com/byaMhCo.png)
+
+#### 1.6.2 Countries affected by kidnappings/hijackings
+In the [**figure below**](http://i.imgur.com/hFA3FI6.png) we see the fraction of events occurring in each country. 19 countries account for 75% of kidnappings in the world.
+![Kidnappings/Hijackings per country](http://i.imgur.com/hFA3FI6.png) 
+
+#### 1.6.3 Outcome of Events
+In the [**figure below**](http://i.imgur.com/6PzTYxl.png) we see the outcome of events. Prediction of the event outcome would be interesting, but we are missing data for ~6000 kidnapping events. 
+![Outcome of kidnappings and hijacking](http://i.imgur.com/6PzTYxl.png)
+
+#### 1.6.4 Groups involved
+In the [**figure below**](http://i.imgur.com/WFyo4vK.png) we see the groups involved in kidnapping or hijacking events. This is a very scattered distribution.
+![Groups involved](http://i.imgur.com/WFyo4vK.png)
+
+#### 1.6.5 Ransom Demanded vs Ransom Paid
+In the [**figure below**](http://i.imgur.com/v1aaHGx.png) we plot the mean value of the ransom demanded each year alongside mean of the ransom paid. In some years we can see that there is more ransom paid than demanded, whereas after 2008 ransoms are not paid out very often. This may be due to the changing nature of hostage situations.
+![Ransom Demanded vs Ransom Paid](http://i.imgur.com/v1aaHGx.png)
+
+#### 1.6.6 Number of persons held hostage, released and killed.
+Only ~250 events have all of the information and hence does not seem useful for further analysis.
 
 # 2 - Exploratory analysis - continuation
 
@@ -109,32 +134,6 @@ We found some variables without explanation: ingroup, ingroup2, ingroup3, relate
 
 ### 2.3 - Variables that should be handle as one:
 none. Conclusion: it is important to put the table in the third normal form, or else we are loosing information.
-
-### 2.4 Analysis of Acts of Terrorism involving Hijacking or Kidnapping Events
-We found that the Hijacking and Kidnapping events are interesting because it may help predict behavior in ongoing situations, especially when the perpetrators are open to negotiations. 
-
-#### 2.4.1 Number of kidnappings/hijackings per year
-In the [**figure below**](http://i.imgur.com/byaMhCo.png) we can see the number of kidnapping or hijacking related events occurring every year. 
-![Number of kid/hij Events](http://i.imgur.com/byaMhCo.png)
-
-#### 2.4.2 Countries affected by kidnappings/hijackings
-In the [**figure below**](http://i.imgur.com/hFA3FI6.png) we see the fraction of events occurring in each country. 19 countries account for 75% of kidnappings in the world.
-![Kidnappings/Hijackings per country](http://i.imgur.com/hFA3FI6.png) 
-
-#### 2.4.3 Outcome of Events
-In the [**figure below**](http://i.imgur.com/6PzTYxl.png) we see the outcome of events. Prediction of the event outcome would be interesting, but we are missing data for ~6000 kidnapping events. 
-![Outcome of kidnappings and hijacking](http://i.imgur.com/6PzTYxl.png)
-
-#### 2.4.4 Groups involved
-In the [**figure below**](http://i.imgur.com/WFyo4vK.png) we see the groups involved in kidnapping or hijacking events. This is a very scattered distribution.
-![Groups involved](http://i.imgur.com/WFyo4vK.png)
-
-#### 2.4.5 Ransom Demanded vs Ransom Paid
-In the [**figure below**](http://i.imgur.com/v1aaHGx.png) we plot the mean value of the ransom demanded each year alongside mean of the ransom paid. In some years we can see that there is more ransom paid than demanded, whereas after 2008 ransoms are not paid out very often. This may be due to the changing nature of hostage situations.
-![Ransom Demanded vs Ransom Paid](http://i.imgur.com/v1aaHGx.png)
-
-#### 2.4.6 Number of persons held hostage, released and killed.
-Only ~250 events have all of the information and hence does not seem useful for further analysis.
 
 # 3 - Action on Previous Feedback 
 
