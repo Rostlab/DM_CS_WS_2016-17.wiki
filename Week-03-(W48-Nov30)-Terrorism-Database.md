@@ -63,6 +63,11 @@ We found some variables without explanation: ingroup, ingroup2, ingroup3, relate
 ### 2.3 - Variables that should be handle as one:
 none. Conclusion: it is important to put the table in the third normal form, or else we are loosing information.
 
+### 2.4 Analysis of Acts of Terrorism involving Hijacking or Kidnapping Events
+We found that the Hijacking and Kidnapping events are interesting because it may help predict behavior in ongoing situations, especially when the perpetrators are open to negotiations. 
+
+#### 2.4.1 
+
 # 3 - Action on Previous Feedback 
 
 - Figure in Sec. 1.2: remove coloring from bars; improve the text related with this figure. Explain the axis.
