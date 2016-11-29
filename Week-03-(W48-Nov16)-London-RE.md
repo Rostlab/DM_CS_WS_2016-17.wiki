@@ -40,6 +40,8 @@ We have decided to analyze the type of housing for each ad.
 | Restaurant/cafe        | 1       |
 | Terraced bungalow      | 1</pre> |
 
+As one can see above, the vast majority of the ads listed are for flats.  This is not surprising as most of the listings are for apartment buildings in the center of london.  It can be interesting to note that there are a variety of types of houses and bungalows.  Also included are the very small amount of listings for commercial spaces (Retail premises - 5, Office - 2, Restaurat/cafe - 1) as well as parking spaces (91).
+
 ## Numerical Derivations/Visualizations:
 This week we focused on making numerical derivations to be able to make concrete conclusions and gain a better understanding of the data at hand. These derivations would help us with the future goals of our project, for this purpose, the following values were defined:
 * **Average price of listings by each agent**
