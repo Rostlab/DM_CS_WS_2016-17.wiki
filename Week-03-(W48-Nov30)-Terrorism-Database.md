@@ -88,7 +88,6 @@ In the [**figure below**](http://i.imgur.com/v1aaHGx.png) we plot the mean value
 
 #### 2.4.6 Number of persons held hostage, released and killed.
 Only ~250 events have all of the information and hence does not seem useful for further analysis.
-[**figure below**](http://i.imgur.com/v1aaHGx.png)
 
 # 3 - Action on Previous Feedback 
 
