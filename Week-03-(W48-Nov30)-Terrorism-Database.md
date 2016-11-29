@@ -25,11 +25,11 @@ In order to understand the particular Targets or Victims of terrorist attacks, w
 <img src="http://i.imgur.com/NfLmw5E.png" width="1600">
 
 As we can see from the video, major targets were Business, Government, Journalists & Media, Military, Police, Private Citizens & Property, Religious figures and Institutions, and Transportation.
-Victims/Targets in most affected countries are:
-1. Pakistan: Business, Education Instituition, Government(General), Journalists and Media, Military, Non-State Militia, Telecomunication, Police, Utilities, Transportation, and Violent Political Parties.
-2. India: Business, Government(General), Police, Military, Private Citizens & Property, Transportation,and Violent Political Parties.
-3. Iraq: Business, Education Instituition, Government, Military, Non-State Militia, Police, Private citizens and property, Utilities, Religious figures and Institutions, Transportation,and Violent Political Parties.
-4. Abortion-Related incidents are mostly confined around United States.
+Victims/Targets in most affected countries are:  
+1. Pakistan: Business, Education Instituition, Government(General), Journalists and Media, Military, Non-State Militia, Telecomunication, Police, Utilities, Transportation, and Violent Political Parties.  
+2. India: Business, Government(General), Police, Military, Private Citizens & Property, Transportation,and Violent Political Parties.  
+3. Iraq: Business, Education Instituition, Government, Military, Non-State Militia, Police, Private citizens and property, Utilities, Religious figures and Institutions, Transportation,and Violent Political Parties.  
+4. Abortion-Related incidents are mostly confined around United States.  
 
 
 #### Major Terrorist Targets or Victims since 1970
