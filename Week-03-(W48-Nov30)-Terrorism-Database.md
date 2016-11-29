@@ -27,9 +27,6 @@
 - Figure "Number of Kills vs Attack Type" why not just write the attack types labels on the x axis? Very difficult to read, even more considering that the odd but unwritten numbers are actually valid values.
 [**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#21-correlation-analysis)
 
-- Figure in Sec 2.2 --> I know what it means, but again, write out all axes meanings -- x axis? Always sort frequency 
-[**check the new version here**](histograms. https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#23---action-on-previous-feedback---missing-values-1)
-
 # 4 - Weekly Presentation
 
 # 5 - Perceived Feedback
