@@ -28,7 +28,7 @@ Last week we presented the analysis of data for the city of Delhi and also prese
 ## 4 - Merging of Datasets
 
 We extracted the data of the 5 core features (Tmax, Tmin, PRCP, SNOW, SNWD) of the GCD dataset for the 7 biggest cities of India (Week 02) with 43.87% missing values.  At the same time we extracted all features of the WB dataset with missing values 49.19%.
-We converted the data to yearly average for GCD and kept the data from 1960 to 2015. Finally we merged both datasets into one data frame with common index (years). Below is the visualization of our dataframe, that shows the missing values. This visualization accommodates up to 50 labeled variables. Past that range labels begin to overlap or become unreadable, and by default large displays omit them.
+We converted the data to yearly average for GCD and kept the data from 1960 to 2015. Finally we merged both datasets into one data frame with common index (years). Below is the visualization of our dataframe, that shows the missing values. The merged dataset contains in total 117 features with 61.18% missing values. This visualization accommodates up to 50 labeled variables. Past that range labels begin to overlap or become unreadable, and by default large displays omit them.
 
 ![indiamissing](https://github.com/magiob/DataMining/blob/master/missingvaluesindiatiskata.png?raw=true)
 *Missing values of 5 core features (Tmax, Tmin, PRCP, SNOW, SNWD) in 7 big cities of India from GCD dataset and 82 features for India from WB dataset*
