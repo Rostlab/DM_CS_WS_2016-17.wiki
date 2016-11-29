@@ -20,7 +20,7 @@ In this week the group intended to explore the following research questions:
 
 ### 1.2 - Who are the targets of terrorism? Is there some specific categories of tagets?
 
-The target of terrorism, presented in this dataset are:
+The target of terrorism, presented in this dataset are (distinc values for the variable targtype1_txt):
 
 - "Private Citizens & Property"    
 - "Government (Diplomatic)"       
@@ -45,6 +45,12 @@ The target of terrorism, presented in this dataset are:
 - "Abortion Related"   
 - "Other" 
 
+We have grouped the Targets/Victims into 5 groups i.e  
+**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
+**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
+**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
+**4. Terrorists/Non-State Militia**  
+**5. Abortion Related** 
 
 ### 1.3 - Geo-Referential Analysis 
 
@@ -69,13 +75,6 @@ Victims/Targets in most affected countries are:
 In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
 
 <img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
-
-**Here,** We have grouped the Targets/Victims into 5 groups i.e  
-**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
-**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
-**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
-**4. Terrorists/Non-State Militia**  
-**5. Abortion Related**
 
 # 2 - Exploratory analysis - continuation
 
