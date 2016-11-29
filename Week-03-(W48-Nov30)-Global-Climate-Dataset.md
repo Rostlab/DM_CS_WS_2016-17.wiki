@@ -2,7 +2,7 @@
 
 ## 1 - Summary
 
-Last week we presented the analysis of data for the city of Delhi and also presented our procedure to merge data from 7 big cities of India, as well as analyzed the data from the supplementary WB dataset. Finally, we did correlation for a few features. This week we merged the datasets from the 7 big cities of India, executed interpolation to fill in the missing values, analyzed of data for the core features Tmin, Tmax, PRCP for 3 more cities of India (Mumbai, Bangalore and Chennai), as well as did correlation of features Tmin, Tmax, PRCP with 8 more from the WB dataset (%Aerable land, % Agriculture land, Cereal yield, Forest area, Agriculture value added, CO2 emissions, Access to Electricity, Methane Emissions). We observed that some features are positively correlated, some negatively and some others we cannot really make any valid predictions. The findings of this week will help us create more precise predictive models in the upcoming weeks.
+Last week we presented the analysis of data for the city of Delhi and also presented our procedure to merge data from 7 big cities of India, as well as analyzed the data from the supplementary WB dataset. Finally, we did correlation for a few features. This week we merged the datasets from the 7 big cities of India, executed interpolation to fill in the missing values, analyzed of data for the core features Tmin, Tmax, PRCP for 3 more cities of India (Mumbai, Bangalore and Chennai), as well as did correlation of features Tmin, Tmax, PRCP, SNWD of Delhi with 8 more features from the WB dataset (%Arable land, % Agriculture land, Cereal yield, Forest area, Agriculture value added, CO2 emissions, Access to Electricity, Methane Emissions). We observed that some features are positively correlated, some negatively and some others we cannot really make any valid predictions. The findings of this week will help us create more precise predictive models in the upcoming weeks.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -219,9 +219,9 @@ The sign of the correlation coefficient indicates the direction of the associati
 
 For example, a correlation of r = 0.9 suggests a strong, positive association between two variables, whereas a correlation of r = -0.2 suggest a weak, negative association. A correlation close to zero suggests no linear association between two continuous variables.
 
-This week we did correlation for the features of Tmax, Tmin, PRCP from the GCD dataset with the following features from WB dataset:
+This week we did correlation for the features of Tmax, Tmin, PRCP, SNWD of Delhi from the GCD dataset with the following features from WB dataset:
 
-* % Aerable land
+* % Arable land
 * % Agriculture land
 * Cereal yield (per hectare)
 * Forest area (sq. km.)
@@ -231,10 +231,13 @@ This week we did correlation for the features of Tmax, Tmin, PRCP from the GCD d
 * Methane Emissions (% change)
 
 We observe that some of the features are positively or negatively correlated, while some others we cannot really predict them.
+Arable land is land able to be plowed and used to grow crops. 
 
 ![2222222](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Aerablelandcorrelation.jpg)
+*Correlation between % Arable land and Tmin, Tmax, PRCP, SNWD for Delhi*
 
 ![33333333](https://raw.githubusercontent.com/magiob/DataMining/7cfd75404c7d0faa3788aa695adc76e60483252e/NewFolder/Agriculture.jpg)
+*Correlation between % Agriculture land and Tmin, Tmax, PRCP, SNWD for Delhi*
 
 ## 8 - Next Week Goals
 * Do correlation for the rest of the features
