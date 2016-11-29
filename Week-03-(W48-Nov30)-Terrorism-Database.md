@@ -79,6 +79,10 @@ In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of th
 
 <img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
 
+### 1.4 How many victims die in terrorist attacks?
+### 1.5 How extensive are the damages of terrorism?
+### 1.6 When there are hostages, are they released?
+
 # 2 - Exploratory analysis - continuation
 
 ### 2.1 - Variable doubtterrorism 
