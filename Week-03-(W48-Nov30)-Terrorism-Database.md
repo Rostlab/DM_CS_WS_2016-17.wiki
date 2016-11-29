@@ -53,13 +53,7 @@ This time we considered the Type of Targets or Victims. As per the codebook, Whe
 **example**, if a family member of a government official is attacked because of his or her relationship to that individual, the type of target is **“government.”**
 
 #### Incidents per Target Type or Victims
-In order to understand the particular Targets or Victims of terrorist attacks, we have grouped the Targets/Victims into 5 groups:
-**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
-**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
-**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
-**4. Terrorists/Non-State Militia**  
-**5. Abortion Related** 
-
+In order to understand the particular Targets or Victims of terrorist attacks we recorded a video.
 In this [**Youtube Link**](https://www.youtube.com/watch?v=LyVSrcq-v8o) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/NfLmw5E.png) there is a frame of the video. Each red dot on the map corresponds to a terrorist attack.
 
 <img src="http://i.imgur.com/NfLmw5E.png" width="1600">
@@ -72,7 +66,15 @@ Victims/Targets in most affected countries are:
 4. Abortion-Related incidents are mostly confined around United States.  
 
 #### Major Terrorist Targets or Victims since 1970
-In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
+In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. 
+We have grouped the Targets/Victims into 5 groups:
+**1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
+**2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
+**3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
+**4. Terrorists/Non-State Militia**  
+**5. Abortion Related** 
+
+In the [**figure below**](http://i.imgur.com/Jd4hXo8.png) there is a frame of the video. Each dot on the map corresponds to a terrorist attack.  
 
 <img src="http://i.imgur.com/Jd4hXo8.png" width="1600">
 
