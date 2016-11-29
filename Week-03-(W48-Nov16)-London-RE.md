@@ -76,3 +76,20 @@ In case of properties, the per unit area measurements is very important for maki
 
 ## Bigram Analysis:
 Continuing with the analysis of the ad descriptions.  We have started compiling a list of bigrams.  Eventually in the future weeks we may consider making trigrams, quadgrams, or other N-grams.  The bigram was compiling using the [Natural Language Toolkit] (https://www.nltk.org).
+
+Taking out stop-words, the ten most common bigrams are as follows:
+
+| Bigram            | Frequency |
+|-------------------|-----------|
+| double bedroom    | 16779     |
+| reception room    | 14036     |
+| double bedrooms   | 13179     |
+| bedroom apartment | 11561     |
+| open plan         | 11448     |
+| fitted kitchen    | 11244     |
+| fully fitted      | 8585      |
+| transport links   | 7329      |
+| bedroom flat      | 6383      |
+| ground floor      | 6248      |
+
+Observing from the chart, mentioning bedrooms are the most common bigrams in the descriptions.  It ranges from double bedroom(s) to bedroom apartment.  Also clocking at number 8 is a mention towards the public transit which is the only term that does not have to do with the apartment at all.  Also the term 'open plan' at number 5 may mean a mention towards the style of apartments (assuming it means an apartment with a more spacious feeling).  Also it can be noticed that a (fully) fitted kitchen is also important in the adverts.
