@@ -1,3 +1,5 @@
+# DISCLAIMER: due to internet issues Windu won't be able to update the wiki until later
+
 # 0 - Summary
 
 * Gathered foods classified as "sweets" or "candy", inspected those sweets & compared them to the rest of our dataset
