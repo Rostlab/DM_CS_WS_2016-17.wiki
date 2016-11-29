@@ -24,6 +24,6 @@ We inspected the differences between the sugar and the carbohydrate histogram an
 
 ![candy_carbs_histo](http://i.imgur.com/dhBxs0a.png)
 
-
+The spike between 30g and 40g of fat contains many items containing nuts (Hazelnuts, almonds, coconut) and cookies like Oreo and cookie-chocolate. The spike at less than 5g contains jelly based sweets and mints like TicTacs.
 
 ![candy_fat_histo](http://i.imgur.com/tBhJETS.png)
