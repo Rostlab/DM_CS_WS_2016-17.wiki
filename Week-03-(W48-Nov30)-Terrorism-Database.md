@@ -68,6 +68,7 @@ Victims/Targets in most affected countries are:
 #### Major Terrorist Targets or Victims since 1970
 In this [**Youtube Link**](https://www.youtube.com/watch?v=GgMpb6S_-zI) it is possible to see a clear analysis. 
 We have grouped the Targets/Victims into 5 groups:
+
 **1. "Government and Military"** comprises of Government (General), Government (Diplomatic), Violent Political Party, Military, and Police.  
 **2. "Infrastructure and Transportation"** comprises of Airports & Aircraft, Transportation, Maritime, Food or Water Supply, Utilities and Telecommunication.  
 **3. "People and Public Institutions"** comprises of Educational Institution, NGO, Religious Figures/Institutions, Private Citizens & Property, Tourists, Business, and Journalists & Media.  
