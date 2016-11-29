@@ -8,6 +8,37 @@ Apart from that we have also discovered that there are some important features t
 
 # Details of work in week 03:
 
+## More information about the listings
+We have decided to analyze the type of housing for each ad.
+
+| Type                   | Number  |
+|------------------------|---------|
+| Studio                 | 4089    |
+| Terraced house         | 2331    |
+| Maisonette             | 1069    |
+| Semi-detached house    | 1004    |
+| Detached house         | 665     |
+| Town house             | 365     |
+| End terrace house      | 306     |
+| Mews house             | 238     |
+| Parking/garage         | 91      |
+| Cottage                | 88      |
+| Block of flats         | 38      |
+| Bungalow               | 33      |
+| Link-detached house    | 21      |
+| Barn conversion        | 18      |
+| Land                   | 12      |
+| Detached bungalow      | 8       |
+| Houseboat              | 6       |
+| Lodge                  | 6       |
+| Retail premises        | 5       |
+| Office                 | 2       |
+| Semi-detached bungalow | 2       |
+| Farmhouse              | 2       |
+| Equestrian property    | 2       |
+| Restaurant/cafe        | 1       |
+| Terraced bungalow      | 1</pre> |
+
 ## Numerical Derivations/Visualizations:
 This week we focused on making numerical derivations to be able to make concrete conclusions and gain a better understanding of the data at hand. These derivations would help us with the future goals of our project, for this purpose, the following values were defined:
 * **Average price of listings by each agent**
@@ -38,3 +69,7 @@ In order to remove words that do not add substance to the description, stop word
 
 * **Feature derivations:**
 In case of properties, the per unit area measurements is very important for making meaningful conclusions about the listing. However, our data does not distinctly provide this information. However, a lot of the agents in their ads have mentioned the area measurements of the property in the property descriptions. We decided to extract this data from the description and record it as new feature for the properties in our dataset. There are, however, certain issues that we face in taking this approach.
+
+
+## Bigram Analysis:
+Continuing with the analysis of the ad descriptions.  We have started compiling a list of bigrams.  Eventually in the future weeks we may consider making trigrams, quadgrams, or other N-grams.  The bigram was compiling using the [Natural Language Toolkit] (https://www.nltk.org).
