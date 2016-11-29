@@ -1,6 +1,6 @@
 # Summary & Index:
 
-## Wiki Status - on progress
+## Wiki Status - concluded (waiting for feedback)
 
 ## Index 
 ###[**1 - Targets of terrorism description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30)-Terrorism-Database#1---targets-of-terrorism-description-1)
