@@ -76,7 +76,17 @@ In order to remove words that do not add substance to the description, stop word
 In case of properties, the per unit area measurements is very important for making meaningful conclusions about the listing. However, our data does not distinctly provide this information. However, a lot of the agents in their ads have mentioned the area measurements of the property in the property descriptions. We decided to extract this data from the description and record it as new feature for the properties in our dataset. There are, however, certain issues that we face in taking this approach.
 
 
-## Bigram Analysis:
+## Description Analysis:
+
+### Initial comparisons
+We know that descriptions are often reused by agents to advertise for apartments in the same building.  This was a quick value count on how many idential descriptions were present our data set.
+
+The highest amounts of identical descriptions were: (top 10)
+63, 47, 38, 29, 18, 16, 13, 12 ,12, 11.
+
+However a lot of the top repeated descriptions were very similar (as in same descriptions with slight changes such as agent name).  This might indicate that they might be scam emails.  Furthur analysis on this will be done. 
+
+### Bigram Analysis
 Continuing with the analysis of the ad descriptions.  We have started compiling a list of bigrams.  Eventually in the future weeks we may consider making trigrams, quadgrams, or other N-grams.  The bigram was compiling using the [Natural Language Toolkit] (https://www.nltk.org).
 
 Taking out stop-words, the ten most common bigrams are as follows:
