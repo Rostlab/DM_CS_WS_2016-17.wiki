@@ -68,9 +68,9 @@ We can see some tendencies more in detail:
 
 #### Number of Deaths over the years
 
-In order to understand the evolution os deaths in terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=aDZwTiV5Mhs) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/VzdvGqj.png?1) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
+In order to understand the evolution os deaths in terrorist attacks since 1970 we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=aDZwTiV5Mhs) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/lUBIdg4.png) there is a frame of the video. Each dot in the map corresponds to a terrorist attack.
 
-<img src="http://i.imgur.com/VzdvGqj.png?1" width="1600">
+<img src="http://i.imgur.com/lUBIdg4.png" width="1600">
 However the dots have size and colour depending on the number of deaths:
 - Red are incidents with more than 50 deaths.
 - Blue are incidents with deaths between 10 - 50. 
