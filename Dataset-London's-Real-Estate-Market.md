@@ -35,7 +35,7 @@ London's Real Estate market is known famously for it's non-stop increasing price
 * [[Week 03 (W48-Nov16) London RE ]] -- Main findings:
   * calculated number of different property types
   * calculated avg prices per region (postcode), number of rooms, agents
-  * ...
+  * started compiling bigrams using the [Natural Language Toolkit](www.nltk.org)
 
 ## Long Description
 
