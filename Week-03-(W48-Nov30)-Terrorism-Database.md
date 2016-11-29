@@ -14,7 +14,7 @@
 ### 1.2 - ...
 
 ### 1.3 - Geo-Referential Analysis 
-With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**. 
+With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 This time we considered the Type of Targets or Victims. When a victim is attacked specifically because of his or her relationship to a particular person, such as a prominent figure, the target type reflects that motive. **For**
 **example**, if a family member of a government official is attacked because of his or her relationship to that individual, the type of target is **“government.”**
 
