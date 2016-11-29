@@ -94,9 +94,11 @@ Only ~250 events have all of the information and hence does not seem useful for 
 - Figure in Sec. 1.2: remove coloring from bars; improve the text related with this figure. Explain the axis.
 [**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#12---number-of-attacks-over-time-1)
 
-- They only go a bit too fast and so are difficult to follow. Perhaps more gradual transitions would ease the interpretation. Also, the legend of used colors is too tiny to notice and by themselves the meaning of the colors is not obvious. Plus, what does the size mean then? That is, explain all your visual cues.
+- They only go a bit too fast and so are difficult to follow. Perhaps more gradual transitions would ease the interpretation. Also, the legend of used colors is too tiny to notice and by themselves the meaning of the colors is not obvious. Plus, what does the size mean then? That is, explain all your visual cues.  
+Corrected the transition time for Number of Deaths, Regions, Increased legend size and few other changes.[**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#13---geo-referential-analysis-1)
 
-- Figure "Type of Attacks evolving since 1970", again the legend is too small to read
+- Figure "Type of Attacks evolving since 1970", again the legend is too small to read.  
+Increased Legend size and transition time for better understanding.[**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Terrorism-Database#13---geo-referential-analysis-1)
 
 - Figure "Number of Kills vs Attack Type" why not just write the attack types labels on the x axis? Very difficult to read, even more considering that the odd but unwritten numbers are actually valid values.
 [**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#21-correlation-analysis)
