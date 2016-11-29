@@ -19,7 +19,7 @@ In this week the group intended to explore the following research questions:
 
 ### 1.2 - Who are the targets of terrorism?
 
-The target of terrorism, presented in this dataset are (distinc values for the variable targtype1_txt):
+The target of terrorism, presented in this dataset are:
 
 - "Private Citizens & Property"    
 - "Government (Diplomatic)"       
@@ -43,6 +43,8 @@ The target of terrorism, presented in this dataset are (distinc values for the v
 - "Maritime"                       
 - "Abortion Related"   
 - "Other" 
+
+The values presented are the distinct entrances for the variable targtype1_txt.
 
 ### 1.7 - How many victims die in terrorist attacks?
 
