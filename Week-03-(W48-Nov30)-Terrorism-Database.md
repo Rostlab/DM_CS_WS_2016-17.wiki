@@ -13,6 +13,16 @@
 
 ### 1.2 - ...
 
+### 1.3 - Geo-Referential Analysis 
+With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.
+This time we considered the Type of Targets or Victims. When a victim is attacked specifically because of his or her relationship to a particular person, such as a prominent figure, the target type reflects that motive. For
+example, if a family member of a government official is attacked because of his or her relationship to that individual, the type of target is “government.”
+
+#### Incidents per Target Type or Victims
+In order to understand the particular Targets or Victims of terrorist attacks, we conceived a video. In this [**Youtube Link**](https://www.youtube.com/watch?v=LyVSrcq-v8o) it is possible to see a clear analysis. In the [**figure below**](http://i.imgur.com/NfLmw5E.png) there is a frame of the video. Each red dot on the map corresponds to a terrorist attack.
+
+<img src="http://i.imgur.com/NfLmw5E.png" width="1600">
+
 # 2 - Exploratory analysis - continuation
 
 ### 2.1 - Variable doubtterrorism 
