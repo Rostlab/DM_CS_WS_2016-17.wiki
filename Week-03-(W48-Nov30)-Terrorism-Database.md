@@ -15,6 +15,30 @@
 
 # 2 - Exploratory analysis - continuation
 
+### Variable doubtterrorism analysis 
+
+##### Analyse some instances
+
+In the analysis on this variable it is important to clarify that it is encoded as: no doubt (0), doubt (1) and data not present in the year (-9).
+
+The analysis of this variable allowed us to conclude that there is one instance with empty value, and this must be replaced with 0. Besides, a lot of data was having the value -9. In this case this data should be kept, because they belong to years without data. In the case of doub terrorism we check on the alternative to terrorism variable. We can see the results foun in the next figure. 
+
+http://i.imgur.com/yBI9Lyb.png
+
+We can see that in the majority of the cases there is some confounding between guerrilla actions and terrorism.
+Conclusion: the terrorist attacks with doubterrorism equal to 1 must be removed, because there is uncertainty in their categorization as terrorism attack. 
+
+### Define main variables
+
+In this week we also decided which variables are central to us, in order to explore this variables to outliers (e. g. found in the correlations) and to have a better idea on the dataset. We concluded that the central variables are:
+
+- **iyear**, **imonth**, **iday**, **duration** compute new variable with duration days (from variables extended and resolution), country, contry_txt, region, **latitude**, **longitude**, specificity, **vicinity** - change name to suburbs,  **multiple**, **success**, **suicide**, **attacktype1** - compare the attactype1 with 2 and 3; if there is no overlaping then replace by "assassination" 0 or 1, **targtypes** - handle as the same as attacktype1, **gname**, **motive**, **nperps** **nperpcap**, **claimed**, compclaim, **weaptype1** - note that there is also weaptype2, 3 and 4, weasubtype1, weapdetail, **nkill**, **nkillter**, **nwound**, **nwoundte**, **property**, **propextent**, propvalue, propcomment, ishostkid, nhostk, nhours (number of hours kidnaping), divert (Country That Kidnappers/Hijackers Diverted To), kidhijcountry, ransom, ransomamt, ransomnote, nreleased, INT_LOG (crossed frontier), INT_IDEO (same country perpetrator and victim), INT_MISC, INT_ANY
+
+We found some variables without explanation: ingroup, ingroup2, ingroup3, related
+
+### Variables that shoould be handle as one:
+none. Conclusion: it is important to put the table in the third normal form, or else we are loosing information.
+
 # 3 - Action on Previous Feedback 
 
 - Figure in Sec. 1.2: remove coloring from bars; improve the text related with this figure. Explain the axis.
