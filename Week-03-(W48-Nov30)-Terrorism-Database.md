@@ -176,5 +176,6 @@ None. Conclusion: it is important to put the table in the third normal form, or 
 [**check the new version here**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-%28W47-Nov23%29-Terrorism-Database#21-correlation-analysis)
 
 # 4 - Weekly Presentation
+https://docs.google.com/presentation/d/1oqfmMziGZlypbVW6K8MLMANv9sPQu32PKilafjZ49NQ/edit#slide=id.g19dc67431d_0_38
 
 # 5 - Perceived Feedback
