@@ -49,23 +49,23 @@ This week we focused on making numerical derivations to be able to make concrete
 * **Average price of listings by each agent**
 The analysis showed that there are agents who offer pricier properties than others. The average price ranged between 25.241£ and 100£. Overall there were 2618 different agents
 
-![Acg rental price per agent](http://www.bilder-upload.eu/show.php?file=777f41-1480492743.png)
+![Acg rental price per agent](http://www.bilder-upload.eu/upload/777f41-1480492743.png)
 
 * **Average price of listings per N number of bedrooms**
 The number of bedrooms ranged from 1 - 29. The majority of properties had 2, 1 or 3 bedrooms. There was one object with 29 bedrooms. If one is interested in how that flat looks like - you can see the ad [here](http://www.zoopla.co.uk/to-rent/details/41197370?utm_source=v1:8LCOHCfeDEXMr0WkL7Uk4T6pOQQt1b-f&utm_medium=api#yWZOpdB0TIpZsu1K.97)
 
 This image shows the distribution of the rental price per month according to the number of bedrooms.
-![avg rental price num bedrooms](http://www.bilder-upload.eu/show.php?file=ccf7b4-1480492976.png)
+![avg rental price num bedrooms](http://www.bilder-upload.eu/upload/ccf7b4-1480492976.png)
 
 The distribution of the number of bedrooms is shown in the following image.
-![dist number of bedrooms](http://www.bilder-upload.eu/show.php?file=35c867-1480493089.png)
+![dist number of bedrooms](http://www.bilder-upload.eu/upload/35c867-1480493089.png)
 
 * **Average price of listings**
 We also had a look of how the prices were influenced by the location of the property. The following image shows that there are pricier regions than others.
 
 The most expensive part of London is the district 'W1' with an average letting fee of 8105£ per month while the cheapest region is 'SE06' where on has to pay 'only' 1027£ per month. Overall one can say that London **is** an expensive city to live compared to Munich - no matter where.
 
-![avg rental prices per postcode](http://www.bilder-upload.eu/show.php?file=9f2327-1480493325.png)
+![avg rental prices per postcode](http://www.bilder-upload.eu/upload/9f2327-1480493325.png)
 
 For a better visualisation one can see here the postcode map of [wikipedia](https://en.wikipedia.org/wiki/London_postal_district).
 
