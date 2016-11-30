@@ -80,5 +80,5 @@ The graph shows that Australia has the highest sugar in food.
 * Find more candy using the information we gained by inspecting the tagged items, possibly using machine learning
 * Do what we did with candy for other types of food like bakery items or meat
 
-# Presentation -
+# Presentation
 This week presentation can be found [here](https://docs.google.com/presentation/d/1vfRYUbRJ4GW4IB4eybZaUe9CIWBssHM1t-5FiAi6CyY/edit?usp=sharing)
