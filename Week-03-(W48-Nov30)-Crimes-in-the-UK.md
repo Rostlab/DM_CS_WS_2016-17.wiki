@@ -74,3 +74,5 @@ This week we brainstormed the cooperation possibilities with the UK Police and r
 6. Any other possible sort of data that you think it might be helpful for us?
 
 We also stated our willingness to sign a confidentiality declaration about the information they provide us if need.
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-03/images/Rostlab_week3_uk_crimespresentation.pdf]]
