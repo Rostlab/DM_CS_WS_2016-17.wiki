@@ -179,3 +179,15 @@ None. Conclusion: it is important to put the table in the third normal form, or 
 https://docs.google.com/presentation/d/1oqfmMziGZlypbVW6K8MLMANv9sPQu32PKilafjZ49NQ/edit#slide=id.g19dc67431d_0_38
 
 # 5 - Perceived Feedback
+- Combine variables (e.g. incident number for different target types. Are there more incidents on bomb attacks, for example?
+
+- Analyze geographical characteristics in hostage situations. Are the hostage rescues more popular in more specific countries? Or any more specific towns, country side, etc...?
+
+- Clustering - similarities between terrorists (political motivated, religious motivated, IS style). We could do this manually or applying or a cluster algorithm.
+
+- Normalize the number of kills with the number of attacks (number of kills over time), or consider the population in the places where the killings happened.
+
+- Summarise better the results and conclusions (for example, we could see the US abortion pattern successfully, but the others are more unclear).
+
+- Add ransom value (if it was paid) to the kidnapping charts.
+- 
