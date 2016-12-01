@@ -190,4 +190,3 @@ https://docs.google.com/presentation/d/1oqfmMziGZlypbVW6K8MLMANv9sPQu32PKilafjZ4
 - Summarise better the results and conclusions (for example, we could see the US abortion pattern successfully, but the others are more unclear).
 
 - Add ransom value (if it was paid) to the kidnapping charts.
-- 
