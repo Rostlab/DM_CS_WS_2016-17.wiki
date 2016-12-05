@@ -1,6 +1,6 @@
 # Summary & Index:
 
-## Wiki Status - concluded (waiting for feedback)
+## Wiki Status - concluded
 
 ## Index 
 ###[**1 - Targets of terrorism description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30)-Terrorism-Database#1---targets-of-terrorism-description-1)
@@ -190,3 +190,28 @@ https://docs.google.com/presentation/d/1oqfmMziGZlypbVW6K8MLMANv9sPQu32PKilafjZ4
 - Summarise better the results and conclusions (for example, we could see the US abortion pattern successfully, but the others are more unclear).
 
 - Add ransom value (if it was paid) to the kidnapping charts.
+
+## Terrorism Dataset
+
+* I would not bother with enumerating the sections, # ## and ### without numbers may suffice
+
+* It's actually more important to enumerate the figures & tables
+
+* Fig. 1.3 -- can we normalize by number of attacks ?
+
+* Now even epic music in the videos?? This is going to be an interesting semester
+
+* "In this Youtube Link it is possible to see a clear analysis" this is very vague. Rather do not put it. What clear analysis? State / summarize what we see in the video.
+  * I would it write such like: "The most popular targets per country are the following (Fig. X)" ... and make the figure a clickable link to the youtube video, as in: 
+
+[![ScreenShot](http://img.youtube.com/vi/UvEiSa6_EPA/0.jpg)](https://www.youtube.com/watch?v=UvEiSa6_EPA)
+
+* Stil that list of countries - target is too much info for me to digest. So... what should I learn and take home from all this points? **What's most important?**
+
+* Again, avoid these "In this Youtube Link it is possible to see a clear analysis", and summarize way more your findings.
+
+* "We found that the Hijacking and Kidnapping events are interesting because it may help predict behavior in ongoing situations, especially when the perpetrators are open to negotiations." ? Too vague, and ofc, that's the whole point of hijacking / kidnapping
+
+* Avoid the boring "In the figure below we can see the number of kidnapping or hijacking related events occurring every year." -- Just use a caption for the figure and state "Number of kidnapping ..." --> Simple
+
+* ... similar for feedback for the rest
