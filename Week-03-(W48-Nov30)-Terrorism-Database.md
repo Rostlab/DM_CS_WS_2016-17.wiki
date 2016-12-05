@@ -1,5 +1,12 @@
 # Summary & Index:
 
+During this week the group continued to explore the dataset. The main focus was to have an overview about the targets of terrorism. The main findings for this weeks are:
+
+* The targets of terrorism are not the same in different parts of the globe.
+* ...
+* ...
+
+
 ## Wiki Status - concluded
 
 ## Index 
