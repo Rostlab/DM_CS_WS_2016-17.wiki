@@ -31,9 +31,8 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * There are around 40 features with a substantial number of missing values.
 
 * [[Week 03 (W48-Nov30) Terrorism Database]] -- Main findings:
-  * ... 
-  * ...
-  * ...
+  * The targets of terrorism are not the same in different parts of the globe.
+  *Some instances of our dataset are marked with uucertainty about being a terrorism attack.
 
 ## Long Description
 
