@@ -191,7 +191,7 @@ https://docs.google.com/presentation/d/1oqfmMziGZlypbVW6K8MLMANv9sPQu32PKilafjZ4
 
 - Add ransom value (if it was paid) to the kidnapping charts.
 
-## Terrorism Dataset
+#### Professor wrote
 
 * I would not bother with enumerating the sections, # ## and ### without numbers may suffice
 
