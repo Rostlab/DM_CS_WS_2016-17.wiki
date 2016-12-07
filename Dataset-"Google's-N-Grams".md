@@ -46,6 +46,10 @@ https://github.com/brosequartz/GoogleNGramDataset
 * New attribute of n-gram for part of speech
 * Attributes for categories for Shakespeare n-grams 
 
+[[Week 4-5 W4-49 30.11 14.12 Google's N Grams]] --Summary:
+* 
+
+
 ## Long Description
 
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are:
