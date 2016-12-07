@@ -47,6 +47,7 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Attributes for categories for Shakespeare n-grams 
 
 [[Week 4-5 W48-49 30.11 14.12 Google's N Grams]] --Summary:
+* Downloading and cleaning all uni-grams
 * 
 
 
