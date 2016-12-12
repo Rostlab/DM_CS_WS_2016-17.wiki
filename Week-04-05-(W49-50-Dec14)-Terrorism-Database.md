@@ -49,9 +49,13 @@ Using the reduced set of interesting terrorist groups, we performed clustering b
 #### 1.5.1 Based on Weapons Used 
 In the [**figure below**](http://i.imgur.com/hYyVALT.png) we can see the description of the cluster centers. 
 ![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
+
 We can classify the groups into 3 major categories (with some of the major groups):
+
 a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
+
 b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC)
+
 c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
 
 # 2 - Exploratory analysis - continuation
