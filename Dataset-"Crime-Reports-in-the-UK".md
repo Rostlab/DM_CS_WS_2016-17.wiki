@@ -24,6 +24,10 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
   * Crime rate on regional level: London (73.76%), North East (69.70%), and Yorkshire and the Humber (67.13%) are considered to be the regions with the highest crime rates in the UK. 
   * First approach for predicting crime outcome types in the city of London using a random forest classifier. The weighted F1-score for the prediction model: 0.76478
 
+* [[Week-05-(W50-Dec14)-Crimes-in-the-UK]] -- Main finding:
+  * .........................................
+  * .........................................
+
 ## Prediction Goals
 
 * What are the expected outcomes for a crime in a certain region? Has this pattern changed over time?
