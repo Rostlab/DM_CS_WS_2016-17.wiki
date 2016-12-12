@@ -44,7 +44,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    Sugar distribution within different food
 *    High sugar content food across developing & developed countries   
    
-[[Week 04 (W47 Dec7 Dec14) World Food Facts]] -- Summary:   
+[[Week 04  (W47 Dec7) World Food Facts]] -- Summary:   
 *    
 *    
 *   
