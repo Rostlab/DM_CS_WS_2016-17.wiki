@@ -16,7 +16,7 @@
 | falls_within                                              | *streets.csv                          | Name of a police force, is always the same like reported_by.                                                                                                              |
 | longitude                                                 | *streets.csv                          | Anonymized coordinates                                                                                                                                                    |
 | latitude                                                  | *streets.csv                          | Anonymized coordinates                                                                                                                                                    |
-| location                                                  | *streets.csv                          | Description of the location, such as \On or near Westfield Close\""                                                                                                       |
+| location                                                  | *streets.csv                          | Description of the location, such as "On or near Westfield Close"                                                                                                       |
 | lsoa_code                                                 | *streets.csv                          | Lower Layer Super Output Areas                                                                                                                                            |
 | lsoa_name                                                 | *streets.csv                          | Lower Layer Super Output Areas                                                                                                                                            |
 | crime_type                                                | *streets.csv                          |                                                                                                                                                                           |
@@ -113,7 +113,7 @@ Description: https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30
 | attribute name                                    | source | description                                                                                  |
 |---------------------------------------------------|--------|----------------------------------------------------------------------------------------------|
 | number_crimes_in_pca                              |        | The number of crimes in the same postcode area                                               |
-| number_crimes_in_pca_other_crime                  |        | The number of crimes with the crime type \"possession of weapons\" in the same postcode area |
+| number_crimes_in_pca_other_crime                  |        | The number of crimes with the crime type "possession of weapons" in the same postcode area |
 | number_crimes_in_pca_possession_of_weapons        |        |                                                                                              |
 | number_crimes_in_pca_criminal_damage_and_arson    |        |                                                                                              |
 | number_crimes_in_pca_shoplifting                  |        |                                                                                              |
