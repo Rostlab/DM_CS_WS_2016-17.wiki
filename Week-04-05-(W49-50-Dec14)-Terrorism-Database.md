@@ -14,16 +14,6 @@
 
 ### 1.1 - Research Questions
 
-### 1.2 - Who are the targets of terrorism?
-
-### 1.3 - How many victims die in terrorist attacks?
-
-### 1.4 - Geo-Referential Analysis 
-
-#### 1.4.1 Incidents per Target Type or Victims
-
-#### 1.4.2 Major Terrorist Targets or Victims since 1970
-
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
 
