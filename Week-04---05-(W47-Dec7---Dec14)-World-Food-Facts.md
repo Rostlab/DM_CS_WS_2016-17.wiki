@@ -10,4 +10,20 @@ TODO: Add images of food-types to graph
 ![Candy-sugar-fat-ratio](http://i.imgur.com/01uovHk.png)
 ![Others-sugar-fat-ratio](http://i.imgur.com/L9HuFpb.png)
 
-So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically. 
+So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.   
+   
+We also created dot plots based on how much energy that it produced based on sugar per 100g in beverages.   
+   
+![sugar vs energy in beverages](http://i.imgur.com/YLI1GxI.png)   
+   
+The scatter plots shows that mostly beverages in dataset contained around 3g to 7g of sugars per 100g and produced 100 to 200 Kj energy. But the weird thing is some of beverages contained less sugar (around 10g of sugar) but have really high of energy for around 3500 Kj and there is a drink that have high amount of sugar (around 95g) but have small energy (around 50Kj).   
+   
+We also created average of energy in beverages based on sugar contained.   
+   
+![average of energy in beverages based on sugar it contained](http://i.imgur.com/pUaPFAf.png)   
+   
+The barplot shows the average of energy in beverages based on sugar it contained. We divided the beverages that contained less than equal to 50g of sugar and more than 50g of sugar. The graph shows that beverages that contain more sugar (which is more than 50g of sugar) have more energy in average, for around 1352.576 Kj and beverages that contained less than equal to 50g of sugar have energy for around 343.9722 in average.   
+   
+Next we would to divide beverages in each categories (soda, juices, protein drink, energy drink, etc) to see is this true   
+   
+![](http://i.imgur.com/1HHkMpN.jpg) 
