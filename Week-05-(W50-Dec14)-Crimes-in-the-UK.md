@@ -18,13 +18,13 @@ Firstly, we had to prepare our data for the correlation. Therefore, we aggregate
 We correlated the number of different crime types in a local authorities area with the data from the table described above. Our correlation table can be seen here [TODO: upload table]
 
 The following observations can be made from the generated correlation_matrix :
-*having more cars is negatively correlated the number of crimes.
+* having more cars is negatively correlated the number of crimes.
       Interpretation: People in these areas could have more prosperous live than in other regions and thei are not so predisposed to do a crime
-*shopping POIs are positively correlated with rubbery  
-*number of POIs is positively correlated with the number of crimes
-*more people in their twenties is positively correlated with the number of bicycle thefts.
-*the number of christian people is positively with number_criminal_damage[TODO:replace with meaning]
-*Chinese ethnicity is positively correlated with the number of crimes
+* shopping POIs are positively correlated with rubbery  
+* number of POIs is positively correlated with the number of crimes
+* more people in their twenties is positively correlated with the number of bicycle thefts.
+* the number of christian people is positively with number_criminal_damage[TODO:replace with meaning]
+* Chinese ethnicity is positively correlated with the number of crimes
 
 
 MAP Observations:
