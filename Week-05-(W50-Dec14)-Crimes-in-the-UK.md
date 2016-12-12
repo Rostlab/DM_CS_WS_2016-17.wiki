@@ -8,6 +8,14 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ___
 
-## Geographical Inspection
+## Correlations
 
-inspect possession_weapons per 1000_persons.png
+The new data we added gave us many interesting correlation possibilities. 
+We aggregated our data by local authorities. This means that each row in our table represents statistics from one local authority.
+
+computed a correlation matrix between our crime attributes and crime types. 
+
+
+inspect possession_weapons_per_1000_persons.png one city very dark
+
+More anti_social behavior in northern UK: anti_social_per_10000_persons.png
