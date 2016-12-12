@@ -2,7 +2,6 @@
 * Team:
   0. Imke Helene Drave @ImkeHelene
   0. Bibigul Shektybaeva @brosequartz
-  0. Ishaan Raj @ishaanraj
 * Votes: 1. @brosequartz, 2. @magiob, 3. @avradips, 4. @muhammadasad1, 5. @vivek-sethia
 
 
@@ -47,8 +46,9 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Attributes for categories for Shakespeare n-grams 
 
 [[Week 4-5 W48-49 30.11 14.12 Google's N Grams]] --Summary:
-* Downloading and cleaning all uni-grams
-* 
+* Downloading and cleaning all uni-grams <- difficulties here.
+* Implementation of characterization algorithm for Shakespeare's plays
+* One less group member
 
 
 ## Long Description
