@@ -6,12 +6,15 @@
 
 We created scatter plots to show the distribution of food we identified as sweets last week on a candy-sugar ratio graph in hope of using this information to find more sweets. Sadly the distribution doesn't show any really obvious patterns we could use and is very similar to the distribution of other foods.
 
-TODO: Add images of food-types to graph
 ![Candy-sugar-fat-ratio](http://i.imgur.com/01uovHk.png)
 ![Others-sugar-fat-ratio](http://i.imgur.com/L9HuFpb.png)
 
-So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.   
-   
+So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
+
+![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
+
+Looking into the same location in the graph for non-candy using a python script that counts occurrences of words in the food's names and tags separately we found that in the set of all foods chocolate is prevalent in the 30-45 fats and 40-60 sugars range. We also found a fair amount of jelly-based food and bonbons where we found the jelly in the candies graph. Sadly, we found mostly drinks, yogurts and fruits in the other-foods-graph where we found pudding in the candy graph.
+
 We also created dot plots based on how much energy that it produced based on sugar per 100g in beverages.   
    
 ![sugar vs energy in beverages](http://i.imgur.com/YLI1GxI.png)   
