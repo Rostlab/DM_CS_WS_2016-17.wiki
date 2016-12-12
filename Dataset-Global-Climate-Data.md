@@ -38,6 +38,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Analysis of Tmin, Tmax, PRCP for Mumbai, Bangalore and Chennai
   * Correlation of GCD and WB features
 
+* [[Week 04 05 (W50 Dec14) Global Climate Dataset]] -- Main findings:
+
+
 ## Long Description
 
 _Summary_
