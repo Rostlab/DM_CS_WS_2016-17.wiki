@@ -34,6 +34,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * The targets of terrorism are not the same in different parts of the globe. 
   * Some instances of our dataset are marked with uucertainty about being a terrorism attack.
 
+* [[Week 04 05 (W49 50 Dec14) Terrorism Database]] -- Main findings:
+  * The
+
 ## Long Description
 
 ### 1 - Dataset Description
