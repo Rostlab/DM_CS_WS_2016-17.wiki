@@ -48,8 +48,8 @@
 #### 1.5.1 Based on Weapons Used 
 Description of clusters:
 ClusterID | Biological | Chemical | Explosives/Bombs/Dynamite | Fake Weapons | Firearms | Incendiary | Melee | Sabotage Equipment | Vehicles
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-Content from cell 1 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+Content from cell 1 | Content from cell 2 | Content from cell 3 | Content from cell 4 | Content from cell 5 | Content from cell 6 | Content from cell 7 | Content from cell 8 | Content from cell 9 | Content from cell 10
 
 # 2 - Exploratory analysis - continuation
 
