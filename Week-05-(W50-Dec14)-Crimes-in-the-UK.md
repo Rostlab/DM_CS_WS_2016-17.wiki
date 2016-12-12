@@ -20,8 +20,8 @@ We correlated the number of different crime types in a local authorities area wi
 From the correlation_matrix were able to make the following observations:
 
 
-| Column        | Afdhdjdjfjfd           | Cool  |
-| ------------- |:-------------:| -----:|
+| Attribute     | Crime type    | Correlation coefficient  |
+| ------------- |:-------------:| ------------------------:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
