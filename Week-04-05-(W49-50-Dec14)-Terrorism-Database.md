@@ -43,19 +43,13 @@
 
 #### 1.4.2 Major Terrorist Targets or Victims since 1970
 
-### 1.5 In which situations there are hostages? Are they released? Analysis of Hijacking or Kidnapping Events
+### 1.5 Clustering of Terrorist groups
 
-#### 1.5.1 Number of kidnappings/hijackings per year
-
-#### 1.5.2 Countries affected by kidnappings/hijackings
-
-#### 1.5.3 Outcome of Events
-
-#### 1.5.4 Groups involved
-
-#### 1.5.5 Ransom Demanded vs Ransom Paid
-
-#### 1.5.6 Number of persons held hostage, released and killed.
+#### 1.5.1 Based on Weapons Used 
+Description of clusters:
+ClusterID | Biological | Chemical | Explosives/Bombs/Dynamite | Fake Weapons | Firearms | Incendiary | Melee | Sabotage Equipment | Vehicles
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+Content from cell 1 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2 | Content from cell 2
 
 # 2 - Exploratory analysis - continuation
 
