@@ -64,6 +64,7 @@ In the [**figure below**](http://i.imgur.com/aftVEPB.png) we can see the descrip
 ![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
 
 We can classify the groups into 4 major categories (with some of the major groups):
+
 a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)
 
 b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
