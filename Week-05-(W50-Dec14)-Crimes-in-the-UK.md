@@ -22,7 +22,7 @@ From the correlation_matrix were able to make the following observations:
 
 | Attribute     | Crime type    | Correlation coefficient  |
 | ------------- |:-------------:| ------------------------:|
-| col 3 is      | right-aligned | $1600 |
+| avg_number_poi_sports_center      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
