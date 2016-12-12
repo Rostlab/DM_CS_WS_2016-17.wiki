@@ -69,10 +69,34 @@ a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Fara
 
 b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
 
-c. Mixed (Predominant style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
+c. Mixed (Most frequent style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
 
 d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
 (Number of events is low ~100)
+
+#### 1.5.3 Based on Target type 
+In the [**figure below**](http://i.imgur.com/LbYBZxp.png) we can see the description of the cluster centers. 
+![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
+
+We can classify the groups into 6 major categories (with some of the major groups):
+
+a. Police: Taliban, African National Congress (South Africa), Al-Gama'at al-Islamiyya (IG), Algerian Islamic Extremists, Islamic Salvation Front (FIS)
+(Private Citizens and property are the secondary point of attack for this group, followed by Government(General) and Businesses)
+
+b. Business: Basque Fatherland and Freedom (ETA)', 1905), ('Corsican National Liberation Front (FLNC)', 627), ('Tupac Amaru Revolutionary Movement (MRTA)', 522), ('Dev Sol', 233), ('Red Brigades', 212)]
+(Businesses are the secondary point of attack for this group, followed by Government(General) and Private Citizens and property)
+
+c. Mixed (Most frequently attacks Citizens): Shining Path (SL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), Communist Party of India - Maoist (CPI-Maoist)
+(Government(General), Businesses and Police are also often attacked)
+
+d. Private Citizens and Property: Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
+(They also sometimes attack Governments and Businesses)
+
+e. Government (General): Independent Armed Revolutionary Commandos (CRIA), Popular Militia (Colombia), Supporters of Ex-President Gamsakhurdial, Tamil Nadu Liberation Army, All Burma Students' Democratic Front (ABSDF)
+(Low number of events ~10)
+
+f. Government (Diplomatic): Justice Commandos for the Armenian Genocide, Croatian Nationalists, Islamic Jihad Group (IJG), Maruseido (Marxist Youth League), Union of Congolese Patriots (UPC)
+(Also attacks Private Citizens and Property. Number of incidents are low ~10)
 
 # 2 - Exploratory analysis - continuation
 
