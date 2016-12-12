@@ -57,6 +57,18 @@ a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), N
 b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC)
 
 c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
+(Number of events for this category is low ~100)
+
+#### 1.5.2 Based on Attack type 
+In the [**figure below**](http://i.imgur.com/aftVEPB.png) we can see the description of the cluster centers. 
+![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
+
+We can classify the groups into 4 major categories (with some of the major groups):
+a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)'
+b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
+c. Mixed (Predominant style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
+d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
+(Number of events is low ~100)
 
 # 2 - Exploratory analysis - continuation
 
