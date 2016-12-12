@@ -1,7 +1,7 @@
 # Week 04 05 (W50 Dec14) Global Climate Dataset
 
 ## 1 - Summary
-
+This week we focused on analyzing data for Austria. A major reason for this choice is that Austria is a country affected greatly by climate change, due to its big dependence on snowfall for winter tourism. There are many reports about the shrinking of winter season and the financial damage on the country ([https://summitcountyvoice.com/2014/09/20/is-austria-a-climate-change-hotspot/](https://summitcountyvoice.com/2014/09/20/is-austria-a-climate-change-hotspot/)). Another reason is that Austria is a small country, whose data we can manipulate more effectively, in comparison to India which has an abundance of data including a lot of bad data. We collected all data existing (features: TMIN, TMAX, TAVG, PRCP, SNOW, SNWD) for Austria from the GCD dataset. These include the cities of Kremsmuenster, Wien, Salzburg, Innsbruck, Sonnblick, Graz, St. Poleten, Feuerkogel, Villacheralpe, Klagenfurt. We further did analysis of the data, converted them to yearly and merged them into a single dataframe. In addition to this, we employed the WB dataset and extracted ~80 environmental features, which we merged also into a common dataframe with GCD data. Finally we did correlation analysis for the features.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -19,6 +19,16 @@
 * Source Date: 1960 - 2015
 
 ## 3 - Goals Achieved This Week
+* Extraction and merging of all Austrian data
+* Merging with WB dataset
+* Analysis of data
+* Correlation analysis
+
+## 4 - Analysis of Data
+First we estimated the percentage of missing values for each city of Austria available. We observe that each city has on average around 27% missing values.
+![](https://raw.githubusercontent.com/magiob/DataMining/9f6b236f341c97b6a89fb44541fcb07adc4feda6/barmissing.jpg)
+
+
 
 
 ## 9 - Presentation Link
