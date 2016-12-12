@@ -31,10 +31,12 @@ First we estimated the percentage of missing values for each city of Austria ava
 More specifically, we captured the matrix of missing values for the city of Wien. We see that most of the missing values are in the TAVG and SNOW features.
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/0827684aba16d6bfef8e19876f27ca2b09e71616/Screenshot%20from%202016-12-13%2000-44-58.png)
+*Missing values matrix for Wien dataset*
 
 However, we also have a second dataset concerning Wien. The missing values matrix of the latter is the following. Here missing values exist only in TAVG feauture, while SNOW is complete. 
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/fe2578054e2271abaef2228def4dde45a535df5f/Screenshot%20from%202016-12-13%2000-47-13.png)
+*Missing values matrix for a second Wien dataset*
 
 Therefore, it is wise to merge these two datasets since they refer to the same city.
 
