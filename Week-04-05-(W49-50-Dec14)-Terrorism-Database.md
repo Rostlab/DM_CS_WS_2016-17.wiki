@@ -118,7 +118,7 @@ Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[
 K-means clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. 
 
 #### 1.5.1 Based on Weapons Used 
-In the [**figure below**](http://i.imgur.com/hYyVALT.png) we can see the description of the cluster centers. 
+[**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
 ![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
 
 We can classify the groups into 3 major categories (with some of the major groups):
@@ -131,7 +131,7 @@ c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami
 (Number of events for this category is low ~100)
 
 #### 1.5.2 Based on Attack type 
-In the [**figure below**](http://i.imgur.com/aftVEPB.png) we can see the description of the cluster centers. 
+The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
 ![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
 
 We can classify the groups into 4 major categories (with some of the major groups):
@@ -146,7 +146,7 @@ d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liber
 (Number of events is low ~100)
 
 #### 1.5.3 Based on Target type 
-In the [**figure below**](http://i.imgur.com/LbYBZxp.png) we can see the description of the cluster centers. 
+[**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
 ![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
 
 We can classify the groups into 6 major categories (with some of the major groups):
