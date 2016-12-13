@@ -116,7 +116,7 @@ Regarding the success rates we concluded that 32% of the terrorist have a succes
 
 In future analysis we can check if these terrorist groups verify other common properties and belong to one cluster.
 
-### 1.4 - Geo-Referential Analysis 
+### 1.2 - Geo-Referential Analysis 
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 
