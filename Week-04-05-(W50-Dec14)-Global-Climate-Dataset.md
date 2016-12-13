@@ -54,6 +54,9 @@ We decided then to visualize the feature of TAVG_new (that is the average of TMI
 We can see that from 1960 there is a steady rise in the average temperature. This id s threat to the snow-dependent winter tourism industry of Austria. The snow melts faster and the number of ski days decrease (snow depth ≥
 30 cm). As a result snowmaking is required to balance the negative impacts. However this is still not enough as cannons cannot produce enough amount of snow for a warming higher of 2 degrees. A 2 degrees warming warming would halve the number of naturally snow reliable ski areas, and with a 4 degrees warming, expected for the end of 21st century, only a very small proportion of ski areas would remain [5].
 
+Following we merged the common datasets for the same cities. These were Wien, Sonnblick and St. Poelten. We had to set a common index of dates YYYY.MM.DD (Years.Months.Days) and the concatenate them column-wise and at the same time estimating the mean value for each feature. In case of nan we keep the existing value of one of the datasets. Further we converted all cities daily data to yearly and concatenated them into a single dataframe.
+Then we extracted data related to Austria from the WB dataset and concatenated them into the same dataframe. Eventually we have a 162x150 matrix with all features per year with 69% total missing values.
+
 
 
 
