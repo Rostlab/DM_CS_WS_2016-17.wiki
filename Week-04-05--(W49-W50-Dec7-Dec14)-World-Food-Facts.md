@@ -10,10 +10,12 @@ We created scatter plots to show the distribution of food we identified as sweet
 ![Others-sugar-fat-ratio](http://i.imgur.com/L9HuFpb.png)
 
 We tried to find candy-unique patterns by adding more information and looked at the distribution of fat/sugar by salt.
+(fun facts: the candy-items with the highest fat/sugar ratio are dark chocolate, the candy-item with the highest salt is peanut butter)
 
 ![sugar/fat salts candy](http://i.imgur.com/MorXayO.png)
-(fun facts: the candy-items with the highest fat/sugar ratio are dark chocolate, the item with the highest salt is peanut butter)
 ![sugar/fat salts non-candy](http://i.imgur.com/2rQMNe5.png)
+
+This provides a little more information: If we look at a food item and find it contains a lot of salt, it is most likely not candy. So while this lets us exclude some items, it doesn't allow us to actually find candy items. Looking at the small area of the graph where we find most candies in the other-foods-graph, we see that there are about 1000 items with "chocolate" in their name. This is relevant, as our tagged candies contain only 661 entries. On the other hand, there are about 5000 items tagged as plant-based beverages, so clearly not all (and not even the majority of) items in this area are candy.
 
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
