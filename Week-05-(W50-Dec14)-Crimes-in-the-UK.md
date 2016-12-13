@@ -5,8 +5,8 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 ## Content
 
 1. [Demographic Data](Demographic Data)
-2. [Correlations](correlations)
-3. [Follow up: Random forest for predicting crime outcome] (Follow up: Random forest for predicting crime outcome)
+2. [Follow up: Random forest for predicting crime outcome] (Follow up: Random forest for predicting crime outcome)
+3. [Data analysis from a new angle](Data analysis from a new angle)
 4. [Maps] (Maps)
 5. [MonetDB and Rapidminer] (MonetDB and Rapidminer)
 6. [Next steps] (Next steps)
@@ -14,9 +14,68 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 ___
 
 ## Demographic Data
+This week we added "Local Authority" as a new granularity to our existing 4 levels (Lat/Lng, LSOA, MSOA, Postcode area, and region). We included the demographic data about the local authorities in the UK provided by the Office of National Statistics in the UK in their 2011 Census (link). The demographic data presents key results in the topics of population, ethnicity, health, and housing & accommodation. The data introduces the following information about each local authority (LA):
+
+1. General information:
+ * Population
+ * Number of males/females
+ * Number of household, communal, schoolchildren
+ * Number of hectares and density
+2. Age distribution: 
+ * Broken down to the following ranges [0-4][5-7][8-9][10-14][15][16-17][18-19]...
+ * Age mean and median
+3. Living arrangement: 
+ * Number of living couples, singles, married, separated, divorced, widowed
+4. Ethnicity group: 
+ * Number of English, Irish, Gypsies, mixed, Pakistani, Bangladeshi, Chinese, African, Caribbean, Arab, others
+5. Household: 
+ * Age distribution: Yong, old, all
+ * Number of cars in households: None, 1,2,3, or more
+6. Religion:
+ * Number of Christians, Buddhists, Hindu, Jewish, Muslim, Slikh, other
+7. Qualifications and students: 
+ * Number of people with the different qualifications broken down into 4 levels
+ * Number of school children broken down into age ranges
+ * Number of employed, unemployed, and inactive students
+8. Occupation:
+ * Number of managers, professionals, associates, administratives, skilled, caring, sales
+9. Length of residence in UK: (values from 2011)
+ * Number of people born in the UK
+ * Residents less than 2 years, less than 5 years, less than 11 years, and more than 10 years
 
 
-## Correlations
+## Follow up: Random forest for predicting crime outcome
+
+In our previous Wiki we described our first approach for predicting crimes outcome. we narrowed our experiment to the city of London (~21,500 samples), which we splitted into training and test datasets. We created a random forest with the help of the Scikit-learn Machine Learning library. We chose the following features as an input set: Crime type, number of POIS, and the three most effective outcome types of stop and searches incidents. As a result 10 decision trees were generated with i) cross validation accuracy on the training data set: 59%, ii) accuracy on the test dataset: 95.9%, and iii) weighted F1-score for the prediction model: 0.76478.
+
+As planned, this week we analyzed the random forest and enriched it with the new data. Here are the respective findings:
+
+1. Incorrect accuracy on the test dataset for the city of London:
+We discovered a bug in our python code that resulted this high, yet false, prediction accuracy on the test dataset. Instead of comparing the predictions and true values of the test data, we only compared the first binary vector of the encoded crime_type (that was transformed to 15 binary columns using the OneHotEncoder). The correct test data accuracy of the initial random forest is 55.9% and not 95%
+
+2. Enrichment of the data:
+ * Input - categorial features: Crime type, postcode, local authority name
+ * Input - 174 numerical features:
+  * Number of stop and searches within 500m broken down by outcome type, ethnicity, person and vehicle searches.
+  * Number of Points within 500m of Interest broken by the respective types.
+  * Number of crimes in the respective postcode area broken by crime types
+  * Demographic information in the respective local authority as mentioned in section 1
+ * Prediction goal: crime outcome
+ * Sample size: first we executed the script on the whole dataset ( ~ 35 Million samples). However, after receiving a memory error on the server, we drawn a sample of 5 Million entries
+
+3. New results:
+ * Accuracy of training data: 54.8%
+ * Accuracy of test data: 55.2% 
+ * Weighted F1-score 0.544804294657
+ * Confusion matrix: The following confusion matrix summarizes the performance of the random forest on the test data. Each row presents the number of correct and incorrect predictions broken down by each crime type. It shows in which way our random forest is confused when making predictions. The information in the matrix corresponds to the low prediction accuracy. 
+![Confusion matrix](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/confusion_matrix.png)
+ * Image first tree: The following image shows the first 3 nodes of the first generated tree in the random forest. Interesting to see here is that the first splitting node changed (compared to last week) after including the new demographic data 
+![First tree](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/tree.png)
+
+4. Our current interpretation/conclusion:
+We suspected that one can’t properly predict a crime outcome based on the data we have, which doesn’t include essential information about the crime like: Perpetrator’s and victim’s age, ethnicity, criminal and psychological history, witness statements, etc.. . This first prediction experiment confirmed that there are no correlation between the input features and the crime outcome. However, it was interesting to observe that the implemented random forest was not able to reach 65% accuracy (since 65% of the outcome type is “Investigation complete”), but Rapidminer was able to reach this expected number. 
+            
+## Data Analysis
 
 The new data we added gave us many interesting correlation possibilities. 
 Firstly, we had to prepare our data for the correlation. Therefore, we aggregated our data by local authorities. This means that each row in our table represents statistics from one local authority. The computed table has 175 attributes that have their meaning explained in our [TODO:]. 
@@ -39,33 +98,5 @@ MAP Observations:
 inspect possession_weapons_per_1000_persons.png one city very dark
 
 More anti_social behavior in northern UK: anti_social_per_10000_persons.png
-
-## Follow up: Random forest for predicting crime outcome
-In our previous Wiki we described our first approach for predicting crimes outcome. we narrowed our experiment to the city of London (~21,500 samples), which we splitted into training and test datasets. We created a random forest with the help of the Scikit-learn Machine Learning library. We chose the following features as an input set: Crime type, number of POIS, and the three most effective outcome types of stop and searches incidents. As a result 10 decision trees were generated with i) cross validation accuracy on the training data set: 59%, ii) accuracy on the test dataset: 95.9%, and iii) weighted F1-score for the prediction model: 0.76478.
-
-As planned, this week we analyzed the random forest and enriched it with the new data. Here are the respective findings:
-
-1. Incorrect accuracy on the test dataset for the city of London:
-We discovered a bug in our python code that resulted this high, yet false, prediction accuracy on the test dataset. Instead of comparing the predictions and true values of the test data, we only compared the first binary vector of the encoded crime_type (that was transformed to 15 binary columns using the OneHotEncoder). The correct test data accuracy of the initial random forest is 55.9% and not 95%
-
-2. Enrichment of the data:
- * Input - categorial features: Crime type, postcode, local authority name
- * Input - 174 numerical features:
-  * Number of stop and searches within 500m broken down by outcome type, ethnicity, person and vehicle searches.
-  * Number of Points within 500m of Interest broken by the respective types.
-  * Number of crimes in the respective postcode area broken by crime types
-  * Demographic information in the respective local authority as mentioned in section 1
- * Prediction goal: crime outcome
- * Sample size: first we executed the script on the whole dataset ( ~ 35 Million samples). However, after receiving a memory error on the server, we drawn a sample of 5 Million entries
-
-3. New results:
- * Accuracy of training data: 54.8%
- * Accuracy of test data: 55.2% 
- * Weighted F1-score 0.544804294657
- * Confusion matrix:
- * Image first tree:
-
-4. Our current interpretation/conclusion:
-We suspected that one can’t properly predict a crime outcome based on the data we have, which doesn’t include essential information about the crime like: Perpetrator’s and victim’s age, ethnicity, criminal and psychological history, witness statements, etc.. . This first prediction experiment confirmed that there are no correlation between the input features and the crime outcome. However, it was interesting to observe that the implemented random forest was not able to reach 65% accuracy (since 65% of the outcome type is “Investigation complete”), but Rapidminer was able to reach this expected number. 
 
 ## MonetDB and Rapidminer
