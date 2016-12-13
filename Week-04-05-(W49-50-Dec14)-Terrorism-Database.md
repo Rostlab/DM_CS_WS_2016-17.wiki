@@ -116,6 +116,85 @@ Regarding the success rates we concluded that 32% of the terrorist have a succes
 
 In future analysis we can check if these terrorist groups verify other common properties and belong to one cluster.
 
+
+
+### 1.2 Exploratory Clustering of Terrorist groups
+Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters. 
+Clustering methodology: K-means clustering. 
+Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
+K-means clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. 
+
+#### 1.2.1 Based on Weapons Used 
+[**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
+![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
+
+We can classify the groups into 3 major categories (with some of the major groups):
+
+a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
+The major areas where these groups (as seen in the video below) operate are South Asia, Central and Middle East Asia, Central Africa and Eastern Europe.
+
+b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC).
+The major areas of operation for these groups are South America, Middle East and South Asia and Europe.
+
+c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
+(Number of events for this category is low ~100)
+Majority of these attacks can be observed in North America, Europe and Bangladesh. 
+
+[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
+
+#### 1.2.2 Based on Attack type 
+The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
+![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
+
+We can classify the groups into 4 major categories (with some of the major groups):
+
+a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)
+Frequent geographical regions where such attacks are conducted include Middle, South and South East Asia, South America and Europe.
+
+b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
+Geographically these groups attack regions in Middle East and South Asia, East Europe, and South and Central Africa
+
+c. Mixed (Most frequent style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
+Most groups target Europe (especially Northern Europe), East Africa, East Asia and Northern South America
+
+d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
+(Number of events is low ~100)
+Majority of these groups operate in Europe and North America. 
+
+[![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
+
+#### 1.2.3 Based on Target type 
+[**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
+![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
+
+We can classify the groups into 6 major categories (with some of the major groups):
+
+a. Police: Taliban, African National Congress (South Africa), Al-Gama'at al-Islamiyya (IG), Algerian Islamic Extremists, Islamic Salvation Front (FIS)
+(Private Citizens and property are the secondary point of attack for this group, followed by Government(General) and Businesses)
+These groups attack regions in South and Central Asia, Southern Africa and pockets of Northern Africa. There are also some sporadic events in North and South America.
+
+b. Business: Basque Fatherland and Freedom (ETA)', 1905), ('Corsican National Liberation Front (FLNC)', 627), ('Tupac Amaru Revolutionary Movement (MRTA)', 522), ('Dev Sol', 233), ('Red Brigades', 212)]
+(Businesses are the secondary point of attack for this group, followed by Government(General) and Private Citizens and property)
+Majority of these groups can be seen to coordinate attacks in Europe and North America, followed by South America. 
+
+c. Mixed (Most frequently attacks Citizens): Shining Path (SL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), Communist Party of India - Maoist (CPI-Maoist)
+(Government(General), Businesses and Police are also often attacked)
+This cluster of groups have a wide geographical spread with many attacks all over Asia, Africa, Europe and South America. 
+
+d. Private Citizens and Property: Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
+(They also sometimes attack Governments and Businesses)
+Central Africa and the Middle East see the highest frequency of attacks from groups in this cluster.
+
+e. Government (General): Independent Armed Revolutionary Commandos (CRIA), Popular Militia (Colombia), Supporters of Ex-President Gamsakhurdial, Tamil Nadu Liberation Army, All Burma Students' Democratic Front (ABSDF)
+(Low number of events ~10)
+Due to the low number of events, we only see a few attacks in Sri Lanka, Myanmar, Japan and Colombia and Puerto Rico.
+
+f. Government (Diplomatic): Justice Commandos for the Armenian Genocide, Croatian Nationalists, Islamic Jihad Group (IJG), Maruseido (Marxist Youth League), Union of Congolese Patriots (UPC)
+(Also attacks Private Citizens and Property. Number of incidents are low ~10)
+There are very few events in this cluster, majority of which occur in Eastern Europe followed by a few in various parts of the world.
+
+[![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
+
 ### 1.2 - Geo-Referential Analysis 
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
@@ -169,93 +248,6 @@ As we can see, weapons associated with major regions are:
 * **Eastern Europe** :- Explosives/Bombs/Dynamite
 * **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
 * **Sub‐Saharan Africa** :- Incendiary/Firearms
-
-### 1.5 Exploratory Clustering of Terrorist groups
-Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters. 
-Clustering methodology: K-means clustering. 
-Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
-K-means clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. 
-
-#### 1.5.1 Based on Weapons Used 
-[**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
-![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
-
-We can classify the groups into 3 major categories (with some of the major groups):
-
-a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
-The major areas where these groups (as seen in the video below) operate are South Asia, Central and Middle East Asia, Central Africa and Eastern Europe.
-
-b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC).
-The major areas of operation for these groups are South America, Middle East and South Asia and Europe.
-
-c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
-(Number of events for this category is low ~100)
-Majority of these attacks can be observed in North America, Europe and Bangladesh. 
-
-[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
-
-#### 1.5.2 Based on Attack type 
-The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
-![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
-
-We can classify the groups into 4 major categories (with some of the major groups):
-
-a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)
-Frequent geographical regions where such attacks are conducted include Middle, South and South East Asia, South America and Europe.
-
-b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
-Geographically these groups attack regions in Middle East and South Asia, East Europe, and South and Central Africa
-
-c. Mixed (Most frequent style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
-Most groups target Europe (especially Northern Europe), East Africa, East Asia and Northern South America
-
-d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
-(Number of events is low ~100)
-Majority of these groups operate in Europe and North America. 
-
-[![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
-
-#### 1.5.3 Based on Target type 
-[**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
-![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
-
-We can classify the groups into 6 major categories (with some of the major groups):
-
-a. Police: Taliban, African National Congress (South Africa), Al-Gama'at al-Islamiyya (IG), Algerian Islamic Extremists, Islamic Salvation Front (FIS)
-(Private Citizens and property are the secondary point of attack for this group, followed by Government(General) and Businesses)
-These groups attack regions in South and Central Asia, Southern Africa and pockets of Northern Africa. There are also some sporadic events in North and South America.
-
-b. Business: Basque Fatherland and Freedom (ETA)', 1905), ('Corsican National Liberation Front (FLNC)', 627), ('Tupac Amaru Revolutionary Movement (MRTA)', 522), ('Dev Sol', 233), ('Red Brigades', 212)]
-(Businesses are the secondary point of attack for this group, followed by Government(General) and Private Citizens and property)
-Majority of these groups can be seen to coordinate attacks in Europe and North America, followed by South America. 
-
-c. Mixed (Most frequently attacks Citizens): Shining Path (SL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), Communist Party of India - Maoist (CPI-Maoist)
-(Government(General), Businesses and Police are also often attacked)
-This cluster of groups have a wide geographical spread with many attacks all over Asia, Africa, Europe and South America. 
-
-d. Private Citizens and Property: Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
-(They also sometimes attack Governments and Businesses)
-Central Africa and the Middle East see the highest frequency of attacks from groups in this cluster.
-
-e. Government (General): Independent Armed Revolutionary Commandos (CRIA), Popular Militia (Colombia), Supporters of Ex-President Gamsakhurdial, Tamil Nadu Liberation Army, All Burma Students' Democratic Front (ABSDF)
-(Low number of events ~10)
-Due to the low number of events, we only see a few attacks in Sri Lanka, Myanmar, Japan and Colombia and Puerto Rico.
-
-f. Government (Diplomatic): Justice Commandos for the Armenian Genocide, Croatian Nationalists, Islamic Jihad Group (IJG), Maruseido (Marxist Youth League), Union of Congolese Patriots (UPC)
-(Also attacks Private Citizens and Property. Number of incidents are low ~10)
-There are very few events in this cluster, majority of which occur in Eastern Europe followed by a few in various parts of the world.
-
-[![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
-
-# 2 - Exploratory analysis - continuation
-
-### 2.1 - Variable doubtterrorism 
-
-### 2.2 - Define main variables
-
-### 2.3 - Variables that should be handle as one
-
-# 3 - Action on Previous Feedback 
 
 # 4 - Weekly Presentation
 
