@@ -16,7 +16,7 @@
 
 In this weeks we focus in dfferent research questions in order to describe and better understand the terrorism perpretators:
 
-- Who are the terroism perpretators? Where are they from? Do they act in groups? Are they working alone?
+- Who are the terrorism perpretators? Where are they from? Do they act in groups? Are they working alone?
 - Which kind of attack do they use? Does the type of attack depend on the group?
 - Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 - Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
