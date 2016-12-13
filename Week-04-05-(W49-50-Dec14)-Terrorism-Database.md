@@ -10,6 +10,9 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 ###[**1 - Targets of terrorism description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30)-Terrorism-Database#1---targets-of-terrorism-description-1)
 ####[**1.1 - Research Questions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-03-(W48-Nov30)-Terrorism-Database#11---research-questions-1)
 
+## Figures Index 
+
+## Videos Index 
 
 # Weekly work 
 
