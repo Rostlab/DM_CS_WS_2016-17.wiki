@@ -26,7 +26,7 @@ Now we tried the same thing with fat/sugar to energy in J:
 
 Better show that on a more usable scale:
 ![non_candy_fat/sugar to energy limited](http://i.imgur.com/LjX8i1V.png)
-![http://i.imgur.com/VGNBaFM.png](candy fat/sugar to energy)
+![candy fat/sugar to energy](http://i.imgur.com/VGNBaFM.png)
 
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
