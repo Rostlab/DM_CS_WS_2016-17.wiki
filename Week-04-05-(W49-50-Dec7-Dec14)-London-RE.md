@@ -24,7 +24,9 @@ Analyzing the significant content of the individual descriptions (i.e. non stopw
 
 
 ### Bigrams
-
+We are looking into generating a property description through the use of Bigrams.  Using the conditional frequency distribution in the NLTK, we can generate a a text block using a seed word what is most commonly following it.  For a range of 20 words and the seed word "the":
+    The property is a large reception room , a large reception room , a large reception room , a large 
+Unfortunately, using the most common word generally resulted in a loop as seen above.  We are looking to next base the text generation randomly over available words but this will have to be weighted accordingly.
 
 ### Trigrams
 Continuing with the analysis on N-grams of the property descriptions, we have started to analyze Trigrams.  Because of the common occurrence of stopwords as the N-grams get larger, the frequency distribution with built with the stopwords.   The table as follows include stopwords but do not include punctuation.
