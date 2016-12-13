@@ -47,3 +47,6 @@ Continuing with the analysis on N-grams of the property descriptions, we have st
 | to offer this        | 4239      |
 
 As one can observe the frequency of the most common trigrams are much lower than that of the bigrams.  Also it can be noted that our predictions of common trigrams such as "fully fitted kitchen" or "two double bedrooms" from analyzing the bigrams are correct.
+
+### Outlooks
+We hope to be able to use these bigram and trigram analysis to generate some ideal property descriptions.  
