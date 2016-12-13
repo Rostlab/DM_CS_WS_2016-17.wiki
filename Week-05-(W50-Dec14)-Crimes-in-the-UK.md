@@ -108,3 +108,8 @@ It was a pleasant surprise! Even our machines have not more than 16 GB main memo
 
 #### Rapidminer
 
+
+## Next steps
+* Location based analysis and predictions: so far we had crime types in the center of our project. Now, we will work on new approach, namely location based. 
+* Data transformation: In order to fulfill the location based approach, we will work on the possible feature transformation. 
+
