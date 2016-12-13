@@ -170,7 +170,7 @@ As we can see, weapons associated with major regions are:
 * **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
 * **Sub‐Saharan Africa** :- Incendiary/Firearms
 
-### 1.5 Clustering of Terrorist groups
+### 1.5 Exploratory Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters. 
 Clustering methodology: K-means clustering. 
 Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
