@@ -93,10 +93,10 @@ Here, Biological','Chemical','Radiological','Nuclear' are considered as one grou
 [![ScreenShot](http://i.imgur.com/wuq6Ndt.png)](https://www.youtube.com/watch?v=NpMuvvPH71w)
 
 As we can see, the weapons that are used mainly are:
-* Explosives/Bombs/Dynamite
-* Firearms
-* Incendiary
-* Melee
+*** Explosives/Bombs/Dynamite**
+*** Firearms**
+*** Incendiary**
+*** Melee**
 
 #### Distribution of Weapons over different types
 A different view for the above analysis.
@@ -104,7 +104,7 @@ A different view for the above analysis.
 [![ScreenShot](http://i.imgur.com/hR0qeBd.png)](https://www.youtube.com/watch?v=7gZhlNiTIYg)
 
 #### Weapon types associated with different regions
-Here, Weapons types are considered over different regions of the world. We wanted to see if a certain weapon is used extensively in a certain region, or if the certain weapon is easily available in a region and so on.
+**Here,** Weapons types are considered over different regions of the world. We wanted to see if a certain weapon is used extensively in a certain region, or if the certain weapon is easily available in a region and so on.
 
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
 
