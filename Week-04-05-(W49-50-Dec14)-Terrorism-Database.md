@@ -216,12 +216,17 @@ We try to test if this clusters are uniformly distributed all over the globe (Vi
 #####Video 3 - Geographical distribution of the clusters based on Target Type.
 [![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
 
-In general the six clusters are common all over the globe. However, this is not the case with the Infrastructure/Facility Attackers. This kind of attackers prefer the North America and Central Europe.
+In this case the six clusters are clearly happening in different regions of the globe. In further phases this will be analysed more in depth.
 
+#### 1.2.4 Conclusion
 
-### 1.3 - Geo-Referential Analysis 
+The exploratory clustering analysis allowed us to conclude that several variables can be used for the clustering of terrorist groups. The results seen so far prove that terrorists groups use different methods of attack and act in different places. In the future we will try to combine this variables at the same time an check if more clustering models arise.
 
-With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
+### 1.3 - Geo-Referential Exploratory Analysis 
+
+With the Geo-referential Analysis, our goal was to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**. With the videos presented in this section we want to discover tendencies in our data.
+
+#### 1.3.1 Type of Weapons used by Terrorists
 
 This time we considered the **Type of Weapons** used by Terrorists. They are broadly classified into 13 categories:
 * Biological
@@ -238,7 +243,7 @@ This time we considered the **Type of Weapons** used by Terrorists. They are bro
 * Other
 * Unknown
 
-#### Weapons Overview
+#### 1.3.2 Weapons Overview
 **Here,** 'Biological','Chemical','Radiological','Nuclear' are considered as one group namely 'Biological/Chemical'.
 
 [![ScreenShot](http://i.imgur.com/wuq6Ndt.png)](https://www.youtube.com/watch?v=NpMuvvPH71w)
@@ -249,12 +254,12 @@ This time we considered the **Type of Weapons** used by Terrorists. They are bro
 * Incendiary
 * Melee
 
-#### Distribution of Weapons over different types
+#### 1.3.3 Distribution of Weapons over different types
 A different view for the above analysis.
 
 [![ScreenShot](http://i.imgur.com/hR0qeBd.png)](https://www.youtube.com/watch?v=7gZhlNiTIYg)
 
-#### Weapon types associated with different regions
+#### 1.3.4 Weapon types associated with different regions
 **Here,** Weapons types are considered over different regions of the world. We wanted to see if a certain weapon is used extensively in a certain region, or if the certain weapon is easily available in a region and so on.
 
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
@@ -272,6 +277,11 @@ As we can see, weapons associated with major regions are:
 * **Eastern Europe** :- Explosives/Bombs/Dynamite
 * **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
 * **Sub‐Saharan Africa** :- Incendiary/Firearms
+
+# 2 - Conclusion and future steps
+
+In this point of our work we concluded the main exploration of the data. We described terrorism (week 2), terrorism targets (week 3) and terrorism perpretators (week 4 and 5). Besides we conducted some correlations, analysis of missing values and clustering analysis and computed our final dataset with the relevant data. 
+In the future work we aim to start developing predictive tasks.
 
 # 4 - Weekly Presentation
 
