@@ -60,7 +60,7 @@ Following we merged the common datasets for the same cities. These were Wien, So
 Then we extracted data related to Austria from the WB dataset and concatenated them into the same dataframe. Eventually we have a 162x150 matrix with all features per year with 69% total missing values.
 
 Finally, we estimated the % of change in variables from 1960 to 2016. We filtered them for a degree of change greater than 30%. We observe that HFC gas emissions, CO2 emissions, and other greenhouse gas emissions have gone through a huge increase in that specific time frame. These emissions are directly related to the climate change and could be a possible cause. Particularly for HFC gas there are various reports about its dangers. These gases may make up a small percentage of the emissions society generates, but they pack a devastating punch when released. The threat level for each of these gases varies based on several factors, most notably their lifetime in the atmosphere and their potential to influence global warming . Reducing the emissions of those gases in addition to those from carbon dioxide is critical to achieving a stable climate [6]. In addition to this, the effect of adding man-made CO2 is predicted in the theory of greenhouse gases. This theory was first proposed by Swedish scientist Svante Arrhenius in 1896, based on earlier work by Fourier and Tyndall. Many scientist have refined the theory in the last century. Nearly all have reached the same conclusion: if we increase the amount of greenhouse gases in the atmosphere, the Earth will warm up [7].
-*City based climatic describtion of Austria*
+
 ![] 
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
 ![]
@@ -69,7 +69,7 @@ Finally, we estimated the % of change in variables from 1960 to 2016. We filtere
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmax.jpg)
 ![]
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/SNDW.jpg)
-
+*City based climatic describtion of Austria*
 
 What we can see here is a variation of four climatic features along the years from 1960-2016 segregated based on cities in Austria.These graphs shows city wise variations which implicate the necessity of implementing an appropriate method for calculating the appropriate climatic values representing Austria as a whole.The interpolation used here for missing values is linear as the variation among data is on a linear format.As can be seen from the graph it is appropriate to take the mean of Tmax and snow of all cities to represent Austria as a whole because data is quite close but for SNDW and Tmin one city shows large variation in terms of values compared to other cities. 
 
