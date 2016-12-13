@@ -4,12 +4,13 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Demographic Data](#Demographic Data)
-2. [Follow up: Random forest for predicting crime outcome] (#Follow up: Random forest for predicting crime outcome)
-3. [Data analysis from a new angle](#Data analysis from a new angle)
-4. [Maps] (#Maps)
-5. [MonetDB and Rapidminer] (#MonetDB and Rapidminer)
-6. [Next steps] (#Next steps)
+1. [Demographic Data](#demographic-data)
+2. [Follow up: Random forest for predicting crime outcome] (#follow-up-random-forest-for-predicting-crime-outcome)
+3. [Data analysis from a new angle](#data-analysis-from-a-new-angle)
+4. [MonetDB and Rapidminer] (#monetdb-and-rapidminer)
+    1. [MonetDB](#monetdb)
+    2. [RapidMiner](#rapidminer)
+5. [Next steps] (#next-steps)
 
 ___
 
@@ -112,7 +113,13 @@ Started with MySQL in the first week, we recognized soon, that it did not fulfil
 It was a pleasant surprise! Even our machines have not more than 16 GB main memory, MonetDB showed a much better performance than PostgreSQL. We were able to export and import our dataset in about 4 minutes, and the most aggregation queries only took under a minute. It has not the broad range of features of a MySQL or PostgreSQL database or a own GUI, but all functions we need. Therefore, we hope that it would be able to have it on the server machine and also recommend the other groups to give MonetDB a try.
 
 
-#### Rapidminer
+#### RapidMiner
+
+As we have mentioned [above](#data-analysis-from-a-new-angle), we have used RapidMiner to computed the correlation matrix. Furthermore, we tried to use it for doing some computations. Unfortunately, we got a memory error for the most algorithm, even for a small sample of our data. Therefore, we are going to try to utilize RapidMiner on the server.
+
+![](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week4-5/RapidMiner1.png)
+
+![](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week4-5/RapidMiner2.png)
 
 
 ## Next steps
