@@ -37,13 +37,16 @@ Based on this, we can conclude that in ~48% of the attacks it's not possible to 
 Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and more active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians).
 
 ### Who are they?
-In fig. 1 (click on images to zoom in) it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
+In fig. 1 it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable groups, both with more than 4000 incidents confirmed.  
 
-#####Figure 1 - Top 15 groups with more incidents
+#####Figure 1 - Top 15 groups with more incidents (click on images to open in new tab)
 [![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
 
 ### Where are they from?
-Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
+Regarding the countries with more incidents registered, fig. 2 indicates that Afghanistan, Peru and Colombia distanciate from the other ones, having more attacks. This could be related to the high number of incidents from the groups acting in these countries, the Taliban (Afghanistan) and Shining Path (Peru), which in fig. 1 are also the more active groups.
+
+#####Figure 2 - Top countries with more incidents 
+[![ScreenShot](http://i.imgur.com/oHeYWSz.png)](http://i.imgur.com/oHeYWSz.png)
 
 ### Do they act in groups? Are they working alone?
 Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). However it's interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. X)
