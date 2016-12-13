@@ -14,9 +14,18 @@
 
 ### 1.1 - Research Questions
 
-Terrorist groups
+In this weeks we focus in dfferent research questions in order to describe and better understand the terrorism perpretators:
 
-### 
+- Who are the terroism perpretators? Where are they from? Do they act in groups? Are they working alone?
+- Which kind of attack do they use? Does the type of attack depend on the group?
+- Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
+- Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
+- Are they captured? Does this depends on the region?
+- Are there terrorist groups more successful in theirs attack?
+
+We present here the answers found.
+
+#### Do they act in organized groups?
 
 Regarding to the perpetrator(s) of the terrorist attacks we found:
 - 47.25% are "Unknown";
@@ -26,29 +35,26 @@ Regarding to the perpetrator(s) of the terrorist attacks we found:
 Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who's the responsible for it.
 In order to better understand and study the terrorist groups, we analyzed the union set of the top 30 groups with more incidents, more killings active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations.
 
-
-### 1.2. Who are they? Where are they from? Do they act in groups? Are they working alone?
-
-## Who are they?
+#### Who are they?
 In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
 
-## Where are they from?
+#### Where are they from?
 Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
 
-## Do they act in groups? Are they working alone?
+#### Do they act in groups? Are they working alone?
 Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). However it's interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. X)
 
-## Which kind of attack do they use? Does the type of attack depend on the group?
+#### Which kind of attack do they use? Does the type of attack depend on the group?
 
 In fig. X it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
 
-## Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
+#### Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 
 In fig. X, we can notice that explosives and firearms ar the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. X).
 
 When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
-## Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
+#### Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
 
 By looking at the data, we concluded that in 4% of the attacks at least one perpetrator commited suicide. In fig. X it's visible that the attacks that involve more suicidal attacks are:
 - Bombings
@@ -60,11 +66,11 @@ Regarding the type of weapons involved in suicidal attacks (fig. X), we conclude
 
 In terms of terrorist groups, fig. X illustrates the groups with more than 1 incident that have higher percentage of suicides. We conclude by manual inspection that almost all of them operate in the Middle East region.
 
-## Are they captured? Does this depends on the region?
+#### Are they captured? Does this depends on the region?
 
 In terms of capture rates (fig. X), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
 
-## Are there terrorist groups more successful in theirs attack?
+#### Are there terrorist groups more successful in theirs attack?
 
 Regarding the success rates we concluded that 32% of the terrorist have a success rate higher than 95%. In fig. X when can observe the 10 terrorist groups with 5 incidents or more, which indicates that usually the terrorist have a high percentage of successful attacks, with only 2 groups having a success rate less than 50%
 
