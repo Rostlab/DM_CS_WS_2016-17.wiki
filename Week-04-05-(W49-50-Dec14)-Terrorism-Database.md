@@ -57,16 +57,23 @@ However, it is also interesting to notice that Australasia & Oceania has a high 
 
 ### Which kind of attack do they use? Does the type of attack depend on the group?
 
-In fig. 4 it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
+In fig. 4 it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. 5). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
 
 #####Figure 4 - Number of terrorist attacks for each type.
 [![ScreenShot](http://i.imgur.com/2qp9Rst.png)](http://i.imgur.com/2qp9Rst.png)
 
+#####Figure 5 - Types of attack in each terrorist group.
+[![ScreenShot](http://i.imgur.com/h575VoB.png)](http://i.imgur.com/h575VoB.png)
+
 ### Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 
-In fig. X, we can notice that explosives and firearms ar the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. X).
+In fig. 6, we can notice that explosives and firearms are the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. 7).
 
+#####Figure 6 - Frequencies of types of weapons used.
+[![ScreenShot](http://i.imgur.com/xuPuiyt.png)](http://i.imgur.com/xuPuiyt.png)
 
+#####Figure 7 - Types of weapons in each terrorist group.
+[![ScreenShot](http://i.imgur.com/WnlaHHP.png)](http://i.imgur.com/WnlaHHP.png)
 
 When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
