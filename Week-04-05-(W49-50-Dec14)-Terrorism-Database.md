@@ -99,10 +99,6 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
 
-#### 1.4.6 Clustering-Targets
-
-[![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
-
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
 Clustering methodology: K-means clustering. 
@@ -156,21 +152,29 @@ We can classify the groups into 6 major categories (with some of the major group
 
 a. Police: Taliban, African National Congress (South Africa), Al-Gama'at al-Islamiyya (IG), Algerian Islamic Extremists, Islamic Salvation Front (FIS)
 (Private Citizens and property are the secondary point of attack for this group, followed by Government(General) and Businesses)
+These groups attack regions in South and Central Asia, Southern Africa and pockets of Northern Africa. There are also some sporadic events in North and South America.
 
 b. Business: Basque Fatherland and Freedom (ETA)', 1905), ('Corsican National Liberation Front (FLNC)', 627), ('Tupac Amaru Revolutionary Movement (MRTA)', 522), ('Dev Sol', 233), ('Red Brigades', 212)]
 (Businesses are the secondary point of attack for this group, followed by Government(General) and Private Citizens and property)
+Majority of these groups can be seen to coordinate attacks in Europe and North America, followed by South America. 
 
 c. Mixed (Most frequently attacks Citizens): Shining Path (SL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), Communist Party of India - Maoist (CPI-Maoist)
 (Government(General), Businesses and Police are also often attacked)
+This cluster of groups have a wide geographical spread with many attacks all over Asia, Africa, Europe and South America. 
 
 d. Private Citizens and Property: Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
 (They also sometimes attack Governments and Businesses)
+Central Africa and the Middle East see the highest frequency of attacks from groups in this cluster.
 
 e. Government (General): Independent Armed Revolutionary Commandos (CRIA), Popular Militia (Colombia), Supporters of Ex-President Gamsakhurdial, Tamil Nadu Liberation Army, All Burma Students' Democratic Front (ABSDF)
 (Low number of events ~10)
+Due to the low number of events, we only see a few attacks in Sri Lanka, Myanmar, Japan and Colombia and Puerto Rico.
 
 f. Government (Diplomatic): Justice Commandos for the Armenian Genocide, Croatian Nationalists, Islamic Jihad Group (IJG), Maruseido (Marxist Youth League), Union of Congolese Patriots (UPC)
 (Also attacks Private Citizens and Property. Number of incidents are low ~10)
+There are very few events in this cluster, majority of which occur in Eastern Europe followed by a few in various parts of the world.
+
+[![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
 
 # 2 - Exploratory analysis - continuation
 
