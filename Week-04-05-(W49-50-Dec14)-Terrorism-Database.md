@@ -114,7 +114,7 @@ Regarding the success rates we concluded that 32% of the terrorist have a succes
 #####Figure 13 - Groups with lower success rates.
 [![ScreenShot](http://i.imgur.com/IShCflu.png)](http://i.imgur.com/IShCflu.png)
 
-In future analysis we can check if these terrorist groups verify other common properties.
+In future analysis we can check if these terrorist groups verify other common properties and belong to one cluster.
 
 ### 1.4 - Geo-Referential Analysis 
 
