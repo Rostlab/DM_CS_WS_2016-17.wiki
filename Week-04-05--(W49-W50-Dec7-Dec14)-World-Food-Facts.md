@@ -9,6 +9,8 @@ We created scatter plots to show the distribution of food we identified as sweet
 ![Candy-sugar-fat-ratio](http://i.imgur.com/01uovHk.png)
 ![Others-sugar-fat-ratio](http://i.imgur.com/L9HuFpb.png)
 
+
+
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
 ![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
