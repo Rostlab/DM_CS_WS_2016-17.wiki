@@ -52,7 +52,13 @@ We decided then to visualize the feature of TAVG_new (that is the average of TMI
 *City based climatic describtion of Austria*
 ![] 
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
-
+![]
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/SNOW.jpg)
+![]
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmax.jpg)
+![]
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/SNDW.jpg)
+What we can see here is a variation of four climatic features along the years from 1960-2016 segregated based on cities in Austria.These graphs shows city wise variations which implicate the necessity of implementing an appropriate method for calculating the appropriate climatic values representing Austria as a whole.The interpolation used here for missing values is linear as the variation among data is on a linear format.As can be seen from the graph it is appropriate to take the mean of Tmax and snow of all cities to represent Austria as a whole because data is quite close but for SNDW and Tmin one city shows large variation in terms of values compared to other cities. 
 
 *Average temperature for Wien dataset*
 
