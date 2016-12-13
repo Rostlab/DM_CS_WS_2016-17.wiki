@@ -25,7 +25,7 @@ In this weeks we focus in dfferent research questions in order to describe and b
 
 We present here the answers found.
 
-#### Do they act in organized groups?
+### Do they act in organized groups?
 
 Regarding to the perpetrator(s) of the terrorist attacks we found:
 - 47.25% are "Unknown";
@@ -35,16 +35,16 @@ Regarding to the perpetrator(s) of the terrorist attacks we found:
 Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who's the responsible for it.
 In order to better understand and study the terrorist groups, we analyzed the union set of the top 30 groups with more incidents, more killings active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations.
 
-#### Who are they?
+### Who are they?
 In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
 
-#### Where are they from?
+### Where are they from?
 Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
 
-#### Do they act in groups? Are they working alone?
+### Do they act in groups? Are they working alone?
 Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). However it's interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. X)
 
-#### Which kind of attack do they use? Does the type of attack depend on the group?
+### Which kind of attack do they use? Does the type of attack depend on the group?
 
 In fig. X it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
 
