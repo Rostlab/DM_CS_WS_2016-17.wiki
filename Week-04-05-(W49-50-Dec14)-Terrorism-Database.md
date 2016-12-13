@@ -1,5 +1,8 @@
 # Summary & Index:
-
+In this weeks we conducted the final steps of our descriptive tasks: analysis of terrorism perpretators. The main conclusions are:
+- Around half of the attacks have no identified perpretator.
+- It is possible to cluster the terrorist groups based on target type, attack type and weapons used.
+- In the next weeks we should do some tasks of predictive analysis.
 
 ## Wiki Status - still editing
 
