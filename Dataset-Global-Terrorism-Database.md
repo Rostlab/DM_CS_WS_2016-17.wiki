@@ -35,7 +35,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * Some instances of our dataset are marked with uucertainty about being a terrorism attack.
 
 * [[Week 04 05 (W49 50 Dec14) Terrorism Database]] -- Main findings:
-  * The
+  * Around half of the attacks have no identified perpretator.
+  * It is possible to cluster the terrorist groups based on target type, attack type and weapons used.
+  * In the next weeks we should do some tasks of predictive analysis.
 
 ## Long Description
 
