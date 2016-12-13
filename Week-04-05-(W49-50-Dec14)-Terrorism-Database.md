@@ -119,10 +119,11 @@ In future analysis we can check if these terrorist groups verify other common pr
 
 
 ### 1.2 Exploratory Clustering of Terrorist groups
-Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters. 
-Clustering methodology: K-means clustering. 
-Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
-K-means clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. 
+Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters: 
+- Clustering methodology - K-means clustering. 
+- Processing of raw data - 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
+
+The clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. Several different approaches were tested. We present the results found in the next subchapters. 
 
 #### 1.2.1 Clustering based on Weapons Used 
 [**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
