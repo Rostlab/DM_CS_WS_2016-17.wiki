@@ -32,8 +32,27 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 ###[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#3---weekly-presentation)
 
 ## Figures Index 
+####[**Figure 1 - Top 15 groups with more incidents**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-1---top-15-groups-with-more-incidents-click-on-images-to-open-in-new-tab)
+####[**Figure 2 - Top countries with more incidents**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-2---top-countries-with-more-incidents)
+####[**Figure 3 - Top Regions with median highest number of perpetrators in one attack**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-3---top-regions-with-median-highest-number-of-perpetrators-in-one-attack)
+####[**Figure 4 - Number of terrorist attacks for each type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-4---number-of-terrorist-attacks-for-each-type)
+####[**Figure 5 - Types of attack in each terrorist group.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-5---types-of-attack-in-each-terrorist-group)
+####[**Figure 6 - Frequencies of types of weapons used.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-6---frequencies-of-types-of-weapons-used)
+####[**Figure 7 - Types of weapons in each terrorist group.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-7---types-of-weapons-in-each-terrorist-group)
+####[**Figure 8 - Interaction between the attack types and the weapon types.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-8---interaction-between-the-attack-types-and-the-weapon-types)
+####[**Figure 9 - Percentage of suicide by attack type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-9---percentage-of-suicide-by-attack-type)
+####[**Figure 10 - Percentage of suicide in each weapon type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-10---percentage-of-suicide-in-each-weapon-type)
+####[**Figure 11 - Top 15 groups that attack more with suicide.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-11---top-15-groups-that-attack-more-with-suicide)
+####[**Figure 12 - Percentage of suicide in each weapon type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-12---percentage-of-suicide-in-each-weapon-type)
+####[**Figure 13 - Groups with lower success rates.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-13---groups-with-lower-success-rates)
+####[**Figure 14 - Clusters found based on Weapons used.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-14---clusters-found-based-on-weapons-used)
+####[**Figure 15 - Clusters found based on Attack type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-15---clusters-found-based-on-attack-type)
+####[**Figure 16 - Clusters found based on target type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-16---clusters-found-based-on-target-typehttps://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#figure-16---clusters-found-based-on-target-type)
 
 ## Videos Index 
+####[**Video 1 - Geographical distribution of the clusters based on Weapons used.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#video-1---geographical-distribution-of-the-clusters-based-on-weapons-used)
+####[**Video 2 - Geographical distribution of the clusters based on Attack type.**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#video-2---geographical-distribution-of-the-clusters-based-on-attack-type)
+####[**Video 3 - Geographical distribution of the clusters based on Target Type**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#video-3---geographical-distribution-of-the-clusters-based-on-target-type)
 
 # Weekly work 
 
@@ -317,7 +336,7 @@ As we can see, weapons associated with major regions are:
 * **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
 * **Sub‐Saharan Africa** :- Incendiary/Firearms
 
-# 2 - Conclusion and future steps
+# 3 - Conclusion and future steps
 
 In this point of our work we concluded the main exploration of the data. We described terrorism (week 2), terrorism targets (week 3) and terrorism perpretators (week 4 and 5). Besides we conducted some correlations, analysis of missing values and clustering analysis and computed our final dataset with the relevant data. 
 In the future work we aim to start developing predictive tasks.
