@@ -34,7 +34,7 @@ Regarding to the perpetrator(s) of the terrorist attacks we found:
 
 Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who's the responsible for it.
 
-Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and more active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians)
+Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and more active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians).
 
 ### Who are they?
 In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
@@ -52,6 +52,8 @@ In fig. X it's possible to notice that bombings and armed assaults are the most 
 ### Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 
 In fig. X, we can notice that explosives and firearms ar the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. X).
+
+[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
 
 When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
