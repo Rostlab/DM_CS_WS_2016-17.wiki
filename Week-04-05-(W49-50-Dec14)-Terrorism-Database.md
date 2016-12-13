@@ -39,6 +39,9 @@ Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In ord
 ### Who are they?
 In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
 
+[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
+Figure 1 - Top 15 groups with more incidents
+
 ### Where are they from?
 Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
 
@@ -53,7 +56,7 @@ In fig. X it's possible to notice that bombings and armed assaults are the most 
 
 In fig. X, we can notice that explosives and firearms ar the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. X).
 
-[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
+
 
 When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
