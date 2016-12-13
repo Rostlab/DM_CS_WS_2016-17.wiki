@@ -58,5 +58,13 @@ As one can observe the frequency of the most common trigrams are much lower than
 
 With information from bigrams of the previous week (without stopwords) and this week's trigrams, it can be seen that more or less the same information is apparent.  What is new, however, is that it is important for the listing to be "in the heart of [London, or specific neighborhood]".
 
+## Length of property descriptions
+The descriptions of the agents ranged between 9960 and 0 characters (mean = 724; median = 597).
+We calculated the Pearson Correlation Coefficient of the length of the descriptions and the prices, because we had the hypothesis that the higher the price of a property the longer the description. The agents would put much more effort in finding tenants for pricier objects than for less expensive ones.
+
+The outcome was a coefficient of _cor_ = 0.038, what implies a slight positive correlation. It can be shown that a higher price implies a longer description, but the correlation was not as strong as we expected it to be.
+
+Furthermore we had a look at the correlation of the price and the number of bedrooms, where we could observe a value of _cor_ = 0.046, what depicts a stronger correlation than in the scenario above. The number of bedrooms of a property seems to correlate more with it's price than the length of it's description.
+
 ### Outlooks
 We hope to be able to use these bigram and trigram analysis to generate some ideal property descriptions.  
