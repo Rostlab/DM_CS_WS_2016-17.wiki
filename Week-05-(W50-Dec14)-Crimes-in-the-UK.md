@@ -79,26 +79,26 @@ We suspected that one can’t properly predict a crime outcome based on the data
 ## Data analysis from a new angle
 Since that predicting crime outcome is not feasible with the current data, at least in the current form, the newly added demographic data about local authorities in section 1 gave us the opportunity to look at our data from a different angle - namely location based. 
 
-This week we computed the Correlation matrix with the following rows that represents data about the different granularity levels:
+This week we computed the Correlation matrix with the following rows that represent data about the different granularity levels:
 * 500 m around crime:
  * Average number of stop and searches broken down to outcome types, age ranges
  * Average number of POI broken down into the different categories
-* Post code areas:
+* Postcode areas:
  * Average number of crimes in postcode areas broken down to crime types
 * Local authority:
  * Average of demographic information introduced in section 1
 
-The rows of the correlation matrix consists of mainly the absolute and relative (per 10.000) number of each crime type. To compute the table we used RapidMiner. Our correlation matrix can be seen [here](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/correlation_matrix.xlsx?raw=true). For example the table shows a high correlation (~0.8) between average number of Points of Interest and the number of crimes per 10.000 persons. It’s surely not a surprise. Furthermore, the table also shows a very strong correlation (~0.9) between the number of males in local authorities and the absolute number of crimes. However, by considering the number of crimes per person and not the absolute number, it shows a non significant correlation of 0.15
+The rows of the correlation matrix consist of mainly the absolute and relative (per 10,000) number of each crime type. To compute the table we used RapidMiner. Our correlation matrix can be seen [here](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/correlation_matrix.xlsx?raw=true). For example the table shows a high correlation (~0.8) between the average number of Points of Interest and the number of crimes per 10,000 persons. It’s surely not a surprise. Furthermore, the table also shows a very strong correlation (~0.9) between the number of males in local authorities and the absolute number of crimes. However, by considering the number of crimes per person and not the absolute number, it shows a non-significant correlation of 0.15
 
-Furthermore, we have created 16 maps, each of which visualizes the distribution of a specific crime type per 10.000 person in every local authority in the UK. The following two maps for example show the distribution of the crime types “anti social behaviour” and “Vehicle Crime” (link) 
+Furthermore, we have created 16 maps, each of which visualizes the distribution of a specific crime type per 10,000 person in every local authority in the UK. The following two maps for example show the distribution of the crime types “anti social behavior” and “Vehicle Crime” (link) 
 
-1. Anti Social behaviour per 10.000 person: 
+1. Anti Social behaviour per 10,000 person: 
 ![anti social behaviour](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/anti_social_per_10000_persons.png)
 
-2. Vehicle Crime per 10.000 person: 
+2. Vehicle Crime per 10,000 person: 
 ![anti social behaviour](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/vehicle_crime_per_10000_persons.png)
 
-Based on the correlation matrix and the crime type maps we still can’t conduct any direct statements. Yet we believe that they shall serve the new, location based, prediction goals. 
+Based on the correlation matrix and the crime type maps we still can’t conduct any direct statements. Yet we believe that they shall serve the new, location-based, prediction goals. 
 
 ## MonetDB and Rapidminer
 
@@ -110,7 +110,7 @@ Started with MySQL in the first week, we recognized soon, that it did not fulfil
 
 *MonetDB - our third database management system.* But now, we think that we have found the solution. As we have learned in our database lectures, we knew the advantages of column stores for analytical queries. Therefore, we decided to try [MonetDB](https://www.monetdb.org/Home), that uses such a column store and techniques like "vector at a time" instead of "tuple at a time" and seems to be optimized for data mining problems.
 
-It was a pleasant surprise! Even our machines have not more than 16 GB main memory, MonetDB showed a much better performance than PostgreSQL. We were able to export and import our dataset in about 4 minutes, and the most aggregation queries only took under a minute. It has not the broad range of features of a MySQL or PostgreSQL database or a own GUI, but all functions we need. Therefore, we hope that it would be able to have it on the server machine and also recommend the other groups to give MonetDB a try.
+It was a pleasant surprise! Although, our machines have not more than 16 GB main memory, MonetDB showed a much better performance than PostgreSQL. We were able to export and import our dataset in about 4 minutes, and the most aggregation queries only took under a minute. It has not the broad range of features of a MySQL or PostgreSQL database or an own GUI, but all functions we need. Therefore, we hope that it would be able to have it on the server machine and also recommend the other groups to give MonetDB a try.
 
 
 #### RapidMiner
@@ -121,9 +121,10 @@ As we have mentioned [above](#data-analysis-from-a-new-angle), we have used Rapi
 
 ![](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week4-5/RapidMiner2.png)
 
+![](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week4-5/RapidMiner3.png)
 
 ## Next steps
 * Analysis and predictions from a new angle - namely location based:
 
-As the results of the random tree showed us, the available input features are not sufficient enough to predict crime outcome types. So far we had crime types in the center of our project. Now, with the help of the aggegated crime and demographic data about the different location granularities, we will shift our focus to location based analysis and predictions. 
-* Data transformation: In order to fulfill the location based approach, we will work on the possible feature transformation and data preperation.
+As the results of the random tree showed us, the available input features are not sufficient enough to predict crime outcome types. So far we had crime types in the center of our project. Now, with the help of the aggregated crime and demographic data about the different location granularities, we will shift our focus to location based analysis and predictions. 
+* Data transformation: In order to fulfill the location-based approach, we will work on the possible feature transformation and data preparation.
