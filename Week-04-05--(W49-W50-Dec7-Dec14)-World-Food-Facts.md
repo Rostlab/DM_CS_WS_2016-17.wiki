@@ -28,6 +28,8 @@ Better show that on a more usable scale:
 ![non_candy_fat/sugar to energy limited](http://i.imgur.com/LjX8i1V.png)
 ![candy fat/sugar to energy](http://i.imgur.com/VGNBaFM.png)
 
+Sadly the energy levels are very similar, so there's little information to be gained from this.
+
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
 ![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
