@@ -150,10 +150,13 @@ We try to test if this clusters are uniformly distributed all over the globe (Vi
 In general the three clusters are common all over the globe. However, we can see that Incendiary Users  are less common in South America.
 
 #### 1.2.2 Clustering based on Attack type 
-The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
-![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
 
-We can classify the groups into 4 major categories (with some of the major groups):
+In the fig. 15 we can see that the groups can be classified into 4 major categories based on the type of Attack more frequent.
+
+#####Figure 15 - Clusters found based on Attack type.
+[![ScreenShot](http://i.imgur.com/aftVEPB.png)](http://i.imgur.com/aftVEPB.png)
+
+The clusters formed are:
 
 a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)
 Frequent geographical regions where such attacks are conducted include Middle, South and South East Asia, South America and Europe.
@@ -167,6 +170,8 @@ Most groups target Europe (especially Northern Europe), East Africa, East Asia a
 d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
 (Number of events is low ~100)
 Majority of these groups operate in Europe and North America. 
+
+We try to test if this clusters are uniformly distributed all over the globe (Video 2).
 
 [![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
