@@ -52,7 +52,7 @@ The barplot shows the average of energy in beverages based on sugar it contained
    
 Next we would to divide beverages in each categories (soda, juices, protein drink, energy drink, etc) to see is this true   
    
-![](http://i.imgur.com/1HHkMpN.jpg) 
+![x](http://i.imgur.com/1HHkMpN.jpg) 
 
 
 # 2. Plans for next week
