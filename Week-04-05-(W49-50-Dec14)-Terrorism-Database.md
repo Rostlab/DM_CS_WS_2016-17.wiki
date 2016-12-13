@@ -49,11 +49,18 @@ Regarding the countries with more incidents registered, fig. 2 indicates that Af
 [![ScreenShot](http://i.imgur.com/oHeYWSz.png)](http://i.imgur.com/oHeYWSz.png)
 
 ### Do they act in groups? Are they working alone?
-Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). However it's interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. X)
+Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). 
+However, it is also interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. 3) in this area.
+
+#####Figure 3 - Top Regions with median highest number of perpetrators in one attack
+[![ScreenShot](http://i.imgur.com/hlvkrMl.png)](http://i.imgur.com/hlvkrMl.png)
 
 ### Which kind of attack do they use? Does the type of attack depend on the group?
 
-In fig. X it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
+In fig. 4 it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
+
+#####Figure 4 - Number of terrorist attacks for each type.
+[![ScreenShot](http://i.imgur.com/2qp9Rst.png)](http://i.imgur.com/2qp9Rst.png)
 
 ### Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 
