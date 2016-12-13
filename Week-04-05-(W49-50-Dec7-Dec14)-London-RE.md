@@ -2,6 +2,7 @@
 
 * Created new features that are usually essential for making any sort of conclusion regarding property dealings, i.e. area.
 * Detected certain problems that arise due to human description entry for the listings. These need to be dealt with over the coming weeks to give a more concrete listing comparison possibility.
+* Bigrams and Trigrams
 
 
 # Details of work done in Week 04/05:
@@ -14,4 +15,6 @@ Since most of the agents only used one of the two units of measurement to convey
 Once this one done, for those listings that only had one of the two features populated, we calculated and filled in the other feature using the relation 1 sqm = 10.7639 sqft.
 
 However, only about 35% of our listings contained area measurements in the descriptions. We still have to find a work around for this problem. Because this information is vital. This can be, however, due to the numerous possible ways that the agents could have mentioned the area of their listings, that is not readily picked up as a pattern, but can be understood by a human when read. For instance, an agent in one of the listings had mentioned the area as "five-hundred s ft", practically speaking there are many possible ways to mention this, and we are still looking for a way to solve this problem.
+
+
 
