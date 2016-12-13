@@ -49,7 +49,7 @@ Following as presented during previous week, we are following the option of inte
 We decided then to visualize the feature of TAVG_new (that is the average of TMIN and TMAX) to observe the trend. We present the graph for the city of Wien.
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/f29867927cff7c50ddc46b99aea36c6b693fcd18/avgtempwien.jpg)
-*City based climatic describtion of Austria
+*City based climatic describtion of Austria*
 ![] 
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
 
