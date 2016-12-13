@@ -19,6 +19,15 @@ We tried to find candy-unique patterns by adding more information and looked at 
 
 This provides a little more information: If we look at a food item and find it contains a lot of salt, it is most likely not candy. So while this lets us exclude some items, it doesn't allow us to actually find candy items. Looking at the small area of the graph where we find most candies in the other-foods-graph, we see that there are about 1000 items with "chocolate" in their name. This is relevant, as our tagged candies contain only 661 entries. On the other hand, there are about 5000 items tagged as plant-based beverages, so clearly not all (and not even the majority of) items in this area are candy.
 
+Now we tried the same thing with fat/sugar to energy in J:
+
+![fat/sugar-energy non.candy](http://i.imgur.com/7JEQhZE.png)
+([The outlier value is real](http://alaro.over-blog.com/article-test-produit-5-biscuits-fourres-chocolat-noir-bio-bjorg-116360368.html))
+
+Better show that on a more usable scale:
+![non_candy_fat/sugar to energy limited](http://i.imgur.com/0vQHjCP.png)
+![http://i.imgur.com/bXgMeOg.png](candy fat/sugar to energy)
+
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
 ![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
