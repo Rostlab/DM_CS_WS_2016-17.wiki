@@ -1,5 +1,7 @@
 # 0 - Summary
 
+We looked into ratios between column entries to find numbers that are unique to candy in order to find more candy.
+
 
 # 1. Weekly Work
 ## 1.1 - Fat to Sugar ratio in Sweets and other foods
@@ -22,6 +24,8 @@ So next we tried to isolate types of sweets like pudding and jelly to find patte
 ![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
 
 Looking into the same location in the graph for non-candy using a python script that counts occurrences of words in the food's names and tags separately we found that in the set of all foods chocolate is prevalent in the 30-45 fats and 40-60 sugars range. We also found a fair amount of jelly-based food and bonbons where we found the jelly in the candies graph. Sadly, we found mostly drinks, yogurts and fruits in the other-foods-graph where we found pudding in the candy graph.
+
+We wanted to use scikit-learn to find new candy entries with machine learning, but haven't quite managed to make it work just yet so this is something we'll look into more next week.
 
 We also created dot plots based on how much energy that it produced based on sugar per 100g in beverages.   
    
