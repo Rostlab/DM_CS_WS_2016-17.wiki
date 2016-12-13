@@ -53,3 +53,8 @@ The barplot shows the average of energy in beverages based on sugar it contained
 Next we would to divide beverages in each categories (soda, juices, protein drink, energy drink, etc) to see is this true   
    
 ![](http://i.imgur.com/1HHkMpN.jpg) 
+
+
+# 2. Plans for next week
+
+* Get machine learning with scikit-learn to work and use it to train predictors on candy in general and/or specific types of candy like chocolate to find more entries of that kind and verify the accuracy of tags.
