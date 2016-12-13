@@ -2,7 +2,7 @@
 
 * Created new features that are usually essential for making any sort of conclusion regarding property dealings, i.e. area.
 * Detected certain problems that arise due to human description entry for the listings. These need to be dealt with over the coming weeks to give a more concrete listing comparison possibility.
-* Description Analysis: Bigrams and Trigrams
+* Description Analysis: Bigrams and Trigrams, a start to looking into description generation
 
 
 # Details of work done in Week 04/05:
