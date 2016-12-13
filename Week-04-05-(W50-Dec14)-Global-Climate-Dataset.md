@@ -57,12 +57,12 @@ We can see that from 1960 there is a steady rise in the average temperature. Thi
 Following we merged the common datasets for the same cities. These were Wien, Sonnblick and St. Poelten. We had to set a common index of dates YYYY.MM.DD (Years.Months.Days) and the concatenate them column-wise and at the same time estimating the mean value for each feature. In case of nan we keep the existing value of one of the datasets. Further we converted all cities daily data to yearly and concatenated them into a single dataframe.
 Then we extracted data related to Austria from the WB dataset and concatenated them into the same dataframe. Eventually we have a 162x150 matrix with all features per year with 69% total missing values.
 
+## 5 - Correlation Analysis
 
 
+## 6 - Next Week Goals
 
-
-
-## 9 - Presentation Link
+## 7 - Presentation Link
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
