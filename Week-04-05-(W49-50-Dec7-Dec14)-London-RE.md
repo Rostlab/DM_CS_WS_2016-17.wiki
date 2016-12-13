@@ -22,6 +22,13 @@ However, only about 35% of our listings contained area measurements in the descr
 ### Significance
 Analyzing the significant content of the individual descriptions (i.e. non stopwords), it was found that around an average of **61.63%** of the descriptions are significant.  What was defined as stopwords were taken from the list included in the NLTK.  
 
+### Distance analysis
+Last report we noted that some of the regularly recurring postings have similar descriptions.  We have gotten the top 20 occurring descriptions and analyzed the distance between them using the NLTK.  The distance is measured by the amount of character changes for the first description to turn into the second description.  This is then divided by the length of the original description to give a percentage of the change.  You can see from the image below how similar the descriptions might be.
+
+![](https://github.com/Rostlab/DM_CS_WS_2016-17/blob/londonre/distance.png)
+
+The color indicates that the green ones are the most similar - with about 70% or less difference.  Yellow indicates below 100% and red indicates above 100%.  Red generally occurs when the 2nd description is way longer than the first one.
+
 
 ### Bigrams
 We are looking into generating a property description through the use of Bigrams.  Using the conditional frequency distribution in the NLTK, we can generate a a text block using a seed word what is most commonly following it.  For a range of 20 words and the seed word "the":
