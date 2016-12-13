@@ -48,6 +48,44 @@ In fig. X, we can notice that explosives and firearms ar the most used weapons. 
 
 When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
+### 1.4 - Geo-Referential Analysis 
+
+With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
+
+This time we considered the Type of Weapons used by Terrorists. They are broadly classified into 13 categories:
+* Biological
+* Chemical
+* Radiological
+* Nuclear
+* Firearms
+* Explosives/Bombs/Dynamite
+* Fake Weapons
+* Incendiary
+* Melee
+* Vehicle
+* Sabotage Equipment
+* Other
+* Unknown
+
+#### 1.4.1 Weapons Overview
+
+[![ScreenShot](https://img.youtube.com/vi/NpMuvvPH71w/0.jpg)](https://www.youtube.com/watch?v=NpMuvvPH71w)
+
+
+#### 1.4.1 Weapons per type
+
+#### 1.4.1 Weapons per region
+
+#### 1.4.1 Clustering-Weapons
+
+#### 1.4.1 Clustering-Attacks
+
+#### 1.4.1 Clustering-Targets
+
+
+
+
+
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
 Clustering methodology: K-means clustering. 
