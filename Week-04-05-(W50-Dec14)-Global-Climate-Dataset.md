@@ -78,7 +78,8 @@ What we can see here is a variation of four climatic features along the years fr
 
 
 ## 5 - Correlation Analysis
-We then did correlation analysis for the data in Austria to spot correlation between the variables of the two datasets, to further filter and investigate variables more specifically. Here we present the graphs of the correlation analysis results. During the presentation more explicit explanations will be given. 
+We then did correlation analysis for the data in Austria to spot correlation between the variables of the two datasets, to further filter and investigate variables more specifically. Here we present the graphs of the correlation analysis results. During the presentation more explicit explanations will be given about the positive, negative or "hard to tell" variables correlation. 
+
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder/2.jpg)
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder/3.jpg)
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder/4.jpg)
