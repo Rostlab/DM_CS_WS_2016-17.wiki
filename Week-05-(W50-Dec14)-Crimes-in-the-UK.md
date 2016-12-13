@@ -4,12 +4,12 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Demographic Data](Demographic Data)
-2. [Follow up: Random forest for predicting crime outcome] (Follow up: Random forest for predicting crime outcome)
-3. [Data analysis from a new angle](Data analysis from a new angle)
-4. [Maps] (Maps)
-5. [MonetDB and Rapidminer] (MonetDB and Rapidminer)
-6. [Next steps] (Next steps)
+1. [Demographic Data](#Demographic Data)
+2. [Follow up: Random forest for predicting crime outcome] (#Follow up: Random forest for predicting crime outcome)
+3. [Data analysis from a new angle](#Data analysis from a new angle)
+4. [Maps] (#Maps)
+5. [MonetDB and Rapidminer] (#MonetDB and Rapidminer)
+6. [Next steps] (#Next steps)
 
 ___
 
@@ -75,7 +75,7 @@ We discovered a bug in our python code that resulted this high, yet false, predi
 4. Our current interpretation/conclusion:
 We suspected that one can’t properly predict a crime outcome based on the data we have, which doesn’t include essential information about the crime like: Perpetrator’s and victim’s age, ethnicity, criminal and psychological history, witness statements, etc.. . This first prediction experiment confirmed that there are no correlation between the input features and the crime outcome. However, it was interesting to observe that the implemented random forest was not able to reach 65% accuracy (since 65% of the outcome type is “Investigation complete”), but Rapidminer was able to reach this expected number. 
             
-## Data Analysis
+## Data analysis from a new angle
 
 The new data we added gave us many interesting correlation possibilities. 
 Firstly, we had to prepare our data for the correlation. Therefore, we aggregated our data by local authorities. This means that each row in our table represents statistics from one local authority. The computed table has 175 attributes that have their meaning explained in our [TODO:]. 
