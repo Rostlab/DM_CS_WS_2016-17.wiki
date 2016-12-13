@@ -107,6 +107,7 @@ We did correlation analysis for the data in Austria to spot consistent patterns 
 * Extend features analysis
 
 ## 7 - Presentation Link
+[https://docs.google.com/presentation/d/1-EkTZLkCVLe_-u6oH7tNrgFWEK62JQB_dF19_ztodfM/edit#slide=id.g1a15825fbd_0_77](https://docs.google.com/presentation/d/1-EkTZLkCVLe_-u6oH7tNrgFWEK62JQB_dF19_ztodfM/edit#slide=id.g1a15825fbd_0_77)
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
