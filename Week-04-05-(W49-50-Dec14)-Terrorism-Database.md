@@ -69,15 +69,15 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 
 #### 1.4.1 Weapons Overview
 
-[![ScreenShot](https://img.youtube.com/vi/NpMuvvPH71w/0.jpg)](https://www.youtube.com/watch?v=NpMuvvPH71w)
+[![ScreenShot](http://i.imgur.com/wuq6Ndt.png)](https://www.youtube.com/watch?v=NpMuvvPH71w)
 
 #### 1.4.2 Weapons per type
 
-[![ScreenShot](https://img.youtube.com/vi/7gZhlNiTIYg/0.jpg)](https://www.youtube.com/watch?v=7gZhlNiTIYg)
+[![ScreenShot](http://i.imgur.com/hR0qeBd.png)](https://www.youtube.com/watch?v=7gZhlNiTIYg)
 
 #### 1.4.3 Weapons per region
 
-[![ScreenShot](https://img.youtube.com/vi/-awiGLQsHdQ/0.jpg)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
+[![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
 
 #### 1.4.4 Clustering-Weapons
 
@@ -85,11 +85,11 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 
 #### 1.4.5 Clustering-Attacks
 
-[![ScreenShot](https://img.youtube.com/vi/0UUGwui8qIc/0.jpg)](https://www.youtube.com/watch?v=0UUGwui8qIc)
+[![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
 #### 1.4.6 Clustering-Targets
 
-[![ScreenShot](https://img.youtube.com/vi/C5wBEcp6vTo/0.jpg)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
+[![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
 
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
