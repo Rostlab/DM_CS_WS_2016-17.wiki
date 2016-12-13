@@ -81,7 +81,7 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 
 #### 1.4.4 Clustering-Weapons
 
-[![ScreenShot](https://img.youtube.com/vi/EWule71ZrSw/0.jpg)](https://www.youtube.com/watch?v=EWule71ZrSw)
+[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
 
 #### 1.4.5 Clustering-Attacks
 
