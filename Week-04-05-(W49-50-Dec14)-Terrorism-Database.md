@@ -173,13 +173,19 @@ Majority of these groups operate in Europe and North America.
 
 We try to test if this clusters are uniformly distributed all over the globe (Video 2).
 
+#####Video 2 - Geographical distribution of the clusters based on Attack type.
 [![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
-#### 1.2.3 Clustering based on Target type 
-[**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
-![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
+In general the four clusters are common all over the globe. However, this is not the case with the Infrastructure/Facility Attackers. This kind of attackers prefer the North America and Central Europe.
 
-We can classify the groups into 6 major categories (with some of the major groups):
+#### 1.2.3 Clustering based on Target type 
+
+In the fig. 16 we can see that the groups can be classified into 6 major categories based on the target type that they prefer more.
+
+#####Figure 16 - Clusters found based on target type.
+[![ScreenShot](http://i.imgur.com/LbYBZxp.png)](http://i.imgur.com/LbYBZxp.png)
+
+The clusters formed are:
 
 a. Police: Taliban, African National Congress (South Africa), Al-Gama'at al-Islamiyya (IG), Algerian Islamic Extremists, Islamic Salvation Front (FIS)
 (Private Citizens and property are the secondary point of attack for this group, followed by Government(General) and Businesses)
@@ -205,7 +211,13 @@ f. Government (Diplomatic): Justice Commandos for the Armenian Genocide, Croatia
 (Also attacks Private Citizens and Property. Number of incidents are low ~10)
 There are very few events in this cluster, majority of which occur in Eastern Europe followed by a few in various parts of the world.
 
+We try to test if this clusters are uniformly distributed all over the globe (Video 3).
+
+#####Video 3 - Geographical distribution of the clusters based on Target Type.
 [![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
+
+In general the six clusters are common all over the globe. However, this is not the case with the Infrastructure/Facility Attackers. This kind of attackers prefer the North America and Central Europe.
+
 
 ### 1.3 - Geo-Referential Analysis 
 
