@@ -1,1 +1,17 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eget imperdiet dui. Nunc commodo sollicitudin interdum. Cras quis nulla vitae magna maximus congue. Suspendisse suscipit et arcu ac pellentesque. In sit amet faucibus quam. Aenean condimentum interdum nunc, vitae imperdiet urna cursus non. Donec eget rhoncus sapien, eget ultricies quam. Suspendisse non magna sit amet purus rhoncus posuere sed et ante. Aliquam erat volutpat. Nam ac accumsan felis, a viverra lorem. Nam quis sapien ut mi volutpat bibendum vel et eros. 
+# Week 04/05 Summary:
+
+* Created new features that are usually essential for making any sort of conclusion regarding property dealings, i.e. area.
+* Detected certain problems that arise due to human description entry for the listings. These need to be dealt with over the coming weeks to give a more concrete listing comparison possibility.
+
+
+# Details of work done in Week 04/05:
+## New features and problems faced:
+Our dataset did not explicitly provide us with area measurements of the listings. Usually the agents had put in the area of the properties being advertised in the descriptions. Using string manipulation, we have managed to extract these measurements and record them as separate features. How we did this is that we searched for certain pattern of strings in the description that are used for denoting the unit of measurement for the area in the description, and extracted the numeric values preceding that pattern. As an example of what we did, consider this description (pre-processed) of a property:
+"...The apartment itself is a great size spread over 514 sqft or 48 sqm located on the fourth floor The apartment shows a high end finish throughout..."
+So basically we searched for the string pattern of sqm and whatever numerical value precedes this pattern was recorded as a separate feature denoting area in sqm.
+
+Since most of the agents only used one of the two units of measurement to convey the area, we created 2 separate features namely sqm and sqft to record their respective numerical values.
+Once this one done, for those listings that only had one of the two features populated, we calculated and filled in the other feature using the relation 1 sqm = 10.7639 sqft.
+
+However, only about 35% of our listings contained area measurements in the descriptions. We still have to find a work around for this problem. Because this information is vital. This can be, however, due to the numerous possible ways that the agents could have mentioned the area of their listings, that is not readily picked up as a pattern, but can be understood by a human when read. For instance, an agent in one of the listings had mentioned the area as "five-hundred s ft", practically speaking there are many possible ways to mention this, and we are still looking for a way to solve this problem.
+
