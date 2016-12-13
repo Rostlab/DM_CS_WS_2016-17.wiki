@@ -25,8 +25,8 @@ Now we tried the same thing with fat/sugar to energy in J:
 ([The outlier value is real](http://alaro.over-blog.com/article-test-produit-5-biscuits-fourres-chocolat-noir-bio-bjorg-116360368.html))
 
 Better show that on a more usable scale:
-![non_candy_fat/sugar to energy limited](http://i.imgur.com/0vQHjCP.png)
-![http://i.imgur.com/bXgMeOg.png](candy fat/sugar to energy)
+![non_candy_fat/sugar to energy limited](http://i.imgur.com/LjX8i1V.png)
+![http://i.imgur.com/VGNBaFM.png](candy fat/sugar to energy)
 
 So next we tried to isolate types of sweets like pudding and jelly to find patterns we could use to detect more pudding or jelly specifically.
 
