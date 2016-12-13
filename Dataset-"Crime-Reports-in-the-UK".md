@@ -27,7 +27,7 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 * [[Week-05-(W50-Dec14)-Crimes-in-the-UK]] -- Main finding:
  * Included demographic data (174 features) about the 120 local authorities in the UK that will help us conduct location based predictions  
  * This first prediction experiment of crime type using random forest showed that there exist no correlation between the current input features, at least in the current form, and the crime outcome. This confirms our impression that the current data doesn't contain the essential information about crimes (Perpetrator’s and victim’s age, ethnicity, criminal and psychological history, witness statements, etc.) for predicting crime outputs.
-  * Created i) correlation matrix of the demographic data and ii) maps of crime types distribution in local authority areas in the UK. Based on the two documents we still can't conduct direct predictions. Yet they shall serve the new prediction goals      
+  * Created i) correlation matrix of the demographic data and ii) maps of crime types distribution in local authority areas in the UK. Based on the two documents we still can't conduct direct statements. Yet they shall serve the new prediction goals      
 
 ## Prediction Goals
 
