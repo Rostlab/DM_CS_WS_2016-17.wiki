@@ -1,1 +1,1 @@
-![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
+  
