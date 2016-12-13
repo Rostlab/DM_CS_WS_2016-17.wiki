@@ -19,14 +19,14 @@ However, only about 35% of our listings contained area measurements in the descr
 
 ## Description Analysis
 
-## Significance
+### Significance
 Analyzing the significant content of the individual descriptions (i.e. non stopwords), it was found that around an average of **63%** of the descriptions are significant.  What was defined as stopwords were taken from the list included in the NLTK.  
 
 
-## Bigrams
+### Bigrams
 
 
-## Trigrams
+### Trigrams
 Continuing with the analysis on N-grams of the property descriptions, we have started to analyze Trigrams.  Because of the common occurrence of stopwords as the N-grams get larger, the frequency distribution with built with the stopwords.   The table as follows include stopwords but do not include punctuation.
 
 | Trigram              | Frequency |
