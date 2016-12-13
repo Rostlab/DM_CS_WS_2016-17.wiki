@@ -2,7 +2,7 @@
 
 * Created new features that are usually essential for making any sort of conclusion regarding property dealings, i.e. area.
 * Detected certain problems that arise due to human description entry for the listings. These need to be dealt with over the coming weeks to give a more concrete listing comparison possibility.
-* Bigrams and Trigrams
+* Description Analysis: Bigrams and Trigrams
 
 
 # Details of work done in Week 04/05:
@@ -17,4 +17,25 @@ Once this one done, for those listings that only had one of the two features pop
 However, only about 35% of our listings contained area measurements in the descriptions. We still have to find a work around for this problem. Because this information is vital. This can be, however, due to the numerous possible ways that the agents could have mentioned the area of their listings, that is not readily picked up as a pattern, but can be understood by a human when read. For instance, an agent in one of the listings had mentioned the area as "five-hundred s ft", practically speaking there are many possible ways to mention this, and we are still looking for a way to solve this problem.
 
 
+## Description Analysis
 
+## Bigrams
+
+
+## Trigrams
+Continuing with the analysis on N-grams of the property descriptions, we have started to analyze Trigrams.  Because of the common occurrence of stopwords as the N-grams get larger, the frequency distribution with built with the stopwords.   The table as follows include stopwords but do not include punctuation.
+
+| Trigram              | Frequency |
+|----------------------|-----------|
+| the heart of         | 8234      |
+| in the heart         | 7265      |
+| the property is      | 5789      |
+| reception room with  | 5400      |
+| fully fitted kitchen | 5154      |
+| a short walk         | 5059      |
+| party or make        | 4646      |
+| the same available   | 4646      |
+| two double bedrooms  | 4424      |
+| to offer this        | 4239      |
+
+As one can observe the frequency of the most common trigrams are much lower than that of the bigrams.  Also it can be noted that our predictions of common trigrams such as "fully fitted kitchen" or "two double bedrooms" from analyzing the bigrams are correct.
