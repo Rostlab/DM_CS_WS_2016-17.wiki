@@ -14,6 +14,40 @@
 
 ### 1.1 - Research Questions
 
+Terrorist groups
+
+### 
+
+Regarding to the perpetrator(s) of the terrorist attacks we found:
+- 47.25% are "Unknown";
+- 0.56% are classified as either "Other" or "Unaffiliated Individual(s)";
+- 52.19% are terrorist groups.
+
+Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who's the responsible for it.
+In order to better understand and study the terrorist groups, we analyzed the union set of the top 30 groups with more incidents, more killings active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations.
+
+
+### 1.2. Who are they? Where are they from? Do they act in groups? Are they working alone?
+
+## Who are they?
+In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
+
+## Where are they from?
+Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
+
+## Do they act in groups? Are they working alone?
+Regarding the median number of perpetrators, Central America and Caribbean have the highest value (15). However it's interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. X)
+
+## Which kind of attack do they use? Does the type of attack depend on the group?
+
+In fig. X it's possible to notice that bombings and armed assaults are the most frequent types of attacks. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible (fig. X). However, there's variability between the groups, especially regarding the percentage of Armed Assaults, Assassinations, Bombings and Hostage Takings.
+
+## Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
+
+In fig. X, we can notice that explosives and firearms ar the most used weapons. When analyzing this frequency in the top 15 groups with more incidents, the pattern is still visible. Most of the groups have at least 50% of their attacks being associated with explosives (especially the Islamic State) (fig. X).
+
+When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
+
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
 Clustering methodology: K-means clustering. 
