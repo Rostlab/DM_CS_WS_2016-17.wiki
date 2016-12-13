@@ -142,7 +142,12 @@ c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami
 (Number of events for this category is low ~100)
 Majority of these attacks can be observed in North America, Europe and Bangladesh. 
 
+We try to test if this clusters are uniformly distributed all over the globe (Video 1).
+ 
+#####Video 1 - Geographical distribution of the clusters based on Weapons used.
 [![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
+
+In general the three clusters are common all over the globe. However, we can see that Incendiary Users  are less common in South America.
 
 #### 1.2.2 Clustering based on Attack type 
 The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
