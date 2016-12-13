@@ -34,7 +34,7 @@ using "avaliable"
 
 using "*"  - a punctuation marker found in the ads
 
-* free weekly cleaning service or make the heart of the heart of the heart of the heart of the 
+    * free weekly cleaning service or make the heart of the heart of the heart of the heart of the 
 
 Unfortunately, using the most common word generally resulted in a loop as seen above, mostly at "a large reception room" or " the heart of".  We are looking to next base the text generation randomly over available words but this will have to be weighted accordingly.  At the moment we are deciding how to accurately weigh following words and how to combine bigrams and/or trigrams so that the generated descriptions will make sense.
 
