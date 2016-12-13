@@ -91,6 +91,12 @@ The rows of the correlation matrix consists of mainly the absolute and relative 
 
 Furthermore, we have created 16 maps, each of which visualizes the distribution of a specific crime type per 10.000 person in every local authority in the UK. The following two maps for example show the distribution of the crime types “anti social behaviour” and “Vehicle Crime” (link) 
 
+1. Anti Social behaviour per 10.000 person: 
+![anti social behaviour](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/anti_social_per_10000_persons.png)
+
+2. Vehicle Crime per 10.000 person: 
+![anti social behaviour](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/vehicle_crime_per_10000_persons.png)
+
 Based on the correlation matrix and the crime type maps we still can’t conduct any direct statements. Yet we believe that they shall serve the new, location based, prediction goals. 
 
 ## MonetDB and Rapidminer
@@ -110,6 +116,7 @@ It was a pleasant surprise! Even our machines have not more than 16 GB main memo
 
 
 ## Next steps
-* Location based analysis and predictions: so far we had crime types in the center of our project. Now, we will work on new approach, namely location based. 
-* Data transformation: In order to fulfill the location based approach, we will work on the possible feature transformation. 
+* Analysis and predictions from a new angle - namely location based:
 
+As the results of the random tree showed us, the available input features are not sufficient enough to predict crime outcome types. So far we had crime types in the center of our project. Now, with the help of the aggegated crime and demographic data about the different location granularities, we will shift our focus to location based analysis and predictions. 
+* Data transformation: In order to fulfill the location based approach, we will work on the possible feature transformation and data preperation.
