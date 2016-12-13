@@ -32,7 +32,7 @@ Regarding to the perpetrator(s) of the terrorist attacks we found:
 - 0.56% are classified as either "Other" or "Unaffiliated Individual(s)";
 - 52.19% are terrorist groups.
 
-Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who's the responsible for it.
+Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who is the responsible for it.
 
 Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and more active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians).
 
