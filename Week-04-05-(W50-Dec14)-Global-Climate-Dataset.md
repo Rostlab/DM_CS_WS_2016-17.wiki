@@ -51,6 +51,9 @@ We decided then to visualize the feature of TAVG_new (that is the average of TMI
 ![](https://raw.githubusercontent.com/magiob/DataMining/f29867927cff7c50ddc46b99aea36c6b693fcd18/avgtempwien.jpg)
 *Average temperature for Wien dataset*
 
+We can see that from 1960 there is a steady rise in the average temperature. This id s threat to the snow-dependent winter tourism industry of Austria. The snow melts faster and the number of ski days decrease (snow depth ≥
+30 cm). As a result snowmaking is required to balance the negative impacts. However this is still not enough as cannons cannot produce enough amount of snow for a warming higher of 2 degrees. A 2 degrees warming warming would halve the number of naturally snow reliable ski areas, and with a 4 degrees warming, expected for the end of 21st century, only a very small proportion of ski areas would remain [5].
+
 
 
 
@@ -68,3 +71,4 @@ Daily (GHCN-Daily), Version 3. [indicate subset used following decimal,
 e.g. Version 3.12]. NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ
 3. http://data.worldbank.org
 4. http://sphweb.bumc.bu.edu/otlt/MPH-Modules/BS/BS704_Multivariable/BS704_Multivariable5.html
+5. Climate change impacts on Austrian ski areas, Robert Steiger & Bruno Abegg ([Link](http://www.zobodat.at/pdf/IGF-Forschungsberichte_4_0288-0297.pdf))
