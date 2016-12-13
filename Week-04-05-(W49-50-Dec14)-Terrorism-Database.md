@@ -109,18 +109,18 @@ Here, Weapons types are considered over different regions of the world. We wante
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
 
 As we can see, weapons associated with major regions are:
-* Australasia & Oceania :- Incendiary/Firearms
-* Central America & Caribbean :- Melee and Incendiary/Firearms
-* North America :- Incendiary/Firearms
-* South America :- Incendiary/Firearms and Explosives/Bombs/Dynamite
-* East Asia :- Melee and Explosives/Bombs/Dynamite
-* Southeast Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
-* South Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
-* Central Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
-* Western Europe :- Mixed
-* Eastern Europe :- Explosives/Bombs/Dynamite
-* Middle East & North Africa :- Incendiary/Firearms and Explosives/Bombs/Dynamite
-* Sub‐Saharan Africa :- Incendiary/Firearms
+* **Australasia & Oceania** :- Incendiary/Firearms
+* **Central America & Caribbean** :- Melee and Incendiary/Firearms
+* **North America** :- Incendiary/Firearms
+* **South America** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* **East Asia** :- Melee and Explosives/Bombs/Dynamite
+* **Southeast Asia** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* **South Asia** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* **Central Asia** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* **Western Europe** :- Mixed
+* **Eastern Europe** :- Explosives/Bombs/Dynamite
+* **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* **Sub‐Saharan Africa** :- Incendiary/Firearms
 
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
