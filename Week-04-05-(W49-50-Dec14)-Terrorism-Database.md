@@ -124,7 +124,7 @@ Clustering methodology: K-means clustering.
 Processing of raw data: 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
 K-means clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. 
 
-#### 1.2.1 Based on Weapons Used 
+#### 1.2.1 Clustering based on Weapons Used 
 [**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
 ![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
 
@@ -142,7 +142,7 @@ Majority of these attacks can be observed in North America, Europe and Banglades
 
 [![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
 
-#### 1.2.2 Based on Attack type 
+#### 1.2.2 Clustering based on Attack type 
 The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
 ![Description of cluster centers](http://i.imgur.com/aftVEPB.png)
 
@@ -163,7 +163,7 @@ Majority of these groups operate in Europe and North America.
 
 [![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
-#### 1.2.3 Based on Target type 
+#### 1.2.3 Clustering based on Target type 
 [**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
 ![Description of cluster centers](http://i.imgur.com/LbYBZxp.png)
 
@@ -195,7 +195,7 @@ There are very few events in this cluster, majority of which occur in Eastern Eu
 
 [![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
 
-### 1.2 - Geo-Referential Analysis 
+### 1.3 - Geo-Referential Analysis 
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 
