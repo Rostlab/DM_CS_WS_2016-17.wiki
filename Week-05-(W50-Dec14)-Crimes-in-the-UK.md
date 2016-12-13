@@ -76,28 +76,22 @@ We discovered a bug in our python code that resulted this high, yet false, predi
 We suspected that one can’t properly predict a crime outcome based on the data we have, which doesn’t include essential information about the crime like: Perpetrator’s and victim’s age, ethnicity, criminal and psychological history, witness statements, etc.. . This first prediction experiment confirmed that there are no correlation between the input features and the crime outcome. However, it was interesting to observe that the implemented random forest was not able to reach 65% accuracy (since 65% of the outcome type is “Investigation complete”), but Rapidminer was able to reach this expected number. 
             
 ## Data analysis from a new angle
+Since that predicting crime outcome is not feasible with the current data, at least in the current form, the newly added demographic data about local authorities in section 1 gave us the opportunity to look at our data from a different angle - namely location based. 
 
-The new data we added gave us many interesting correlation possibilities. 
-Firstly, we had to prepare our data for the correlation. Therefore, we aggregated our data by local authorities. This means that each row in our table represents statistics from one local authority. The computed table has 175 attributes that have their meaning explained in our [TODO:]. 
+This week we computed the Correlation matrix with the following rows that represents data about the different granularity levels:
+* 500 m around crime:
+ * Average number of stop and searches broken down to outcome types, age ranges
+ * Average number of POI broken down into the different categories
+* Post code areas:
+ * Average number of crimes in postcode areas broken down to crime types
+* Local authority:
+ * Average of demographic information introduced in section 1
 
-We correlated the number of different crime types in a local authorities area with the data from the table described above.We computed the correlation for both the absolut number of each crime type and the number of each crime type pro 10000 persons. To compute the table we used RapidMiner. Our correlation table can be seen here [TODO: upload table]
+The rows of the correlation matrix consists of mainly the absolute and relative (per 10.000) number of each crime type. To compute the table we used RapidMiner. Our correlation table can be seen here (link). For example the table shows a high correlation (~0.8) between average number of Points of Interest and the number of crimes per 10.000 persons. It’s surely not a surprise. Furthermore, the table also shows a very strong correlation (~0.9) between the number of males in local authorities and the absolute number of crimes. However, by considering the number of crimes per person and not the absolute number, it shows a non significant correlation of 0.15
 
-It can be observed, that usually the correlation values for the crime types pro 10000 persons are smaller than the absolute values. The generated table still needs to be refined by transforming (merging) some of the attributes.
-The following observations can be made from the generated correlation_matrix :
-* having more cars is negatively correlated the number of crimes.
+Furthermore, we have created 16 maps, each of which visualizes the distribution of a specific crime type per 10.000 person in every local authority in the UK. The following two maps for example show the distribution of the crime types “anti social behaviour” and “Vehicle Crime” (link) 
 
-      Interpretation: People in these areas could have more prosperous live than in other regions and thei are not so predisposed to do a crime
-* shopping POIs are positively correlated with rubbery  
-* number of POIs is positively correlated with the number of crimes
-* more people in their twenties is positively correlated with the number of bicycle thefts.
-* the number of christian people is positively with number_criminal_damage[TODO:replace with meaning]
-* Chinese ethnicity is positively correlated with the number of crimes
-
-
-MAP Observations:
-inspect possession_weapons_per_1000_persons.png one city very dark
-
-More anti_social behavior in northern UK: anti_social_per_10000_persons.png
+Based on the correlation matrix and the crime type maps we still can’t conduct any direct statements. Yet we believe that they shall serve the new, location based, prediction goals. 
 
 ## MonetDB and Rapidminer
 
