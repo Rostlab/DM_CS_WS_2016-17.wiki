@@ -75,22 +75,28 @@ In fig. 6, we can notice that explosives and firearms are the most used weapons.
 #####Figure 7 - Types of weapons in each terrorist group.
 [![ScreenShot](http://i.imgur.com/WnlaHHP.png)](http://i.imgur.com/WnlaHHP.png)
 
-When analyzing the association between the attack types and the weapon types (fig. 8) it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
+When analyzing the association between the attack types and the weapon types (fig. 8) it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios. The types that belong to this cluster are: Hostage Taking, Hijacking, Assassination and Armed Assault.
 
 #####Figure 8 - Interaction between the attack types and the weapon types.
 [![ScreenShot](http://i.imgur.com/O4bSgvH.png)](http://i.imgur.com/O4bSgvH.png)
 
+### Do they commit suicide? Does commiting suicide depends on the type of attack or group?
 
-
-### Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
-
-By looking at the data, we concluded that in 4% of the attacks at least one perpetrator commited suicide. In fig. X it's visible that the attacks that involve more suicidal attacks are:
+By looking at the data, we concluded that in 4% of the attacks at least one perpetrator commited suicide. In fig. 9 it's visible that the type of attacks that involve more suicides are:
 - Bombings
 - Hostake Takings
 - Hijacking (of vehicles)
 - Assassinations
 
-Regarding the type of weapons involved in suicidal attacks (fig. X), we conclude that Vehicles (excluding car bombs or truck bombs) and explosives are the most used.
+#####Figure 9 - Percentage of suicide by attack type.
+[![ScreenShot](http://i.imgur.com/2hpxHlp.png)](http://i.imgur.com/2hpxHlp.png)
+
+Regarding the type of weapons involved in suicidal attacks (fig. 10), we concluded that Vehicles (excluding car bombs or truck bombs) and explosives have the greatest rates of suicides.
+
+#####Figure 10 - Percentage of suicide in weapon.
+[![ScreenShot](http://i.imgur.com/pH1wowF.png)](http://i.imgur.com/pH1wowF.png)
+
+
 
 In terms of terrorist groups, fig. X illustrates the groups with more than 1 incident that have higher percentage of suicides. We conclude by manual inspection that almost all of them operate in the Middle East region.
 
