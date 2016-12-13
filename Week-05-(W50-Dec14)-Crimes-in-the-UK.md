@@ -57,10 +57,10 @@ We discovered a bug in our python code that resulted this high, yet false, predi
 2. Enrichment of the data:
  * Input - categorial features: Crime type, postcode, local authority name
  * Input - 174 numerical features:
-  * Number of stop and searches within 500m broken down by outcome type, ethnicity, person and vehicle searches.
-  * Number of Points within 500m of Interest broken by the respective types.
-  * Number of crimes in the respective postcode area broken by crime types
-  * Demographic information in the respective local authority as mentioned in section 1
+    * Number of stop and searches within 500m broken down by outcome type, ethnicity, person and vehicle searches.
+    * Number of Points within 500m of Interest broken by the respective types.
+    * Number of crimes in the respective postcode area broken by crime types
+    * Demographic information in the respective local authority as mentioned in section 1
  * Prediction goal: crime outcome
  * Sample size: first we executed the script on the whole dataset ( ~ 35 Million samples). However, after receiving a memory error on the server, we drawn a sample of 5 Million entries
 
