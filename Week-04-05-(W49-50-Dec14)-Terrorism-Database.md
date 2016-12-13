@@ -37,10 +37,10 @@ Based on this, we can conclude that in ~48% of the attacks it's not possible to 
 Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and more active during the largest periods of time for each region. This originated a list of 403 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians).
 
 ### Who are they?
-In fig. X it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
+In fig. 1 (click on images to zoom in) it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable, both with more than 4000 incidents confirmed.  
 
-[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
 #####Figure 1 - Top 15 groups with more incidents
+[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
 
 ### Where are they from?
 Regarding the countries with more incidents registered, fig. X indicates that Afghanistan, Peru and Colombia distanciate from the other ones. This could be related to the high number of incidents from the Taliban (Afghanistan) and Shining Path (Path).
