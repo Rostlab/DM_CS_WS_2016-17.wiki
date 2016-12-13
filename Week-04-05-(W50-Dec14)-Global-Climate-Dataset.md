@@ -46,7 +46,8 @@ We estimated the standard deviation per year for the features of the cities exam
 *Standard deviation for Wien dataset*
 
 Following as presented during previous week, we are following the option of interpolation with spline of order 2 to fill in the missing values in our data.
-We decided then to visualize the feature of TAVG_new (that is the average of TMIN and TMAX) for Wien to observe the trend.
+We decided then to visualize the feature of TAVG_new (that is the average of TMIN and TMAX) to observe the trend. We present the graph for the city of Wien.
+
 ![](https://raw.githubusercontent.com/magiob/DataMining/f29867927cff7c50ddc46b99aea36c6b693fcd18/avgtempwien.jpg)
 *Average temperature for Wien dataset*
 
