@@ -10,7 +10,7 @@
 
 # Weekly work 
 
-# 1 - Groups of Terrorists description
+# 1 - Terrorism perpetrators description
 
 ### 1.1 - Research Questions
 
