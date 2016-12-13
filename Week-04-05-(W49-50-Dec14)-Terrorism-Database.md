@@ -93,20 +93,28 @@ By looking at the data, we concluded that in 4% of the attacks at least one perp
 
 Regarding the type of weapons involved in suicidal attacks (fig. 10), we concluded that Vehicles (excluding car bombs or truck bombs) and explosives have the greatest rates of suicides.
 
-#####Figure 10 - Percentage of suicide in weapon.
+#####Figure 10 - Percentage of suicide in each weapon type.
 [![ScreenShot](http://i.imgur.com/pH1wowF.png)](http://i.imgur.com/pH1wowF.png)
 
+In terms of terrorist groups, fig. 11 illustrates the top 15 groups with more than 1 incident that attack more with suicide. We conclude by manual inspection that almost all of them operate in the Middle East region.
 
-
-In terms of terrorist groups, fig. X illustrates the groups with more than 1 incident that have higher percentage of suicides. We conclude by manual inspection that almost all of them operate in the Middle East region.
+#####Figure 11 - Top 15 groups that attack more with suicide.
+[![ScreenShot](http://i.imgur.com/18a2zxO.png)](http://i.imgur.com/18a2zxO.png)
 
 ### Are they captured? Does this depends on the region?
+In terms of capture rates (fig. 12), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
 
-In terms of capture rates (fig. X), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
+#####Figure 12 - Percentage of suicide in each weapon type.
+[![ScreenShot](http://i.imgur.com/bnmZ9EK.png)](http://i.imgur.com/bnmZ9EK.png)
 
 ### Are there terrorist groups more successful in theirs attack?
 
-Regarding the success rates we concluded that 32% of the terrorist have a success rate higher than 95%. In fig. X when can observe the 10 terrorist groups with 5 incidents or more, which indicates that usually the terrorist have a high percentage of successful attacks, with only 2 groups having a success rate less than 50%
+Regarding the success rates we concluded that 32% of the terrorist have a success rate higher than 95%. In fig. 13 when can observe the 10 terrorist groups with 5 incidents or more, which indicates that usually the terrorist have a high percentage of successful attacks, with only 2 groups having a success rate less than 50%
+
+#####Figure 13 - Groups with lower success rates.
+[![ScreenShot](http://i.imgur.com/IShCflu.png)](http://i.imgur.com/IShCflu.png)
+
+In future analysis we can check if these terrorist groups verify other common properties.
 
 ### 1.4 - Geo-Referential Analysis 
 
