@@ -49,7 +49,13 @@ Following as presented during previous week, we are following the option of inte
 We decided then to visualize the feature of TAVG_new (that is the average of TMIN and TMAX) to observe the trend. We present the graph for the city of Wien.
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/f29867927cff7c50ddc46b99aea36c6b693fcd18/avgtempwien.jpg)
+*City based climatic describtion of Austria
+![] 
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
+
+
 *Average temperature for Wien dataset*
+
 
 We can see that from 1960 there is a steady rise in the average temperature. This id s threat to the snow-dependent winter tourism industry of Austria. The snow melts faster and the number of ski days decrease (snow depth ≥
 30 cm). As a result snowmaking is required to balance the negative impacts. However this is still not enough as cannons cannot produce enough amount of snow for a warming higher of 2 degrees. A 2 degrees warming warming would halve the number of naturally snow reliable ski areas, and with a 4 degrees warming, expected for the end of 21st century, only a very small proportion of ski areas would remain [5].
