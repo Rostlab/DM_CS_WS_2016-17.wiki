@@ -28,7 +28,15 @@ We are looking into generating a property description through the use of Bigrams
 
     The property is a large reception room , a large reception room , a large reception room , a large 
 
-Unfortunately, using the most common word generally resulted in a loop as seen above.  We are looking to next base the text generation randomly over available words but this will have to be weighted accordingly.
+using "avaliable"
+
+    avaliable now . The property is a large reception room , a large reception room , a large reception room 
+
+using "*"  - a punctuation marker found in the ads
+
+* free weekly cleaning service or make the heart of the heart of the heart of the heart of the 
+
+Unfortunately, using the most common word generally resulted in a loop as seen above, mostly at "a large reception room" or " the heart of".  We are looking to next base the text generation randomly over available words but this will have to be weighted accordingly.  At the moment we are deciding how to accurately weigh following words and how to combine bigrams and/or trigrams so that the generated descriptions will make sense.
 
 ### Trigrams
 Continuing with the analysis on N-grams of the property descriptions, we have started to analyze Trigrams.  Because of the common occurrence of stopwords as the N-grams get larger, the frequency distribution with built with the stopwords.   The table as follows include stopwords but do not include punctuation.
@@ -47,6 +55,8 @@ Continuing with the analysis on N-grams of the property descriptions, we have st
 | to offer this        | 4239      |
 
 As one can observe the frequency of the most common trigrams are much lower than that of the bigrams.  Also it can be noted that our predictions of common trigrams such as "fully fitted kitchen" or "two double bedrooms" from analyzing the bigrams are correct.
+
+With information from bigrams of the previous week (without stopwords) and this week's trigrams, it can be seen that more or less the same information is apparent.  What is new, however, is that it is important for the listing to be "in the heart of [London, or specific neighborhood]".
 
 ### Outlooks
 We hope to be able to use these bigram and trigram analysis to generate some ideal property descriptions.  
