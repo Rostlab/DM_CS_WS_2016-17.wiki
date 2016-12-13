@@ -39,6 +39,7 @@ London's Real Estate market is known famously for it's non-stop increasing price
 * [[Week 04/05 (W49/50 Dec7/Dec14) London RE]] -- Main findings:
   * New features developed.
   * There are some problems being faced due to the factor of human entry into the descriptions.
+  * Further analysis on Bigrams and initial looks at Trigrams.
 
 ## Long Description
 
