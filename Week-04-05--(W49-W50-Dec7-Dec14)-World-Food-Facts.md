@@ -1,6 +1,6 @@
 # 0 - Summary
 
-We looked into ratios between column entries to find numbers that are unique to candy in order to find more candy.
+We looked into ratios between column entries to find numbers that are unique to candy in order to find more candy and looked into specific types of candy to make finding more easier.
 
 
 # 1. Weekly Work
