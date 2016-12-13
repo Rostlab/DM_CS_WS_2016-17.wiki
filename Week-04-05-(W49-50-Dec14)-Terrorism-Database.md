@@ -168,7 +168,7 @@ b. **Armed Assaulters:** Taliban, Boko Haram, Communist Party of India - Maoist 
 
 Geographically these groups attack regions in Middle East and South Asia, East Europe, and South and Central Africa
 
-c. M**ixed (Most frequent style - Assassinations):** Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP).
+c. **Mixed (Most frequent style - Assassinations):** Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP).
 
 Most groups target Europe (especially Northern Europe), East Africa, East Asia and Northern South America
 
