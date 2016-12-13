@@ -38,7 +38,15 @@ However, we also have a second dataset concerning Wien. The missing values matri
 ![](https://raw.githubusercontent.com/magiob/DataMining/fe2578054e2271abaef2228def4dde45a535df5f/Screenshot%20from%202016-12-13%2000-47-13.png)
 *Missing values matrix for a second Wien dataset*
 
-Therefore, it is wise to merge these two datasets since they refer to the same city.
+Therefore, it is wise to merge these two datasets since they refer to the same city. At the same time we observe that TAVG feature which is the average temperature has mostly missing values. Thus, we decided to make use of the TMAX and TMIN, which are the maximum and minimum temperatures respectively to compute a new average temperature. We did this for all the cities included in the data.
+
+We estimated the standard deviation per year for the features of the cities examined. Following we present the table with the standard deviation values for each feature year-wise for the city of Wien for the years 1986, 1992, 1998, 2004, 2010, 2016 (starting from bottom to top on the table)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/4dec8928b9151d79629fdb4893003b38c7b2e7da/Screenshot%20from%202016-12-13%2001-02-49.png)
+*Standard deviation for Wien dataset*
+
+
+
 
 
 
