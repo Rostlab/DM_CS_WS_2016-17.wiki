@@ -100,3 +100,17 @@ inspect possession_weapons_per_1000_persons.png one city very dark
 More anti_social behavior in northern UK: anti_social_per_10000_persons.png
 
 ## MonetDB and Rapidminer
+
+#### MonetDB
+
+Since this week, our dataset has a volume of about 35 GB (as CSV file) in a single table - that is quite a challenge for our own machines with 8 to 16 GB RAM. Although our scripts to generate map illustrations or to do intelligent things (e.g., decision trees) are written in Python, our main tool to transform and analyze the data is a relational database.
+
+Started with MySQL in the first week, we recognized soon, that it did not fulfill our requirements:[ we could not even join two of our initial tables.](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-01-%28W46-Nov16%29-Crimes-in-the-UK#problems-with-mysql) Therefore, we have used PostgreSQL in the 2. and 3. week. With it, [we could perform some spatial joins](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-02-(W47-Nov23)-Crimes-in-the-UK#computing-number-of-stop-and-searches-and-points-of-interest-surrounding-crimes) and do all joins and group by/aggregations we wanted to; but it was slow. We needed about a half hour to import or export our data set, often also up to a half hour for simple group bys, and 6-8 hours to fill a new table with joined data. That made it very hard for us to define our analysis-questions and to answer them in the same meeting - even if the meetings took a complete day.
+
+*MonetDB - our third database management system.* But now, we think that we have found the solution. As we have learned in our database lectures, we knew the advantages of column stores for analytical queries. Therefore, we decided to try [MonetDB](https://www.monetdb.org/Home), that uses such a column store and techniques like "vector at a time" instead of "tuple at a time" and seems to be optimized for data mining problems.
+
+It was a pleasant surprise! Even our machines have not more than 16 GB main memory, MonetDB showed a much better performance than PostgreSQL. We were able to export and import our dataset in about 4 minutes, and the most aggregation queries only took under a minute. It has not the broad range of features of a MySQL or PostgreSQL database or a own GUI, but all functions we need. Therefore, we hope that it would be able to have it on the server machine and also recommend the other groups to give MonetDB a try.
+
+
+#### Rapidminer
+
