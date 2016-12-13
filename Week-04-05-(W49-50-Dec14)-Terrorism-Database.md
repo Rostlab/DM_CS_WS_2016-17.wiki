@@ -88,15 +88,15 @@ This time we considered the **Type of Weapons** used by Terrorists. They are bro
 * Unknown
 
 #### Weapons Overview
-Here, Biological','Chemical','Radiological','Nuclear' are considered as one group namely 'Biological/Chemical'.
+**Here,** 'Biological','Chemical','Radiological','Nuclear' are considered as one group namely 'Biological/Chemical'.
 
 [![ScreenShot](http://i.imgur.com/wuq6Ndt.png)](https://www.youtube.com/watch?v=NpMuvvPH71w)
 
-As we can see, the weapons that are used mainly are:
-*** Explosives/Bombs/Dynamite**
-*** Firearms**
-*** Incendiary**
-*** Melee**
+**As we can see, the weapons that are used mainly are:**
+* Explosives/Bombs/Dynamite
+* Firearms
+* Incendiary
+* Melee
 
 #### Distribution of Weapons over different types
 A different view for the above analysis.
