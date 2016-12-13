@@ -63,6 +63,9 @@ Finally, we estimated the % of change in variables from 1960 to 2016. We filtere
 
 
 ## 6 - Next Week Goals
+* Try new analysis tools for Austria data
+* Improve visualization, attempt in-map visualization
+* Extend features analysis
 
 ## 7 - Presentation Link
 
