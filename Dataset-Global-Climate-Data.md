@@ -39,7 +39,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Correlation of GCD and WB features
 
 * [[Week 04 05 (W50 Dec14) Global Climate Dataset]] -- Main findings:
-
+  * Analysis of Austria data
+  * Merging of all data related to Austria into one dataset
+  * Correlation analysis
 
 ## Long Description
 
