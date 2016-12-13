@@ -57,6 +57,8 @@ We can see that from 1960 there is a steady rise in the average temperature. Thi
 Following we merged the common datasets for the same cities. These were Wien, Sonnblick and St. Poelten. We had to set a common index of dates YYYY.MM.DD (Years.Months.Days) and the concatenate them column-wise and at the same time estimating the mean value for each feature. In case of nan we keep the existing value of one of the datasets. Further we converted all cities daily data to yearly and concatenated them into a single dataframe.
 Then we extracted data related to Austria from the WB dataset and concatenated them into the same dataframe. Eventually we have a 162x150 matrix with all features per year with 69% total missing values.
 
+Finally, we estimated the % of change in variables from 1960 to 2016. We filtered them for a degree of change greater than 30%. We observe that HFC gas emissions, CO2 emissions, and other greenhouse gas emissions have gone through a huge increase in that specific time frame. These emissions are directly related to the climate change and could be a possible cause. Particularly for HFC gas there are various reports about its dangers. These gases may make up a small percentage of the emissions society generates, but they pack a devastating punch when released. The threat level for each of these gases varies based on several factors, most notably their lifetime in the atmosphere and their potential to influence global warming . Reducing the emissions of those gases in addition to those from carbon dioxide is critical to achieving a stable climate [6]. In addition to this, the effect of adding man-made CO2 is predicted in the theory of greenhouse gases. This theory was first proposed by Swedish scientist Svante Arrhenius in 1896, based on earlier work by Fourier and Tyndall. Many scientist have refined the theory in the last century. Nearly all have reached the same conclusion: if we increase the amount of greenhouse gases in the atmosphere, the Earth will warm up [7].
+
 ## 5 - Correlation Analysis
 
 
@@ -75,3 +77,5 @@ e.g. Version 3.12]. NOAA National Climatic Data Center. http://doi.org/10.7289/V
 3. http://data.worldbank.org
 4. http://sphweb.bumc.bu.edu/otlt/MPH-Modules/BS/BS704_Multivariable/BS704_Multivariable5.html
 5. Climate change impacts on Austrian ski areas, Robert Steiger & Bruno Abegg ([Link](http://www.zobodat.at/pdf/IGF-Forschungsberichte_4_0288-0297.pdf))
+6. HFCs? Curbing Them Is Key to Climate-Change Strategy (Op-Ed), Hallie Kennan, Energy Innovation: Policy and Technology ([Link](http://www.livescience.com/38519-refrigerant-hfcs-devastating-to-climate.html))
+7. How do we know more CO2 is causing warming? ([Link](https://www.skepticalscience.com/empirical-evidence-for-co2-enhanced-greenhouse-effect.htm))
