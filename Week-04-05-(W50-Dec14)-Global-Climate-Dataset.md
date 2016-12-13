@@ -78,8 +78,27 @@ What we can see here is a variation of four climatic features along the years fr
 
 
 ## 5 - Correlation Analysis
-
-
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/2.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/3.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/4.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/6.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/7.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/8.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/9.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/10.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/11.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/12.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/13.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/14.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/15.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/16.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/17.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/18.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/19.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/20.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/21.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/22.jpg)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder/23.jpg)
 ## 6 - Next Week Goals
 * Try new analysis tools for Austria data
 * Improve visualization, attempt in-map visualization
