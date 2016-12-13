@@ -19,6 +19,10 @@ However, only about 35% of our listings contained area measurements in the descr
 
 ## Description Analysis
 
+## Significance
+Analyzing the significant content of the individual descriptions (i.e. non stopwords), it was found that around an average of **63%** of the descriptions are significant.  What was defined as stopwords were taken from the list included in the NLTK.  
+
+
 ## Bigrams
 
 
