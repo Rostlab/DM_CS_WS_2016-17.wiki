@@ -125,20 +125,20 @@ The clustering algorithm was applied on the group profiles with different values
 
 #### 1.2.1 Clustering based on Weapons Used 
 
-In the fig. 14 we can see that the groups can be classified into 3 major categorie based on the type of weapon eapon more used.
+In the fig. 14 we can see that the groups can be classified into 3 major categories based on the type of weapons more used.
 
 #####Figure 14 - Clusters found based on Weapons used.
 [![ScreenShot](http://i.imgur.com/hYyVALT.png)](http://i.imgur.com/hYyVALT.png)
 
 The clusters formed are:
 
-a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
+a. **Firearms Users:** Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
 The major areas where these groups (as seen in the video below) operate are South Asia, Central and Middle East Asia, Central Africa and Eastern Europe.
 
-b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC).
+b. **Explosives Users:** Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC).
 The major areas of operation for these groups are South America, Middle East and South Asia and Europe.
 
-c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
+c. **Incendiary Users:** Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
 (Number of events for this category is low ~100)
 Majority of these attacks can be observed in North America, Europe and Bangladesh. 
 
