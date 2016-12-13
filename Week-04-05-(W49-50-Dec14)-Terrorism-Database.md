@@ -75,7 +75,12 @@ In fig. 6, we can notice that explosives and firearms are the most used weapons.
 #####Figure 7 - Types of weapons in each terrorist group.
 [![ScreenShot](http://i.imgur.com/WnlaHHP.png)](http://i.imgur.com/WnlaHHP.png)
 
-When analyzing the association between the attack types and the weapon types it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
+When analyzing the association between the attack types and the weapon types (fig. 8) it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios: Hostage Taking, Hijacking, Assassination and Armed Assault.
+
+#####Figure 8 - Interaction between the attack types and the weapon types.
+[![ScreenShot](http://i.imgur.com/O4bSgvH.png)](http://i.imgur.com/O4bSgvH.png)
+
+
 
 ### Do they commit suicide? Ddoes commiting suicide depends on the type of attack or group?
 
