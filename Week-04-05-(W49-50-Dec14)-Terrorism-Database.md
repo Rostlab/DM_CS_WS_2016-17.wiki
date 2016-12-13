@@ -10,7 +10,7 @@
 
 # Weekly work 
 
-# 1 - Groups of terrorists description
+# 1 - Groups of Terrorists description
 
 ### 1.1 - Research Questions
 
@@ -72,7 +72,7 @@ Regarding the success rates we concluded that 32% of the terrorist have a succes
 
 With the Geo-referential Analysis, our goal is to consider the interaction of different attributes and we tried to visualize it in a map over some **Animation/Video**.  
 
-This time we considered the Type of Weapons used by Terrorists. They are broadly classified into 13 categories:
+This time we considered the **Type of Weapons** used by Terrorists. They are broadly classified into 13 categories:
 * Biological
 * Chemical
 * Radiological
@@ -87,17 +87,40 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 * Other
 * Unknown
 
-#### 1.4.1 Weapons Overview
+#### Weapons Overview
+Here, Biological','Chemical','Radiological','Nuclear' are considered as one group namely 'Biological/Chemical'.
 
 [![ScreenShot](http://i.imgur.com/wuq6Ndt.png)](https://www.youtube.com/watch?v=NpMuvvPH71w)
 
-#### 1.4.2 Weapons per type
+As we can see, the weapons that are used mainly are:
+* Explosives/Bombs/Dynamite
+* Firearms
+* Incendiary
+* Melee
+
+#### Distribution of Weapons over different types
+A different view for the above analysis.
 
 [![ScreenShot](http://i.imgur.com/hR0qeBd.png)](https://www.youtube.com/watch?v=7gZhlNiTIYg)
 
-#### 1.4.3 Weapons per region
+#### Weapon types associated with different regions
+Here, Weapons types are considered over different regions of the world. We wanted to see if a certain weapon is used extensively in a certain region, or if the certain weapon is easily available in a region and so on.
 
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
+
+As we can see, weapons associated with major regions are:
+* Australasia & Oceania :- Incendiary/Firearms
+* Central America & Caribbean :- Melee and Incendiary/Firearms
+* North America :- Incendiary/Firearms
+* South America :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* East Asia :- Melee and Explosives/Bombs/Dynamite
+* Southeast Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* South Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* Central Asia :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* Western Europe :- Mixed
+* Eastern Europe :- Explosives/Bombs/Dynamite
+* Middle East & North Africa :- Incendiary/Firearms and Explosives/Bombs/Dynamite
+* Sub‐Saharan Africa :- Incendiary/Firearms
 
 ### 1.5 Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups, we performed clustering based on various parameters. 
