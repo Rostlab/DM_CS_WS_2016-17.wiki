@@ -99,14 +99,6 @@ This time we considered the Type of Weapons used by Terrorists. They are broadly
 
 [![ScreenShot](http://i.imgur.com/6pJM7Mb.png)](https://www.youtube.com/watch?v=-awiGLQsHdQ)
 
-#### 1.4.4 Clustering-Weapons
-
-[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
-
-#### 1.4.5 Clustering-Attacks
-
-[![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
-
 #### 1.4.6 Clustering-Targets
 
 [![ScreenShot](http://i.imgur.com/5XwHvVP.png)](https://www.youtube.com/watch?v=C5wBEcp6vTo)
@@ -123,12 +115,17 @@ K-means clustering algorithm was applied on the group profiles with different va
 
 We can classify the groups into 3 major categories (with some of the major groups):
 
-a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
+a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
+The major areas where these groups (as seen in the video below) operate are South Asia, Central and Middle East Asia, Central Africa and Eastern Europe.
 
-b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC)
+b. Explosives Users: Taliban, Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front (FMLN), Revolutionary Armed Forces of Colombia (FARC).
+The major areas of operation for these groups are South America, Middle East and South Asia and Europe.
 
 c. Incendiary Users: Sandinista National Liberation Front (FSLN), Muttahida Qami Movement (MQM), Animal Liberation Front (ALF), Earth Liberation Front (ELF), Jamaat-E-Islami (Bangladesh)
 (Number of events for this category is low ~100)
+Majority of these attacks can be observed in North America, Europe and Bangladesh. 
+
+[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
 
 #### 1.5.2 Based on Attack type 
 The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack type are described below. 
@@ -137,13 +134,19 @@ The [**cluster centers**](http://i.imgur.com/aftVEPB.png) based on the attack ty
 We can classify the groups into 4 major categories (with some of the major groups):
 
 a. Bombers: Shining Path (SL), Islamic State of Iraq and the Levant (ISIL), Farabundo Marti National Liberation Front, Basque Fatherland and Freedom (ETA), National Liberation Army of Colombia (ELN)
+Frequent geographical regions where such attacks are conducted include Middle, South and South East Asia, South America and Europe.
 
 b. Armed Assaulters: Taliban, Boko Haram, Communist Party of India - Maoist (CPI-Maoist), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE)
+Geographically these groups attack regions in Middle East and South Asia, East Europe, and South and Central Africa
 
 c. Mixed (Most frequent style - Assassinations): Revolutionary Armed Forces of Colombia (FARC), Irish Republican Army (IRA), New People's Army (NPA), Al-Shabaab, Al-Qaida in the Arabian Peninsula (AQAP)
+Most groups target Europe (especially Northern Europe), East Africa, East Asia and Northern South America
 
 d. Infrastructure/Facility Attackers: Animal Liberation Front (ALF), Earth Liberation Front (ELF), United Front for Democracy Against Dictatorship, Independent Armed Revolutionary Commandos (CRIA), Senki ("Battle Flag")
 (Number of events is low ~100)
+Majority of these groups operate in Europe and North America. 
+
+[![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
 #### 1.5.3 Based on Target type 
 [**Here**](http://i.imgur.com/LbYBZxp.png) we describe the cluster centers formed based on the target type.
