@@ -116,8 +116,6 @@ Regarding the success rates we concluded that 32% of the terrorist have a succes
 
 In future analysis we can check if these terrorist groups verify other common properties and belong to one cluster.
 
-
-
 ### 1.2 Exploratory Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters: 
 - Clustering methodology - K-means clustering. 
@@ -126,10 +124,13 @@ Using the reduced set of interesting terrorist groups (N=403), we performed clus
 The clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. Several different approaches were tested. We present the results found in the next subchapters. 
 
 #### 1.2.1 Clustering based on Weapons Used 
-[**Below**](http://i.imgur.com/hYyVALT.png) we see the description of the cluster centers. 
-![Description of cluster centers](http://i.imgur.com/hYyVALT.png)
 
-We can classify the groups into 3 major categories (with some of the major groups):
+In the fig. 14 we can see that the groups can be classified into 3 major categorie based on the type of weapon eapon more used.
+
+#####Figure 14 - Clusters found based on Weapons used.
+[![ScreenShot](http://i.imgur.com/hYyVALT.png)](http://i.imgur.com/hYyVALT.png)
+
+The clusters formed are:
 
 a. Firearms Users: Boko Haram, Communist Party of India - Maoist (CPI-Maoist), New People's Army (NPA), Kurdistan Workers' Party (PKK), Liberation Tigers of Tamil Eelam (LTTE). 
 The major areas where these groups (as seen in the video below) operate are South Asia, Central and Middle East Asia, Central Africa and Eastern Europe.
