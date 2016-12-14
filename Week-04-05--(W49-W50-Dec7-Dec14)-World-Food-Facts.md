@@ -62,6 +62,7 @@ It shows that Sirup and Chocolate Drink have the largest amount of sugar contain
 
 ## 1.2 Chloroleth Map based on categories of food ( Plant & Meat based products )
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
+[![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
 # 2. Plans for next week
 
