@@ -61,6 +61,9 @@ Then we extracted data related to Austria from the WB dataset and concatenated t
 
 Finally, we estimated the % of change in variables from 1960 to 2016. We filtered them for a degree of change greater than 30%. We observe that HFC gas emissions, CO2 emissions, and other greenhouse gas emissions have gone through a huge increase in that specific time frame. These emissions are directly related to the climate change and could be a possible cause. Particularly for HFC gas there are various reports about its dangers. These gases may make up a small percentage of the emissions society generates, but they pack a devastating punch when released. The threat level for each of these gases varies based on several factors, most notably their lifetime in the atmosphere and their potential to influence global warming . Reducing the emissions of those gases in addition to those from carbon dioxide is critical to achieving a stable climate [6]. In addition to this, the effect of adding man-made CO2 is predicted in the theory of greenhouse gases. This theory was first proposed by Swedish scientist Svante Arrhenius in 1896, based on earlier work by Fourier and Tyndall. Many scientist have refined the theory in the last century. Nearly all have reached the same conclusion: if we increase the amount of greenhouse gases in the atmosphere, the Earth will warm up [7].
 
+![](https://raw.githubusercontent.com/magiob/DataMining/f4605ef82bec373cb0241e8bd7423babae770305/Screenshot%20from%202016-12-14%2013-03-50.png)
+*% change of WB dataset features. Filtered for change > 30%*
+
 ![] 
 (https://github.com/magiob/DataMining/blob/master/NewFolder.1/Tmin.jpg)
 ![]
