@@ -4,7 +4,7 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 - It is possible to cluster the terrorist groups based on target type, attack type and weapons used.
 - In the next weeks we should do some tasks of predictive analysis.
 
-## Wiki Status - still editing
+## Wiki Status - concluded (except index) waiting for feedback
 
 ## Index 
 ###[**1 - Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description)
