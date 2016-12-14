@@ -34,7 +34,7 @@ So next we tried to isolate types of sweets like pudding and jelly to find patte
 
 ![Candy-sugar-fat-images](http://i.imgur.com/dLec00R.png)
 
-Looking into the same location in the graph for non-candy using a python script that counts occurrences of words in the food's names and tags separately we found that in the set of all foods chocolate is prevalent in the 30-45 fats and 40-60 sugars range. We also found a fair amount of jelly-based food and bonbons where we found the jelly in the candies graph. Sadly, we found mostly drinks, yogurts and fruits in the other-foods-graph where we found pudding in the candy graph.
+Looking into the same location in the graph for non-candy using a python script that counts occurrences of words in the food's names and tags separately we found that in the set of all foods chocolate is prevalent in the 30-45 fats and 40-60 sugars range. We also found a fair amount of jelly-based food and bonbons where we found the jelly in the candies graph. Sadly, we found mostly drinks, yogurts, and fruits in the other-foods-graph where we found pudding in the candy graph.
 
 We wanted to use scikit-learn to find new candy entries with machine learning, but haven't quite managed to make it work just yet so this is something we'll look into more next week.
 
@@ -42,15 +42,15 @@ We also created dot plots based on how much energy that it produced based on sug
    
 ![sugar vs energy in beverages](http://i.imgur.com/YLI1GxI.png)   
    
-The scatter plots shows that mostly beverages in dataset contained around 3g to 7g of sugars per 100g and produced 100 to 200 Kj energy. But the weird thing is some of beverages contained less sugar (around 10g of sugar) but have really high of energy for around 3500 Kj and there is a drink that have high amount of sugar (around 95g) but have small energy (around 50Kj).   
+The scatter plots show that mostly beverages in dataset contained around 3g to 7g of sugars per 100g and produced 100 to 200 kJ energy. But the weird thing is some of the beverages contained less sugar (around 10g of sugar) but have really high of energy for around 3500 Kj and there is a drink that has a high amount of sugar (around 95g) but has small energy (around 50Kj).   
    
-We also created average of energy in beverages based on sugar contained.   
+We also created an average of energy in beverages based on sugar contained.   
    
 ![average of energy in beverages based on sugar it contained](http://i.imgur.com/pUaPFAf.png)   
    
 The barplot shows the average of energy in beverages based on sugar it contained. We divided the beverages that contained less than equal to 50g of sugar and more than 50g of sugar. The graph shows that beverages that contain more sugar (which is more than 50g of sugar) have more energy in average, for around 1352.576 Kj and beverages that contained less than equal to 50g of sugar have energy for around 343.9722 in average.   
    
-Next we would to divide beverages in each category (soda, juices, protein drink, energy drink, etc) to see is this true   
+Next, we would divide beverages in each category (soda, juices, protein drink, energy drink, etc) to see is this true   
    
 ![x](http://i.imgur.com/1HHkMpN.jpg)   
    
@@ -65,7 +65,7 @@ We planned to group the data based on categories and filter out things which has
  * Plant based products (36%)
  * Meat based products  (10%)
 
-So we plotted this on a world map and represented it using colours ( green for plant-based products and red for meat based products). To remove biasing and have a better understanding of the results, we removed **France** from the plot and hence percentage reflected on the map has been scaled from the actual which included **France**.
+So we plotted this on a world map and represented it using colors ( green for plant-based products and red for meat based products). To remove biasing and have a better understanding of the results, we removed **France** from the plot and hence percentage reflected on the map has been scaled from the actual which included **France**.
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 [![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
@@ -79,6 +79,10 @@ After plotting, we focussed on **Germany** for the other analysis since it showe
 [![german-meat-product-fat-analysis.png](https://s28.postimg.org/y1e8c4ebh/german_meat_product_fat_analysis.png)](https://postimg.org/image/isoayckmx/)
 
 [![german-meat-product-sugar-analysis.png](https://s28.postimg.org/8p2watsct/german_meat_product_sugar_analysis.png)](https://postimg.org/image/hk3qlch55/)
+
+[![download.png](https://s28.postimg.org/vymexhgml/download.png)](https://postimg.org/image/8x5trqgyx/)
+[![download (1).png](https://s28.postimg.org/g933jo4ql/download_1.png)](https://postimg.org/image/bzydhi1h5/)
+[![download (2).png](https://s24.postimg.org/p4yfyqbvp/download_2.png)](https://postimg.org/image/5zv6oyx7l/)
 
 # 2. Plans for next week
 
