@@ -69,7 +69,7 @@ So we plotted this on a world map and represented it using colours ( green for p
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 [![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
-After plotting, I focussed on **Germany** for the other analysis since it showed significant data in both the cases. ( **20%** for plant-based product and **33%** for meat-based product). But I chose to explore more about the meat-based product since the plant-based product has missed most important countries like **India** should ideally country to more to it.
+After plotting, we focussed on **Germany** for the other analysis since it showed significant data in both the cases. ( **20%** for plant-based product and **33%** for meat-based product). But I chose to explore more about the meat-based product since the plant-based product has missed most important countries like **India** should ideally country to more to it.
 
 ### 1.2.1 Germany meat products and its analysis
 [![german-meat-product-carbohydrate-analysis.png](https://s30.postimg.org/yppvr63u9/german_meat_product_carbohydrate_analysis.png)](https://postimg.org/image/ugl5p00kt/)
