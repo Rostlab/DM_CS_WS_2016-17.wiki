@@ -64,7 +64,8 @@ It shows that Sirup and Chocolate Drink have the largest amount of sugar contain
 We planned to group the data based on categories and filter out things which has more than 4000 entries. Out of these, there were two prominent categories which were also interesting to explore. They were 
  * Plant based products (36%)
  * Meat based products  (10%)
-So we plotted this on a world map and represented it using colours ( green for plant-based products and red for meat based products). To remove biasing and have a better understanding of the results, we removed *France* from the plot and hence percentage reflected on the map has been scaled from the actual which included *France*.
+
+So we plotted this on a world map and represented it using colours ( green for plant-based products and red for meat based products). To remove biasing and have a better understanding of the results, we removed **France** from the plot and hence percentage reflected on the map has been scaled from the actual which included **France**.
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 [![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
