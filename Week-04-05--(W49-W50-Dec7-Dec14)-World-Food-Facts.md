@@ -83,6 +83,7 @@ After plotting, we focussed on **Germany** for the other analysis since it showe
 [![download.png](https://s28.postimg.org/vymexhgml/download.png)](https://postimg.org/image/8x5trqgyx/)
 [![download (1).png](https://s28.postimg.org/g933jo4ql/download_1.png)](https://postimg.org/image/bzydhi1h5/)
 [![download (2).png](https://s24.postimg.org/p4yfyqbvp/download_2.png)](https://postimg.org/image/5zv6oyx7l/)
+[![download (4).png](https://s30.postimg.org/56l965pc1/download_4.png)](https://postimg.org/image/xjgqwmb25/)
 
 # 2. Plans for next week
 
