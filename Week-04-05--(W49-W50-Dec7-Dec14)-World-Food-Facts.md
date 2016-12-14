@@ -64,6 +64,10 @@ It shows that Sirup and Chocolate Drink have the largest amount of sugar contain
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 [![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
+### 1.2.1 Germany meat products and its analysis
+[![german-meat-product-carbohydrate-analysis.png](https://s30.postimg.org/yppvr63u9/german_meat_product_carbohydrate_analysis.png)](https://postimg.org/image/ugl5p00kt/)
+
+
 # 2. Plans for next week
 
 * Get machine learning with scikit-learn to work and use it to train predictors on candy in general and/or specific types of candy like chocolate to find more entries of that kind and verify the accuracy of tags.   
