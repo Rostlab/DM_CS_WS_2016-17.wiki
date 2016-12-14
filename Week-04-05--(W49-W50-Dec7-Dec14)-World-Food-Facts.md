@@ -84,3 +84,5 @@ After plotting, we focussed on **Germany** for the other analysis since it showe
 
 * Get machine learning with scikit-learn to work and use it to train predictors on candy in general and/or specific types of candy like chocolate to find more entries of that kind and verify the accuracy of tags.   
 * To see nutrition in beverages and probably decide which beverages is the healthiest.
+* Finding correlation between cancer data and our nutrients, packaging data to derive a relation between them.
+* Using this correlation for machine learning techniques for predicting cancer rate in different countries based on their food intake.
