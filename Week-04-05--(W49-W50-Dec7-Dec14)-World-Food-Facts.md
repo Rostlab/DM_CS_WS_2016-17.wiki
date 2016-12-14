@@ -50,7 +50,7 @@ We also created average of energy in beverages based on sugar contained.
    
 The barplot shows the average of energy in beverages based on sugar it contained. We divided the beverages that contained less than equal to 50g of sugar and more than 50g of sugar. The graph shows that beverages that contain more sugar (which is more than 50g of sugar) have more energy in average, for around 1352.576 Kj and beverages that contained less than equal to 50g of sugar have energy for around 343.9722 in average.   
    
-Next we would to divide beverages in each categories (soda, juices, protein drink, energy drink, etc) to see is this true   
+Next we would to divide beverages in each category (soda, juices, protein drink, energy drink, etc) to see is this true   
    
 ![x](http://i.imgur.com/1HHkMpN.jpg)   
    
@@ -60,7 +60,11 @@ The graph shows the average sugar contained in beverages
    
 It shows that Sirup and Chocolate Drink have the largest amount of sugar contained in the drink. The Diet Coke has the lowest sugar which is 0 followed by Alcoholic Drink.
 
-## 1.2 Chloroleth Map based on categories of food ( Plant & Meat based products )
+## 1.2 Choropleth Map based on categories of food ( Plant & Meat based products ) 
+We planned to group the data based on categories and filter out things which has more than 4000 entries. Out of these, there were two prominent categories which were also interesting to explore. They were 
+ * Plant based products (36%)
+ * Meat based products  (10%)
+So we plotted this on a world map and represented it using colours ( green for plant-based products and red for meat based products). To remove biasing and have a better understanding of the results, we removed `France` from the plot and hence percentage reflected on the map has been scaled from the actual which included `France`.
 [![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 [![newplot (1).png](https://s29.postimg.org/6mpk73zon/newplot_1.png)](https://postimg.org/image/wi9aqb1ib/)
 
@@ -71,6 +75,7 @@ It shows that Sirup and Chocolate Drink have the largest amount of sugar contain
 
 [![german-meat-product-fat-analysis.png](https://s28.postimg.org/y1e8c4ebh/german_meat_product_fat_analysis.png)](https://postimg.org/image/isoayckmx/)
 
+[![german-meat-product-sugar-analysis.png](https://s28.postimg.org/8p2watsct/german_meat_product_sugar_analysis.png)](https://postimg.org/image/hk3qlch55/)
 
 # 2. Plans for next week
 
