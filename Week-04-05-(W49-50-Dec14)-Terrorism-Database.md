@@ -18,7 +18,7 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 ####[**Do they commit suicide? Does commiting suicide depends on the type of attack or group?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#do-they-commit-suicide-does-commiting-suicide-depends-on-the-type-of-attack-or-group)
 ####[**Are they captured? Does this depends on the region?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#are-they-captured-does-this-depends-on-the-region)
 ####[**Are there terrorist groups more successful in theirs attack?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#are-there-terrorist-groups-more-successful-in-theirs-attack)
-###[**1.2 Exploratory Clustering of Terrorist groups**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#12-exploratory-clustering-of-terrorist-groups)
+###[**1.2 Exploratory Clustering of Terrorist groups**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#12-exploratory-clustering-of-terrorist-groups-1)
 ####[**1.2.1 Clustering based on Weapons Used**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#121-clustering-based-on-weapons-used)
 ####[**1.2.2 Clustering based on Attack type**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#122-clustering-based-on-attack-type)
 ####[**1.2.3 Clustering based on Target type**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#123-clustering-based-on-target-type)
