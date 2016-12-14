@@ -8,7 +8,7 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 
 ## Index 
 
-###[**1 - Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description)
+###[**1 - Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description-1)
 
 # Weekly work 
 
