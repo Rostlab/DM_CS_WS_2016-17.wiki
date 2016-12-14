@@ -67,6 +67,10 @@ It shows that Sirup and Chocolate Drink have the largest amount of sugar contain
 ### 1.2.1 Germany meat products and its analysis
 [![german-meat-product-carbohydrate-analysis.png](https://s30.postimg.org/yppvr63u9/german_meat_product_carbohydrate_analysis.png)](https://postimg.org/image/ugl5p00kt/)
 
+[![german-meat-product-protein-analysis.png](https://s29.postimg.org/t1dgvzf87/german_meat_product_protein_analysis.png)](https://postimg.org/image/ei6bukm37/)
+
+[![german-meat-product-fat-analysis.png](https://s28.postimg.org/y1e8c4ebh/german_meat_product_fat_analysis.png)](https://postimg.org/image/isoayckmx/)
+
 
 # 2. Plans for next week
 
