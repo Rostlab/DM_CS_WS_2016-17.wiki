@@ -106,7 +106,7 @@ In terms of terrorist groups, fig. 11 illustrates the top 15 groups with more th
 ### Are they captured? Does this depends on the region?
 In terms of capture rates (fig. 12), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
 
-#####Figure 12 - Percentage of suicide in each weapon type.
+#####Figure 12 - Percentage of suicides in each region.
 [![ScreenShot](http://i.imgur.com/bnmZ9EK.png)](http://i.imgur.com/bnmZ9EK.png)
 
 ### Are there terrorist groups more successful in theirs attack?
