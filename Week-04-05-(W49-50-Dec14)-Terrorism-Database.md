@@ -7,8 +7,8 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 ## Wiki Status - concluded (except index) waiting for feedback
 
 ## Index 
-###[**1 - Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description-1)
-####[**1.1 - Research Questions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#11---research-questions-1)
+###[**1 Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description-1)
+####[**1.1 Research Questions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#11---research-questions-1)
 ####[**Do they act in organized groups?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#do-they-act-in-organized-groups-1)
 ####[**Who are they?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#who-are-they-1)
 ####[**Where are they from?**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#where-are-they-from)
