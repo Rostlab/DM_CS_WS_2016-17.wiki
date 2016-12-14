@@ -60,6 +60,8 @@ The graph shows the average sugar contained in beverages
    
 It shows that Sirup and Chocolate Drink have the largest amount of sugar contained in the drink. The Diet Coke has the lowest sugar which is 0 followed by Alcoholic Drink.
 
+## 1.2 Chloroleth Map based on categories of food ( Plant & Meat based products )
+[![newplot.png](https://s24.postimg.org/lfda4djdh/newplot.png)](https://postimg.org/image/66ncqlpox/)
 
 # 2. Plans for next week
 
