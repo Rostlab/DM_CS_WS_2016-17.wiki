@@ -127,4 +127,6 @@ As we have mentioned [above](#data-analysis-from-a-new-angle), we have used Rapi
 * Analysis and predictions from a new angle - namely location based:
 
 As the results of the random tree showed us, the available input features are not sufficient enough to predict crime outcome types. So far we had crime types in the center of our project. Now, with the help of the aggregated crime and demographic data about the different location granularities, we will shift our focus to location based analysis and predictions. 
-* Data transformation: In order to fulfill the location-based approach, we will work on the possible feature transformation and data preparation.
+* Data transformation: In order to fulfill the location-based approach, we will work on the possible feature transformation and data preparation.^
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week4-5/week5.pdf]]
