@@ -38,7 +38,7 @@ Here in this graph we see the correlation of Austria temperature with the total 
  
 ## 5 - Study and Correlation
 So, what is actually done here is correlation of 7 features (CO2 emissions (kt), Other greenhouse gas, emissions(Thousand tonnes metric of CO2), HFC gas emissions (thousand metric tons of CO2 equivalent),
-Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metric tons of CO2 equivalent), PFC gas emissions (thousand metric tons of CO2 equivalent), SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. These features are directly related to the global warming according to multiple scientific reports. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution. 
+Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metric tons of CO2 equivalent), PFC gas emissions (thousand metric tons of CO2 equivalent), SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. These features are directly related to the global warming according to multiple scientific reports. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution. The goal here is to identify the biggest contributor pollution-wise of Austria for each variable known to be "blamed" for global warming.
 
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/ger.png)
