@@ -42,7 +42,7 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Analysis of Austria data
   * Merging of all data related to Austria into one dataset
   * Correlation analysis
-* [[Week 06 Global Climate data set]] -- Main findings:
+* [[Week 6 Global Climate Dataset]] -- Main findings:
   * Analysis of Austria data
   * Merging of all data related to Austria into one dataset
   * Correlation analysis
