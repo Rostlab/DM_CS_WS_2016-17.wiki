@@ -40,6 +40,7 @@ Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metr
 (https://github.com/magiob/DataMining/blob/master/latest/germany.png)
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(1).png)
+![](https://raw.githubusercontent.com/magiob/DataMining/83270da5034cbe19facb34a36d8d2a90e0b4be02/latest/Plot%201%20(1).png)
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(2).png)
 ![]
