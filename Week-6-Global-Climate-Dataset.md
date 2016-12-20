@@ -22,6 +22,7 @@ Last week we were not able to efficiently show the correlation between the clima
 * Correlation of Austria data with aggregated data of neighboring countries
 * Show who is contributing more to Austria's pollution
 
+##2- Analysis of average temperature
 Following as presented during the previous week, we are following the option of interpolation with spline of order 2 to fill in the missing values in our data.
 We decided to merge the data of Tmax and T min to study the average temperature of the Austria from the years 1960 to 2016.
 ![]
