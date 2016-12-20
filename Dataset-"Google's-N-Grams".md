@@ -50,6 +50,9 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Implementation of characterization algorithm for Shakespeare's plays
 * One less group member
 
+[[Week 6 W48-49 14.12 21.12 Google's N Grams]] --Summary:
+* Downloading and cleaning all uni-grams <- Script started on server.
+* Enhancement of categorization algorithm
 
 ## Long Description
 
