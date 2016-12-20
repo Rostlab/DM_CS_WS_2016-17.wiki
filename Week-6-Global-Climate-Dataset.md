@@ -33,8 +33,8 @@ As can be clearly seen from the graph the average Temperature of Austria has inc
 (https://github.com/magiob/DataMining/blob/2e59bf3bfb3214d42dbbcd5d6bac973ef854e073/latest/Plot%201%20(1).png)
  
 ## 4- Study and Correlation
-So, what is actually done here is correlation of 7 features(CO2 emissions (kt),Other greenhouse gas, emissions(Thousand tonnes metric of CO2),HFC gas emissions (thousand metric tons of CO2 equivalent),
-Methane emissions (kt of CO2 equivalent),Nitrous oxide emissions (thousand metric tons of CO2 equivalent),PFC gas emissions (thousand metric tons of CO2 equivalent),SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution.
+So, what is actually done here is correlation of 7 features (CO2 emissions (kt), Other greenhouse gas, emissions(Thousand tonnes metric of CO2), HFC gas emissions (thousand metric tons of CO2 equivalent),
+Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metric tons of CO2 equivalent), PFC gas emissions (thousand metric tons of CO2 equivalent), SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. These features are directly related to the global warming according to multiple scientific reports. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution.
 
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/germany.png)
