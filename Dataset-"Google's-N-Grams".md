@@ -53,6 +53,8 @@ https://github.com/brosequartz/GoogleNGramDataset
 [[Week 6 W48-49 14.12 21.12 Google's N Grams]] --Summary:
 * Downloading and cleaning all uni-grams <- Script started on server.
 * Enhancement of categorization algorithm
+* Change of structure of Uni- and bigram CSV files
+* Categorization by SCENES
 
 ## Long Description
 
