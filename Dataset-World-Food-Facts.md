@@ -48,7 +48,12 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    Looked into ratios between column entries and get the unique numbers to candy in order to find more candies
 *    Looked into specific types of candy to make finding more easier
 *    Find a distribution of Sugar and Energy in beverages and categorizing the beverages   
-*    Find beverages the highest contains sugar in beverages by visualizing it. 
+*    Find beverages the highest contains sugar in beverages by visualizing it.   
+   
+[[Week 06  (W52 Dec21) World Food Facts]] -- Summary:   
+*    
+*    
+*    
 
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
