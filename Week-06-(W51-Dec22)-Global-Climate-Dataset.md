@@ -56,7 +56,7 @@ Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metr
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(7).png)
 As, you can see locally in Austria SF6 is the major contributor for rise in average Temperature as it had shown the most positive correlation with the temperature rise. But, for other countries like Slovenia, Switzerland and Italy four different gases are playing important role in average temperature rise of Austria.
 
-## 6 - Next Week Goals
+## 5 - Next Week Goals
 * Correlate Austria climate data with global environmental data
 * Improve visualization, attempt map visualization to show effects
 * Set up prediction model about the biggest contributor to a country's pollution level
