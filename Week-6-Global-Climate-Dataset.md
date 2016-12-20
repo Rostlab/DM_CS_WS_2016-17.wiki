@@ -19,7 +19,7 @@ Last week we were not able to efficiently show the correlation between the clima
 
 ##2- Goals achieved
 * Analysis of core environmental data
-* Correlation of Austria data with aggregated data of neighboring countries
+* Correlation of Austria data with aggregated data and distinct data of neighboring countries
 * Show who is contributing more to Austria's pollution
 
 ##2- Analysis of average temperature
