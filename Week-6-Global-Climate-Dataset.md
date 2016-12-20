@@ -12,6 +12,23 @@ Following as presented during the previous week, we are following the option of 
 We decided to merge the data of Tmax and T min to study the average temperature of the Austria from the years 1960 to 2016.
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201.png)
-As can be clearly seen from the graph the average Temperature of Austria has increased over the years. The reason may be many but through this week's work, we have tried to show the correlation between emissions and their source. As, Austria is too small to be considered as a source ground of emissions and be the major contributor for its average Temperature rise, it is interesting to determine other countries or sources contribution as an indirect player to impact climatic variations in Austria.
+As can be clearly seen from the graph the average Temperature of Austria has increased over the years. The reason may be many but through this week's work, we have tried to show the correlation between emissions and their source. As, Austria is too small to be considered as a source ground of emissions and be the major contributor for its average Temperature rise, it is interesting to determine other countries  as an indirect players to impact climatic variations in Austria.
 
-  
+## 3- Study and Correlation
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/germany.png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(1).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(2).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(3).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(4).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(5).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(6).png)
+![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(7).png)
+
