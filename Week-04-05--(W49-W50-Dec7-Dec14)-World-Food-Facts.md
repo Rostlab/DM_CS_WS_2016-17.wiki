@@ -1,6 +1,6 @@
 # 0 - Summary
 
-We looked into ratios between column entries to find numbers that are unique to candy in order to find more candy and looked into specific types of candy to make finding more easier.
+We looked into ratios between column entries to find numbers that are unique to candy in order to find more candy and looked into specific types of candy to make finding more easier. Find a distribution of Sugar and Energy in beverages and categorizing the beverages, also visualizing it based on the sugar contains in it.
 
 
 # 1. Weekly Work
