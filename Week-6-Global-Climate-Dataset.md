@@ -1,12 +1,26 @@
 # Week 6 Global Climate Dataset
 ## 1- Summary
-Last week we were not able to efficiently show the correlation between the climatic variations in Austria and the factors that are contributing to it, so this week tried to explore more to gauge the effect of global and local factors on average Temperature rise in Austria.The local factors include emissions like CO2, methane,etc from within the country itself. We didn't divide the country into various states to gauge individual effects because Austria as a whole is very small to undertake factors on the city level. Overall, on the global, scale we studied 7 countries of Europe for example Germany, Switzerland, Italy, Slovenia, Hungary, Cech Republic and studied their emissions and correlated them with the average temperature rise. The correlation was further studied and individual percentage impact from each country was laid down as the basis of understanding regarding which factors from each of these countries plays the major role in the increase of average Temperature.
+Last week we were not able to efficiently show the correlation between the climatic variations in Austria and the environmental factors that are contributing to it, so this week tried to explore more to gauge the effect of global and local factors on average Temperature rise in Austria. The local factors include emissions like CO2, methane,etc from within the country itself. We didn't divide the country into various states to gauge individual effects because Austria as a whole is very small to undertake factors on the city level. Overall, on the global, scale we studied 7 countries of Europe for example Germany, Switzerland, Italy, Slovenia, Hungary, Czech Republic and studied their emissions and correlated them with the average temperature rise of Austria. The correlation was further studied and individual percentage impact from each country was laid down as the basis of understanding regarding which factors from each of these countries plays the major role in the increase of average Temperature.
+
+## 2 - Dataset Stats
+**Global Climate Data (GCD) : Main Dataset**
+* Number of files: 100.791
+* Format: .dly files (Complete Works Wordprocessing Template)
+* Size: 26.5 GB
+* Features: 46
+* Source Date: 1763 - 2015
+
+**World Bank (WB) : Complementary Dataset**
+* Number of files: 1
+* Format: .csv
+* Size: ~15 MB
+* Features: 82
+* Source Date: 1960 - 2015
 
 ##2- Goals achieved
-* Extraction and merging of all Austrian data
-* Merging with WB dataset
-* Analysis of data
-* Correlation analysis.
+* Analysis of core environmental data
+* Correlation of Austria data with aggregated data of neighboring countries
+* Show who is contributing more to Austria's pollution
 
 Following as presented during the previous week, we are following the option of interpolation with spline of order 2 to fill in the missing values in our data.
 We decided to merge the data of Tmax and T min to study the average temperature of the Austria from the years 1960 to 2016.
