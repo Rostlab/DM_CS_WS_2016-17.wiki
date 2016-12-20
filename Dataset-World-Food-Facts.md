@@ -50,7 +50,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    Find a distribution of Sugar and Energy in beverages and categorizing the beverages   
 *    Find beverages the highest contains sugar in beverages by visualizing it.   
    
-[[Week 06  (W52 Dec21) World Food Facts]] -- Summary:   
+[[Week 06  (W51 Dec21) World Food Facts]] -- Summary:   
 *    
 *    
 *    
