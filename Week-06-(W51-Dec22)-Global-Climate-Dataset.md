@@ -1,4 +1,5 @@
-# Week 6 Global Climate Dataset
+# Week 06 (W51 Dec22) Global Climate Dataset
+
 ## 1- Summary
 Last week we were not able to efficiently show the correlation between the climatic variations in Austria and the environmental factors that are contributing to it, so this week tried to explore more to gauge the effect of global and local factors on average Temperature rise in Austria. The local factors include emissions like CO2, methane,etc from within the country itself. We didn't divide the country into various states to gauge individual effects because Austria as a whole is very small to undertake factors on the city level. Overall, on the global, scale we studied 7 countries of Europe for example Germany, Switzerland, Italy, Slovenia, Hungary, Czech Republic and studied their emissions and correlated them with the average temperature rise of Austria. The correlation was further studied and individual percentage impact from each country was laid down as the basis of understanding regarding which factors from each of these countries plays the major role in the increase of average Temperature.
 
