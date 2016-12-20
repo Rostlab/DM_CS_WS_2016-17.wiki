@@ -41,6 +41,8 @@ So, what is actually done here is correlation of 7 features (CO2 emissions (kt),
 Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metric tons of CO2 equivalent), PFC gas emissions (thousand metric tons of CO2 equivalent), SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. These features are directly related to the global warming according to multiple scientific reports. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution.
 
 ![]
+(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(7).png)
+![]
 (https://github.com/magiob/DataMining/blob/master/latest/germany.png)
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(1).png)
@@ -55,8 +57,7 @@ Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metr
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(5).png)
 ![]
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(6).png)
-![]
-(https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(7).png)
+
 As, you can see locally in Austria SF6 is the major contributor for rise in average Temperature as it had shown the most positive correlation with the temperature rise. But, for other countries like Slovenia, Switzerland and Italy four different gases are playing important role in average temperature rise of Austria.
 
 ## 6 - Next Week Goals
