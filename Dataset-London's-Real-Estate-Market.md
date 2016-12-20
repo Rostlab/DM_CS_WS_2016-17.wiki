@@ -40,6 +40,8 @@ London's Real Estate market is known famously for it's non-stop increasing price
   * New features developed/There are some problems being faced due to the factor of human entry into the descriptions
   * Looked at correlations between length of description and price of objects
   * Further analysis on Bigrams and initial looks at Trigrams.
+* [[Week 06 (W51 Dec21) London RE]]  -- Main findings:
+  * We are beginning our look into predictive tasks.
 
 ## Long Description
 
