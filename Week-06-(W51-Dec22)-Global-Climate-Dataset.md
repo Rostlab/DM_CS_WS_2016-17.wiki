@@ -18,12 +18,12 @@ Last week we were not able to efficiently show the correlation between the clima
 * Features: 82
 * Source Date: 1960 - 2015
 
-##2- Goals achieved
+## 3 - Goals achieved
 * Analysis of core environmental data
 * Correlation of Austria data with aggregated data and distinct data of neighboring countries
 * Show who is contributing more to Austria's pollution
 
-##3- Analysis of average temperature
+## 4 - Analysis of average temperature
 Following as presented during the previous week, we are following the option of interpolation with spline of order 2 to fill in the missing values in our data.
 We decided to merge the data of Tmax and T min to study the average temperature of the Austria from the years 1960 to 2016.
 ![]
@@ -33,7 +33,7 @@ As can be clearly seen from the graph the average Temperature of Austria has inc
 ![]
 (https://github.com/magiob/DataMining/blob/2e59bf3bfb3214d42dbbcd5d6bac973ef854e073/latest/Plot%201%20(1).png)
  
-## 4- Study and Correlation
+## 5 - Study and Correlation
 So, what is actually done here is correlation of 7 features (CO2 emissions (kt), Other greenhouse gas, emissions(Thousand tonnes metric of CO2), HFC gas emissions (thousand metric tons of CO2 equivalent),
 Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metric tons of CO2 equivalent), PFC gas emissions (thousand metric tons of CO2 equivalent), SF6 gas emissions (thousand metric tons of CO2 equivalent) for each of the seven countries with the average temperature rise of Austria. These features are directly related to the global warming according to multiple scientific reports. The positive correlation is stacked, measured and visualized with a pie chart to show individual percentage contribution.
 
@@ -56,7 +56,7 @@ Methane emissions (kt of CO2 equivalent), Nitrous oxide emissions (thousand metr
 (https://github.com/magiob/DataMining/blob/master/latest/Plot%201%20(7).png)
 As, you can see locally in Austria SF6 is the major contributor for rise in average Temperature as it had shown the most positive correlation with the temperature rise. But, for other countries like Slovenia, Switzerland and Italy four different gases are playing important role in average temperature rise of Austria.
 
-## 5 - Next Week Goals
+## 6 - Next Week Goals
 * Correlate Austria climate data with global environmental data
 * Improve visualization, attempt map visualization to show effects
 * Set up prediction model about the biggest contributor to a country's pollution level
