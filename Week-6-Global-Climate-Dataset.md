@@ -15,7 +15,7 @@ We decided to merge the data of Tmax and T min to study the average temperature 
 As can be clearly seen from the graph the average Temperature of Austria has increased over the years. The reason may be many but through this week's work, we have tried to show the correlation between emissions and their source. As, Austria is too small to be considered as a source ground of emissions and be the major contributor for its average Temperature rise, it is interesting to determine other countries  as an indirect players to impact climatic variations in Austria.
 ## 3- Correlation of emissions and average temperature rise is Austria
 ![]
-(https://plot.ly/~AshwaryPande/1/)
+(https://github.com/magiob/DataMining/blob/2e59bf3bfb3214d42dbbcd5d6bac973ef854e073/latest/Plot%201%20(1).png)
  
 ## 4- Study and Correlation
 So, what is actually done here is correlation of 7 features(CO2 emissions (kt),Other greenhouse gas, emissions(Thousand tonnes metric of CO2),HFC gas emissions (thousand metric tons of CO2 equivalent),
