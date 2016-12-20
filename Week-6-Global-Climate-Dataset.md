@@ -56,7 +56,7 @@ As, you can see locally in Austria SF6 is the major contributor for rise in aver
 
 ## 6 - Next Week Goals
 * Correlate Austria climate data with global environmental data
-* Improve visualization, attempt in-map visualization
+* Improve visualization, attempt map visualization to show effects
 * Set up prediction model about the biggest contributor to a country's pollution level
 
 ## References
