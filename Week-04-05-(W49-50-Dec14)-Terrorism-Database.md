@@ -106,7 +106,7 @@ In terms of terrorist groups, fig. 11 illustrates the top 15 groups with more th
 ### Are they captured? Does this depends on the region?
 In terms of capture rates (fig. 12), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
 
-#####Figure 12 - Percentage of suicides in each region.
+#####Figure 12 - Percentage of terrorist captures in each region.
 [![ScreenShot](http://i.imgur.com/bnmZ9EK.png)](http://i.imgur.com/bnmZ9EK.png)
 
 ### Are there terrorist groups more successful in theirs attack?
@@ -299,6 +299,13 @@ In the future work we aim to start developing predictive tasks.
 
 # 4 - Weekly Presentation
 
+https://docs.google.com/presentation/d/1CDnPj8zKSp1GiJn646kjHH8HQbDIOE2XdKXaWfkxg4U/edit#slide=id.g35f391192_00
+
 # 5 - Perceived Feedback
+
+- Include frequencies in the terrorist success percentages
+- Maybe use the "unknown" label for the groups when analyzing certain types of attacks
+- Include frequencies in the plots for the clustering and suicides
+- Try to complete the "unknown" labels for the terrorist groups, given the place where that attack happened.
 
 #### Professor wrote
