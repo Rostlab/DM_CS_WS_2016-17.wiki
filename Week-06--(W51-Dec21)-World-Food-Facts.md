@@ -38,7 +38,7 @@ The point C is the sum of points for fruit, vegetables and nuts, for fiber and p
 * If point A ≥ 11   
  * If the points for fruit, vegetables and nuts = 5, then score = point A - point C   
  * If the points for fruit, vegetables and nuts < 5, then score points A = - (fiber + points for points fruits, vegetables and nuts   
-**Notes:** I don't really understand for the calculation if the fruit, veggies and nuts < 5 and I already ask the contributor of the openfoodfact website and he didn't really know it so well, he just send me the link of the API for calculation but it doesn't contained much information,[API Link](https://ssl-api.openfoodfacts.org/api/v0/product/737628064502.json).   
+**Notes:** I don't really understand for the calculation if the fruit, veggies and nuts < 5 and I already ask the contributor of the openfoodfact website and he didn't really know it so well, he just send me the link of the API for calculation but it doesn't contained much information, [API Link](https://ssl-api.openfoodfacts.org/api/v0/product/737628064502.json).   
 **Threshold for Beverages**   
 ![Threshold beverages](http://i.imgur.com/DGwvLTb.png)   
 **Nutrition Grade**   
