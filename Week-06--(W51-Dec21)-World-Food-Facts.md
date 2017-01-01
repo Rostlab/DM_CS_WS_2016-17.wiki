@@ -24,4 +24,25 @@ To find Nutrition Grade in beverages, we need to find the value of "**Sugars per
 * Other Drinks :   
  * Alcoholic Drink   
  * Sirop   
- * Coconut Drink
+ * Coconut Drink   
+   
+### 1.2 Formula and Threshold for calculating Nutrition Grade   
+**Point A **   
+A points are the sum of points for energy, saturated fat, sugars and sodium.   
+![Point A](http://i.imgur.com/jj4uPPt.png)   
+**Point C**   
+The point C is the sum of points for fruit, vegetables and nuts, for fiber and protein.   
+![Point C](http://i.imgur.com/6OyhIBf.png)   
+**Nutrition Score Calculation (for non beverages)**   
+* If points A < 11 then score = point A - point C   
+* If point A ≥ 11   
+ * If the points for fruit, vegetables and nuts = 5, then score = point A - point C   
+ * If the points for fruit, vegetables and nuts < 5, then score points A = - (fiber + points for points fruits, vegetables and nuts   
+**Notes:** I don't really understand for the calculation if the fruit, veggies and nuts < 5 and I already ask the contributor of the openfoodfact website and he didn't really know it so well, he just send me the link of the API for calculation but it doesn't contained much information,[API Link](https://ssl-api.openfoodfacts.org/api/v0/product/737628064502.json).   
+**Threshold for Beverages**   
+![Threshold beverages](http://i.imgur.com/DGwvLTb.png)   
+**Nutrition Grade**   
+![Nutrition Grade](http://i.imgur.com/mBX7tpO.png)  
+   
+### 1.3 Visualization of attributes for every categorized beverages   
+We created bar plot to see the Nutrition Fact that contained in beverages and later we could see in the threshold given in the website to see the Nutrition Grade for each beverages
