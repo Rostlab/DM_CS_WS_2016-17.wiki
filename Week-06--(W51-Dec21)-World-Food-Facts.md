@@ -27,7 +27,7 @@ To find Nutrition Grade in beverages, we need to find the value of "**Sugars per
  * Coconut Drink   
    
 ### 1.2 Formula and Threshold for calculating Nutrition Grade   
-**Point A **   
+**Point A**   
 A points are the sum of points for energy, saturated fat, sugars and sodium.   
 ![Point A](http://i.imgur.com/jj4uPPt.png)   
 **Point C**   
@@ -45,4 +45,7 @@ The point C is the sum of points for fruit, vegetables and nuts, for fiber and p
 ![Nutrition Grade](http://i.imgur.com/mBX7tpO.png)  
    
 ### 1.3 Visualization of attributes for every categorized beverages   
-We created bar plot to see the Nutrition Fact that contained in beverages and later we could see in the threshold given in the website to see the Nutrition Grade for each beverages
+We created bar plot to see the Nutrition Fact that contained in beverages and later we could see in the threshold given in the website to see the Nutrition Grade for each beverages.   
+* Soda Drink   
+![Soda Drink](http://i.imgur.com/Tct3XPG.png)   
+The graph shows the value of "Energy per 100g (kJ)", "Sugars per 100g", "Fruit, Veggies and Nuts per 100g", "Fibre per 100g", "Protein per 100g", "Saturated Fat per 100g", "Sodium per 100g", it is because these beverages are non Milk contained beverages, so we can calculate the Nutrition Score using beverages threshold. For example, Coca - Cola has Energy = 172 kJ, Sugars = 8.76 and Fruit, Veggies, Nuts = 0. From that we can see in the threshold and we can check the point Coca - Cola got is 6 and we look at the Nutrition Grade for Beverages is "D". Another example, Diet Coke has Energy =  1, Sugars = 0 and Fruit, Veggies, Nuts = 0. From that we can say that Nutrition Grade for Diet Coke is "B".
