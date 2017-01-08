@@ -17,7 +17,7 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 During the descriptive analysis of the data we reached into some conclusions that we should bear in mind during the next phases of our work. The main conclusions are: 
 
-- Terrorism has been increasing in the latest years, however it has different caracteristics depending on space and time.
+- Terrorism has been increasing in the latest years, however it has different characteristics depending on space and time.
 
 - Despite the high number of terrorist groups present in the dataset there is a subset of terrorist groups that is responsible for the larger majority of the attacks and therefore only this subset should be considered in future analysis.
 
@@ -27,18 +27,14 @@ During the descriptive analysis of the data we reached into some conclusions tha
 
 - Finally, for final analysis we consider not all dataset. We excluded, on one hand, the attacks where exist doubt about being terrorism. On the other hand, we also excluded the variables that presented a high number of missing values, and the variables with unstructured text fields.
 
-# 2 - Descriptive tasks
+# 2 - Predictive tasks
 
-### 2.1 - Research Questions
+After considering the descriptive analysis, the group decided that the most promising predictive analysis that should be considered are:
 
-In this weeks we focus in different research questions in order to describe and better understand the terrorism perpretators:
+- **Predict the terrorist group based on the attack caracteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
 
-- Who are the terrorism perpretators? Where are they from? Do they act in groups? Are they working alone?
-- Which kind of attack do they use? Does the type of attack depend on the group?
-- Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
-- Do they commit suicide? Does commiting suicide depends on the type of attack or group?
-- Are they captured? Does this depends on the region?
-- Are there terrorist groups more successful in theirs attack?
+- **Predict the demographic characteristics of teh places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data.
+
 
 ************************************************************************
 
