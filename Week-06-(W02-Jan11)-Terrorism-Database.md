@@ -25,8 +25,6 @@ During the descriptive analysis of the data we reached into some conclusions tha
 
 - The majority of the text fields in the dataset are redundant with the numeric fields, and it does not worth to conduct a text mining analysis.
 
-- Some variables present a significative number of missing values and therefore would not be considered in future analysis.
-
 - Finally, for final analysis we consider not all dataset. We excluded, on one hand, the attacks where exist doubt about being terrorism. On the other hand, we also excluded the variables that presented a high number of missing values, and the variables with unstructured text fields.
 
 # 2 - Descriptive tasks
