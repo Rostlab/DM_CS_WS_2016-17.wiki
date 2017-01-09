@@ -34,8 +34,13 @@ We extracted data about emissions linked to global warming (carbon dioxide, meth
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15943083_1443297789015252_1303679516_o.png)
 
-## 5 - Correlation of local average temperature (Austria) with global emissions
+## 5 - Correlation of local average temperature (Austria, India) with global emissions
 
+Last week we correlated the average temperature of Austria with the neighboring countries. We could find some noticeable correlation of the total emissions of the neighbors and the temperature of Austria. This time we made use again of the data of previous weeks (climate data for Austria and India) and correlated them with the global emissions. Based on the literature we found, a percentage of emissions can travel through long distances even along oceans through the atmosphere. It is hard to predict though where they will move to as it is affected by a number of complicated factors. With this motivation we decided to correlate the temperature with the regional and global emissions. Following is the correlation analysis for India and Austria respectively.
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15878051_1191896440866099_550493289_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15902691_1191896454199431_286710648_o.png)
 
 ## 6 - Next Week Goals
 * 
