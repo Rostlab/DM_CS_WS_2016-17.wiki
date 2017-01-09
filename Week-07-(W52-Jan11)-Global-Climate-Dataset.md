@@ -27,15 +27,21 @@ The past few weeks we have been working on the analysis of various emissions tha
 
 ## 4 - Biggest contributors to emissions
 
-We extracted data about emissions linked to global warming (carbon dioxide, methane, SF6 gas, nitrous oxide, HFC gas) and visualized them on the map based on the countries latitude and longitude with a library on R. We can see the countries with the highest emissions rates, thus the biggest contributors to global warming. As expected USA and China hold the leading position in the emissions. Apart from those, India, Russia, Brazil have also increased emissions but not at the same scale. These countries are also some with the highest population. It makes sense that population is correlated with the emissions in the modern world. Following are the visualized data on maps.
+We extracted data about emissions linked to global warming (carbon dioxide, methane, SF6 gas, nitrous oxide, HFC gas) and visualized them on the map based on the countries latitude and longitude with a library on R. We can see the countries with the highest emissions rates, thus the biggest contributors to global warming. As expected USA and China hold the leading position in the emissions. Apart from those, India, Russia, Brazil have also increased emissions but not at the same scale. These countries are also some with the highest population. It makes sense that population is correlated with the emissions in the modern world. Following are the visualized data on maps for year 2010.
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15935130_1443297709015260_1765076755_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/cfb7205e8c3843fa0d42d435270355156876993a/15942605_1444411668903864_339166299_o.png)
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15933891_1443298025681895_369128557_o.png)
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15942650_1443297739015257_1325460662_o.png)
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15943083_1443297789015252_1303679516_o.png)
+
+In addition to this, we estimated the average warming per country and visualized it in map.
+
+![](https://raw.githubusercontent.com/magiob/DataMining/cfb7205e8c3843fa0d42d435270355156876993a/15942829_1444411398903891_123818812_o.png)
 
 ## 5 - Correlation of local average temperature (Austria, India) with global emissions
 
