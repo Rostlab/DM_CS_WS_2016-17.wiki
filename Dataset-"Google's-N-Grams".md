@@ -55,6 +55,9 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Change of structure of Uni- and bigram CSV files
 * Categorization by SCENES
 
+[[Week 7 W2 4.01 11.04 Google's N Grams]] --Summary:
+* 
+
 ## Long Description
 
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are:
