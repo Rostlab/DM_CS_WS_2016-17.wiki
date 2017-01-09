@@ -36,11 +36,21 @@ We extracted data about emissions linked to global warming (carbon dioxide, meth
 
 ## 5 - Correlation of local average temperature (Austria, India) with global emissions
 
-Last week we correlated the average temperature of Austria with the neighboring countries. We could find some noticeable correlation of the total emissions of the neighbors and the temperature of Austria. This time we made use again of the data of previous weeks (climate data for Austria and India) and correlated them with the global emissions. Based on the literature we found, a percentage of emissions can travel through long distances even along oceans through the atmosphere. It is hard to predict though where they will move to as it is affected by a number of complicated factors. With this motivation we decided to correlate the temperature with the regional and global emissions. Following is the correlation analysis for India and Austria respectively.
+Last week we correlated the average temperature of Austria with the neighboring countries. We could find some noticeable correlation of the total emissions of the neighbors and the temperature of Austria. This time we made use again of the data of previous weeks (climate data for Austria and India) and correlated them with the global emissions. Based on the literature we found, a percentage of emissions can travel through long distances even along oceans through the atmosphere. It is hard to predict though where they will move to as it is affected by a number of complicated factors. With this motivation we decided to correlate the temperature with the regional and global emissions. Following is the correlation analysis for India and Austria respectively. We observe that the correlation results are still not clear, as for some emissions in some regions we have positive correlation, while for others negative or hard to tell. Focusing on the global ones, we can see a slight positive correlation, which is actually the expected result based on the research on climate change.
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15878051_1191896440866099_550493289_o.png)
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15902691_1191896454199431_286710648_o.png)
+
+A different more detailed view of the correlation analysis is presented in the following graphs. It is a map visualization of the correlation coefficients for each country separately. Thus, the effect of every country's emissions on the average temperature of Austria. We notice that for some the correlation makes sense, while others do not agree to the expected result. For example we expected a high positive correlation coefficient for USA and China which have the biggest emissions globally, based on the analysis of the previous section. However, this is not the case.
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15933951_1193510520704691_2130171575_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15934280_1193510527371357_872857458_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15909307_1193510524038024_1537497740_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15877853_1193510530704690_1833773004_o.png)
 
 ## 6 - Next Week Goals
 * 
