@@ -1,7 +1,7 @@
 # Week 07 (W52 Jan11) Global Climate Dataset
 
 ## 1- Summary
-
+The past few weeks we have been working on the analysis of various emissions that affect the environment and are directly correlated with global warming. At the same time we were trying to detect how the local temperature may be affected not only by the emissions of neighboring countries, but also by the global emissions. This is necessary to set up our prediction model which will have as input the targeted country, the target year and as output the projected temperature in that year as well as the list of biggest contributors to its climate change. In order to do this we have to make several assumptions about our model. After extensive research in various online sources there is no common and explicit conclusion or approach about how emissions are moving around the atmosphere or how long does it take to see the effect of temperature rise due to increased emissions. Based on our analysis we see that emissions increase linearly and in some cases exponentially over the years, while the temperature change rate is increasing linearly with oscillations at the same time. This implies maybe a semi-sinusoidal function to fit in the change. We use this as a base to set up our prediction model. Apart from that, this week we also identified the biggest contributors of emissions as well as the average heating of all the countries based on our data. Following we present our analysis and the correlation results.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -22,7 +22,18 @@
 * 
 * 
 
-## 4 
+## 4 - Biggest contributors to emissions
+
+We extracted data about emissions linked to global warming (carbon dioxide, methane, SF6 gas, nitrous oxide, HFC gas) and visualized them on the map based on the countries latitude and longitude. We can see the countries with the highest emissions rates, thus the biggest contributors to global warming. As expected USA and China hold the leading position in the emissions. Apart from those, India, Russia, Brazil have also increased emissions but not at the same scale. These countries are also some with the highest population. It makes sense that population is correlated with the emissions in the modern world. Following are the visualized data on maps.
+
+![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15935130_1443297709015260_1765076755_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15933891_1443298025681895_369128557_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15942650_1443297739015257_1325460662_o.png)
+
+![](https://raw.githubusercontent.com/magiob/DataMining/80ab8a59208141532aa1d1871033d29b42c1afe6/15943083_1443297789015252_1303679516_o.png)
+
 
 ## 6 - Next Week Goals
 * 
