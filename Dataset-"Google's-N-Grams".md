@@ -57,7 +57,7 @@ https://github.com/brosequartz/GoogleNGramDataset
 
 [[Week 7 W2 4.01 11.04 Google's N Grams]] --Summary:
 * Categorization by scenes <- Results
-* Cleaning <- Problems with access to server
+* Downloading and cleaning  <- Problems with access to server
 * Following word prediction <- Ideas
 
 ## Long Description
