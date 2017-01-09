@@ -3,6 +3,12 @@
 * **Downloading and cleaning** : Unfortunately, we couldn't get results yet due to problems with accessing the server last week and unexpected termination of screens, which were running the script. Currently, we started the downloading and cleaning scripts again. 
 * **Word prediction** : We started working on developing an algorithm for following word prediction.
 
+###Categorization by scenes:
+
+From last week we have the Shakespeare dataset divided by scenes and tagged with genres. As before we divided the dataset into test and training parts, 20% and 80% respectively. We used the same algorithm with two distance measures, which was explained in the previous weeks. We again create a profile for each category and each scene from the test set, and compare each scene profile with all category profiles. This week the two distance measures were combined into one, simply by weighted sum of both in order to make them of same scale. We run the algorithm 5 times, each time using different parts as training sets. In total around 70% of the scenes were classified correctly. 
+
+In the next weeks, the algorithm will be improved by using the bigrams data. For demonstration purposes we will work on creating a GUI in which a user could enter a scene from Shakespeare play, and get a genre as an output.  
+
 ###Downloading and cleaning:
 
 The Downloading is still progressing on the server. Unfortunately due to the memory issues, the running processes have been killed and had to be restarted. Since an error had ocurred during the time we were not able to log in no cleaned tables are available yet.
@@ -13,7 +19,9 @@ We decided to predict the word that follows a sample word in the two different c
 
 We will write the algorithm in Python using appJar (http://appjar.info/) and create a GUI in which a user can type a word and get the following word of both contexts displayed.
 
-Our first attempt to implement the algorithm will be based on Markov Chains. The idea is very well explained here: https://sookocheff.com/post/nlp/ngram-modeling-with-markov-chains/.
+Our first attempt to implement the algorithm will be based on Markov Chains. The idea is very well explained here: https://sookocheff.com/post/nlp/ngram-modeling-with-markov-chains/. The algorithm calculates probabilities of the following words based on the bigram counts, and chooses the one with the highest probability. If the probabilities of multiple words are equal, it chooses randomly among them.  We will first try the algorithm using Shakespeare play dataset, and then adopt it for Google's NGrams.  
 This algorithm can be used for our Tasks 4) and 2). 
+
 In 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bigram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
+
 In task 4) we want to predict predecessors and successors of samples. So we will fuse these two tasks and program a GUI which will give us results for these two tasks.
