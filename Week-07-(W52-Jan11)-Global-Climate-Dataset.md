@@ -19,8 +19,10 @@ The past few weeks we have been working on the analysis of various emissions tha
 * Source Date: 1960 - 2015
 
 ## 3 - Goals achieved
-* 
-* 
+* Biggest contributors in emissions
+* Estimation of average warming
+* Correlation of local temperature with global emissions
+* Setup of prediction model
 
 ## 4 - Biggest contributors to emissions
 
@@ -52,8 +54,11 @@ A different more detailed view of the correlation analysis is presented in the f
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15877853_1193510530704690_1833773004_o.png)
 
-## 6 - Next Week Goals
-* 
+## 6 - Strategy for our prediction model
+We are planning to create a prediction model that will take as input the country and the target year. The final output will be the temperature at the given year, as well as the countries that are contributing more to this local rise of temperature. Based on the literature we found around 50% of emissions travel through the atmosphere, while the rest is absorbed by the sea, plants, ground. From this 50% of emissions it is really hard to predict towards which direction it will move as it is affected by many complicated and seasonal factors. Nevertheless, there are reports like the one talking about China pollution affecting west coast of USA in our references that support this claim. We will have to make the assumption that emissions can move uniformly towards all targets with a decreasing rate based on the distance of the target country and emissions source. Based on our analysis of previous weeks, we know that emissions are increasing linearly over the years, and for some cases exponentially. Thus regression would be employed to estimate the emissions at the target year. On the other hand, analysis about temperature rise is not clear. There is a clear trend of oscillating temperature rise over a range of many years. Average warming would be around 2 degrees Celsius per century. Also, the function describing temperature-years looks like a semi-sinusoidal one, increasing linearly with fluctuations. On the other hand, correlation of emissions with temperatures does not show a clear positive correlation for all cases. However, we have to make the assumption that there is a clear positive correlation of the global emissions and the local temperature of a country, based on the numerous reports that support this. The challenge lies in predicting the temperature not only based on the average warming of previous years, but also based on the increasing global emissions. We would like to discuss our approach further during class.
+
+## 7 - Next Week Goals
+* Prediction model
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
@@ -68,3 +73,6 @@ e.g. Version 3.12]. NOAA National Climatic Data Center. http://doi.org/10.7289/V
 5. Climate change impacts on Austrian ski areas, Robert Steiger & Bruno Abegg ([Link](http://www.zobodat.at/pdf/IGF-Forschungsberichte_4_0288-0297.pdf))
 6. HFCs? Curbing Them Is Key to Climate-Change Strategy (Op-Ed), Hallie Kennan, Energy Innovation: Policy and Technology ([Link](http://www.livescience.com/38519-refrigerant-hfcs-devastating-to-climate.html))
 7. How do we know more CO2 is causing warming? ([Link](https://www.skepticalscience.com/empirical-evidence-for-co2-enhanced-greenhouse-effect.htm))
+8. [Does CO2 always correlate with temperature (and if not, why not?)](https://www.skepticalscience.com/co2-temperature-correlation.htm)
+9. [Earth itself is telling us there’s nothing to worry about in doubled, or even quadrupled, atmospheric CO2](http://images.google.de/imgres?imgurl=http%3A%2F%2Fnoconsensus.files.wordpress.com%2F2011%2F05%2Fimage1.png&imgrefurl=https%3A%2F%2Fwattsupwiththat.com%2F2011%2F06%2F02%2Fearth-itself-is-telling-us-there%25E2%2580%2599s-nothing-to-worry-about-in-doubled-or-even-quadrupled-atmospheric-co2%2F&h=464&w=728&tbnid=gYUsrd5307Kh7M%3A&vet=1&docid=xveKUdso0rpENM&ei=QeRzWM-HCIfuUs3OoLgG&tbm=isch&client=ubuntu&iact=rc&uact=3&dur=140&page=8&start=170&ndsp=23&ved=0ahUKEwiPrIvt5bXRAhUHtxQKHU0nCGc4ZBAzCFooWDBY&bih=671&biw=1301)
+10. [China Exports Pollution to U.S., Study Finds](https://www.nytimes.com/2014/01/21/world/asia/china-also-exports-pollution-to-western-us-study-finds.html?_r=0)
