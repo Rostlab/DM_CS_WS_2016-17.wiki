@@ -48,6 +48,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Correlation of Austria data with aggregated data and distinct data of neighboring countries
   * Show who is contributing more to Austria's pollution
 
+* [[Week 07 (W52 Jan11) Global Climate Dataset]] -- Main findings:
+  * 
+
 
 ## Long Description
 
