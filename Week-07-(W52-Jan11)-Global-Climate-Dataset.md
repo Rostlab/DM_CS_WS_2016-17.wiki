@@ -19,9 +19,10 @@ The past few weeks we have been working on the analysis of various emissions tha
 * Source Date: 1960 - 2015
 
 ## 3 - Goals achieved
-* Biggest contributors in emissions
+* Biggest contributors-countries with highest rates of emissions
 * Estimation of average warming
 * Correlation of local temperature with global emissions
+* Analysis of our collective results
 * Setup of prediction model
 
 ## 4 - Biggest contributors to emissions
