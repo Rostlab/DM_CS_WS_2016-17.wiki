@@ -66,8 +66,13 @@ Protein drink categorized as beverages described in "categories_tags" is "en:die
 
 ## 1.4 Predicting whether an item is chocolate
 
+We used the sugar, fat, salt and energy content per 100g to predict whether an item is chocolate. For this we excluded all columns that contained a NaN value in one of the relevant fields and created a random forest using scikit learn. The forest was fit with a training set created with the train_test_split function and tested with the cross_val_score function provided by scikit learn. This lead to really high accuracy scores of about 97% - 98%. 
 
+These scores seemed unrealistic so we used the same forest to predict chocolates in the subset of foods that are tagged as candy and then counted the items with the word 'Chocolate' in their categories field. 60 items were predicted to be chocolate whereas 294 items had 'Chocolate' in their categories. All of the items that were predicted to be chocolate also had 'Chocolate' in their categories, so they are most likely true positives. That still means that the forest does poorly at identifying chocolate, which implies that the high accuracy scores come from correctly classifying non-chocolates as non-chocolates. 
+
+To improve the ability of our forest to identify chocolate we might need to specialize more and predict sub-types of chocolate (like dark/white/milk chocolate) and/or use more fields for the predictions than just fat, sugar, energy and salt contents. If we use our test set to optimize our forest this way we run the risk of overfitting, which is why we need a validation set in addition to the training and test sets.
 
 ## 2. Future Work
 
 * Play around with our machine learning code: Try to specialize more (e.g. predict dark chocolate instead of chocolate), try to predict different attributes, etc.
+* Use a training, validation and test set instead of only training and test
