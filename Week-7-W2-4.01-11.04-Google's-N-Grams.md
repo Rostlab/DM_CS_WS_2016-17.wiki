@@ -22,8 +22,9 @@ We decided to predict the word that follows a sample word in the two different c
 We will write the algorithm in Python using appJar (http://appjar.info/) and create a GUI in which a user can type a word and get the following word of both contexts displayed.
 
 Our first attempt to implement the algorithm will be based on Markov Chains. The idea is very well explained here: https://sookocheff.com/post/nlp/ngram-modeling-with-markov-chains/. The algorithm calculates probabilities of the following words based on the bigram counts, and chooses the one with the highest probability. If the probabilities of multiple words are equal, it chooses randomly among them.  We will first try the algorithm using Shakespeare play dataset, and then adopt it for Google's NGrams.  
-This algorithm can be used for our Tasks 4) and 2). 
 
-In 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bigram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
+This algorithm can be used for our Tasks 4) and 2): 
+
+In task 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bigram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
 
 In task 4) we want to predict predecessors and successors of samples. So we will fuse these two tasks and program a GUI which will give us results for these two tasks.
