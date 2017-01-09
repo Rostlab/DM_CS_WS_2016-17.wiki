@@ -7,13 +7,13 @@
 
 From last week we have the Shakespeare dataset divided by scenes and tagged with genres. As before we divided the dataset into test and training parts, 20% and 80% respectively. We used the same algorithm with two distance measures, which was explained in the previous weeks. We again create a profile for each category and each scene from the test set, and compare each scene profile with all category profiles. This week the two distance measures were combined into one, simply by weighted sum of both in order to make them of same scale. We run the algorithm 5 times, each time using different parts as training sets. In total around 70% of the scenes were classified correctly.
 
-As a comparison we tried built in classifiers and feature extractors from scikit-learn python library on the same "raw" dataset (containing only text and genre of each scene , not uni- and bi-grams). More about the library can be found [here](http://scikit-learn.org/stable/index.html). The text of the scenes was converted into a bag-of-words vector using sklearn.feature_extraction.text library. Then two different classifiers were used: Multinomial Naive Bayes and Linear Support Vector Classifiers. The results were 75% and 70% correctly identified scenes accordingly. Thus we can conclude that our classifier has a comparable success rate. 
+As a comparison we tried built in classic classifiers and text feature extractors from scikit-learn python library on the same "raw" dataset (containing only text and genre of each scene , not uni- and bi-grams). More about the library can be found [here](http://scikit-learn.org/stable/index.html). The text of the scenes was converted into a bag-of-words vector using sklearn.feature_extraction.text library. Then two different classifiers were used: Multinomial Naive Bayes and Linear Support Vector Classifiers. The results were approximately 75% and 70% correctly identified scenes accordingly. Thus we can conclude that our classifier has a comparable success rate. 
 
-In the next weeks, the algorithm will be improved by using the bigrams data. For demonstration purposes we will work on creating a GUI in which a user could enter a scene from Shakespeare play, and get a genre as an output.  
+In the next weeks, the algorithm will be modified to use the bi-grams data in addition to uni-grams. Also, for demonstration purposes we will work on creating a GUI in which a user could enter a scene from Shakespeare play, and get a genre as an output.  
 
 ###Downloading and cleaning:
 
-The Downloading is still progressing on the server. Unfortunately due to the memory issues, the running processes have been killed and had to be restarted. Since an error had ocurred during the time we were not able to log in no cleaned tables are available yet.
+The Downloading is still progressing on the server. Unfortunately due to the memory issues, the running processes have been killed and had to be restarted. Since an error had occurred during the time we were not able to log in no cleaned tables are available yet.
 
 ###Word Prediction:
 
@@ -25,6 +25,6 @@ Our first attempt to implement the algorithm will be based on Markov Chains. The
 
 This algorithm can be used for our Tasks 4) and 2): 
 
-In task 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bigram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
+In task 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bi-gram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
 
 In task 4) we want to predict predecessors and successors of samples. So we will fuse these two tasks and program a GUI which will give us results for these two tasks.
