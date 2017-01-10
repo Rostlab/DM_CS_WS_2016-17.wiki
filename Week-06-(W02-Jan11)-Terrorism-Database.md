@@ -167,6 +167,9 @@ Plot of error vs actual values with outliers
 Without outliers
 ![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
 
+### 2.3.4 Future improvements
+* Currently our prediction does not depend on the group which carried out the attack. We can include a group profile to the predictor variables.
+
 ************************************************************************
 
 #####Figure 1 - Example figure
