@@ -50,7 +50,7 @@ Total Entries: 132544
 
 ### 2.1.2 Predicting nkill
 
-####**Frequency of number of kills:**
+####**Frequency of number of kills**
 
 As we can see in fig. 1 we were able to conclude that the majority of the attacks has 1 or less number of kills.
 
@@ -58,7 +58,7 @@ As we can see in fig. 1 we were able to conclude that the majority of the attack
 [![ScreenShot](http://i.imgur.com/0JxED8X.png)](http://i.imgur.com/0JxED8X.png)
 
 
-####**Classification of errors:** 
+####**Classification of errors** 
 
 We computed a metric of error:
 
@@ -71,8 +71,12 @@ In fig. 2 we can see the distribution of the error.
 
 From this two charts we concluded that we can predict to within +-5 nkills with an accuracy of 91.66% (the median error was 1.27). despite this good result we should take into account that the majority of the attacks has a low number of victims, therefore it is expected a low value in the estimated value.
 
-Distribution of errors
-![Distribution of error magnitude](http://i.imgur.com/ApkdNiG.png)
+####**Error variation dependinf on number of kills** 
+We wanted also to check if the error in the data was constant or depending if the incident had a higher or lower number of victims.
+In the fig. 3 we can see that the error obtained increases when the number of victims also increases.
+
+##### Figure 3 - Frequencies of the error
+[![ScreenShot](http://i.imgur.com/TUodY93.png)](http://i.imgur.com/TUodY93.png)
 
 Plot of error vs actual value with outliers
 ![Nkill + Nwounds with outliers](http://i.imgur.com/TUodY93.png)
