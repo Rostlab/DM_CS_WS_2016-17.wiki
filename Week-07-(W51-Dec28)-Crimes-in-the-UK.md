@@ -24,8 +24,8 @@ Given the demographic and criminal data about the different areas in the UK, we 
 
 3. Stop and Search Probability for a person that visits an area:
 Our data set comprises information about stop and searches (S&S) in the UK since 2014. Unlike the crime data, S&S provide more background information about the suspects (age, ethnicity, gender,...) and the police officer(s) who handled the case. With the help of this data we aim to predict the probability of a person getting stopped and searched in a certain area, given his/her background.  
-**Input**: Information about the person, demographic data of the destination area    
-**Output**: The probability of getting stopped and searched in this areas in a day.    
+**Input**: Information about the person, demographic data of the destination area, a week day    
+**Output**: The probability of getting stopped and searched in this areas in the given week day.    
 **Application**:    
  * Generate a map with the probabilities of a specific person getting stopped and searched in different areas in the UK for comparison
 
