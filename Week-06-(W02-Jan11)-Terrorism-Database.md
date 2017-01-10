@@ -64,7 +64,7 @@ Above 51: 393, 0.30%
 
 <<Insert error vs actual value graph and error distribution chart>>
 
-Hence we can predict to within +-5 nkills with an accuracy of 91.66%
+Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median error is 1.27.
 
 ### 2.3.2 Predicting nwound
 
@@ -86,7 +86,7 @@ Above 51: 950, 0.72%
 
 <<Insert error vs actual value graph and error distribution chart>>
 
-Hence we can predict to within +-5 nwounds with an accuracy of 85.97%
+Hence we can predict to within +-5 nwounds with an accuracy of 85.97%. The median error is 2.10.
 
 
 ### 2.3.2 Predicting nkill + nwound
@@ -109,7 +109,7 @@ Above 51: 1416, 1.07%
 
 <<Insert error vs actual value graph and error distribution chart>>
 
-Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%
+Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. The median error is 3.26.
 ************************************************************************
 
 #####Figure 1 - Example figure
