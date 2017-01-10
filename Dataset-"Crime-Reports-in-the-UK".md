@@ -34,6 +34,9 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
  * Predict the probability of a person with a specific background getting stopped and searched in a certain area in a day
  * Qualitative assessment of police forces with respect to solving crimes of different types.  
 * [[Week-08-(W1-Jan11)-Crimes-in-the-UK]]
+ * Conducted descriptive statistics on the crime data, location accuracy, and demographical influences.
+ * Included two new datasets about i) police forces ii) demographical structure of LSOAs and MSOAs.
+ * Measured the inaccuracy rate of crime locations, demonstrated in the dark maps. 
  
 ## Prediction Goals
 
