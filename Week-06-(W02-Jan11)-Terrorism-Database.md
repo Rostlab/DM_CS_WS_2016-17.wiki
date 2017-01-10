@@ -69,7 +69,7 @@ In fig. 2 we can see the distribution of the error.
 ##### Figure 2 - Frequencies of the error
 [![ScreenShot](http://i.imgur.com/TFgTauj.png)](http://i.imgur.com/TFgTauj.png)
 
-Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median error is 1.27.
+From this two charts we concluded that we can predict to within +-5 nkills with an accuracy of 91.66% (the median error was 1.27). despite this good result we should take into account that the majority of the attacks has a low number of victims, therefore it is expected a low value in the estimated value.
 
 Distribution of errors
 ![Distribution of error magnitude](http://i.imgur.com/ApkdNiG.png)
