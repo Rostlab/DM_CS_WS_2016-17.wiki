@@ -31,7 +31,7 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 * [[Week-07-(W51-Dec28)-Crimes-in-the-UK]] -- Prediction goals (more details in the wiki-entry):
  * Predict the effects of demographic structure on criminal behaviour
  * Detect anomalous areas with respect to criminal behavior based on demographic structure
- * Predict the probability of a person with a specific background getting stopped and searched in a certain area in a day
+ * Predict the probability of a person with a specific background getting stopped and searched in a certain area on a specific week day
  * Qualitative assessment of police forces with respect to solving crimes of different types.  
 * [[Week-08-(W1-Jan11)-Crimes-in-the-UK]]
  * Conducted descriptive statistics on the crime data, location accuracy, and demographical influences.
