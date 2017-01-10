@@ -31,11 +31,85 @@ During the descriptive analysis of the data we reached into some conclusions tha
 
 After considering the descriptive analysis, the group decided that the most promising predictive analysis that should be considered are:
 
-- **Predict the terrorist group based on the attack caracteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
+- **Predict the terrorist group based on the attack characteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
 
-- **Predict the demographic characteristics of teh places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data.
+- **Predict the demographic characteristics of the places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data.
+
+- **Predict the number of victims of an attack based on the type of attack, target of the attack, and weapons used.
+
+## 2.3 Prediction of Number of Victims
+
+We used a Linear Regression model to predict the number of victims of an attack. The training and prediction are done based on the variables which can be used to define an attack: 
+'iyear', 'extended', 'suicide', 'nperps', 'ishostkid', 'nhostkid', 'weaptype','attacktype', 'targtype'
+We tried to predict nkill, nwound, and nkill+nwound. 
+Total Entries: 132544
+
+### 2.3.1 Predicting nkill
+
+Frequency of number of kills:
+Less than 1: 75988, 57.33%
+Between 2 and 5: 43846, 33.08%
+Between 6 and 10: 7033, 5.31%
+Between 11 and 20: 3537, 2.67%
+Between 21 and 50: 1649, 1.24% 
+Above 51: 491, 0.37%
+
+Classification of errors: 
+Less than 1: 57863, 43.66%
+Between 2 and 5: 63616, 48.0%
+Between 6 and 10: 7140, 5.39%
+Between 11 and 20: 2309, 1.74%
+Between 21 and 50: 1223, 0.92% 
+Above 51: 393, 0.30%
+
+<<Insert error vs actual value graph and error distribution chart>>
+
+Hence we can predict to within +-5 nkills with an accuracy of 91.66%
+
+### 2.3.2 Predicting nwound
+
+Frequency of number of wounded:
+Less than 1: 88938, 67.1%
+Between 2 and 5: 26379, 19.9%
+Between 6 and 10: 8230, 6.21%
+Between 11 and 20: 4712, 3.56%
+Between 21 and 50: 3058, 2.31% 
+Above 51: 1227, 0.93%
+
+Classification of errors: 
+Less than 1: 39526, 29.82%
+Between 2 and 5: 74419, 56.15%
+Between 6 and 10: 10545, 7.96%
+Between 11 and 20: 4188, 3.16%
+Between 21 and 50: 2916, 2.2% 
+Above 51: 950, 0.72%
+
+<<Insert error vs actual value graph and error distribution chart>>
+
+Hence we can predict to within +-5 nwounds with an accuracy of 85.97%
 
 
+### 2.3.2 Predicting nkill + nwound
+
+Frequency of number of killed + wounded:
+Less than 1: 61776, 46.61%
+Between 2 and 5: 44672, 33.7%
+Between 6 and 10: 12328, 9.3%
+Between 11 and 20: 7288, 5.5%
+Between 21 and 50: 4593, 3.47% 
+Above 51: 1887, 1.42%
+
+Classification of errors: 
+Less than 1: 29302, 22.11%
+Between 2 and 5: 67964, 51.28%
+Between 6 and 10: 24811, 18.72%
+Between 11 and 20: 4346, 3.28%
+Between 21 and 50: 4705, 3.55% 
+Above 51: 1416, 1.07%
+
+<<Insert error vs actual value graph and error distribution chart>>
+
+Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%
 ************************************************************************
 
 #####Figure 1 - Example figure
