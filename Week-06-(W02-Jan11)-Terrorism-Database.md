@@ -33,18 +33,19 @@ After considering the descriptive analysis, the group decided that the most prom
 
 - **Predict the terrorist group based on the attack characteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
 
+- **Predict the number of victims of an attack**, based on the type of attack, target of the attack, and weapons used.
+
 - **Predict the demographic characteristics of the places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data.
 
-- **Predict the number of victims of an attack based on the type of attack, target of the attack, and weapons used.
 
-## 2.3 Prediction of Number of Victims
+## 2.1 Prediction of Number of Victims
 
 We used a Linear Regression model to predict the number of victims of an attack. The training and prediction are done based on the variables which can be used to define an attack: 
 'iyear', 'extended', 'suicide', 'nperps', 'ishostkid', 'nhostkid', 'weaptype','attacktype', 'targtype'
 We tried to predict nkill, nwound, and nkill+nwound. 
 Total Entries: 132544
 
-### 2.3.1 Predicting nkill
+### 2.1.1 Predicting nkill
 
 **Frequency of number of kills:**
 
