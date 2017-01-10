@@ -49,7 +49,7 @@ Total Entries: 132544
 
 **Frequency of number of kills:**
 
-[![ScreenShot](http://i.imgur.com/hlvkrMl.png)](http://i.imgur.com/hlvkrMl.png)
+[![ScreenShot](http://i.imgur.com/0JxED8X.png)](http://i.imgur.com/0JxED8X.png)
 
 
 **Less than 1:** 75988, 57.33%
