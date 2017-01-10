@@ -52,18 +52,6 @@ Total Entries: 132544
 [![ScreenShot](http://i.imgur.com/0JxED8X.png)](http://i.imgur.com/0JxED8X.png)
 
 
-**Less than 1:** 75988, 57.33%
-
-**Between 2 and 5:** 43846, 33.08%
-
-**Between 6 and 10:** 7033, 5.31%
-
-**Between 11 and 20:** 3537, 2.67%
-
-**Between 21 and 50:** 1649, 1.24% 
-
-**Above 51:** 491, 0.37%
-
 **Classification of errors:** 
 
 **Less than 1:** 57863, 43.66%
