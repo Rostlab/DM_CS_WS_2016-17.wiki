@@ -47,19 +47,31 @@ Total Entries: 132544
 ### 2.3.1 Predicting nkill
 
 Frequency of number of kills:
+
 Less than 1: 75988, 57.33%
+
 Between 2 and 5: 43846, 33.08%
+
 Between 6 and 10: 7033, 5.31%
+
 Between 11 and 20: 3537, 2.67%
+
 Between 21 and 50: 1649, 1.24% 
+
 Above 51: 491, 0.37%
 
 Classification of errors: 
+
 Less than 1: 57863, 43.66%
+
 Between 2 and 5: 63616, 48.0%
+
 Between 6 and 10: 7140, 5.39%
+
 Between 11 and 20: 2309, 1.74%
+
 Between 21 and 50: 1223, 0.92% 
+
 Above 51: 393, 0.30%
 
 Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median error is 1.27.
@@ -76,19 +88,31 @@ Without outliers
 ### 2.3.2 Predicting nwound
 
 Frequency of number of wounded:
+
 Less than 1: 88938, 67.1%
+
 Between 2 and 5: 26379, 19.9%
+
 Between 6 and 10: 8230, 6.21%
+
 Between 11 and 20: 4712, 3.56%
+
 Between 21 and 50: 3058, 2.31% 
+
 Above 51: 1227, 0.93%
 
 Classification of errors: 
+
 Less than 1: 39526, 29.82%
+
 Between 2 and 5: 74419, 56.15%
+
 Between 6 and 10: 10545, 7.96%
+
 Between 11 and 20: 4188, 3.16%
+
 Between 21 and 50: 2916, 2.2% 
+
 Above 51: 950, 0.72%
 
 Hence we can predict to within +-5 nwounds with an accuracy of 85.97%. The median error is 2.10.
@@ -105,19 +129,31 @@ Without outliers
 ### 2.3.3 Predicting nkill + nwound
 
 Frequency of number of killed + wounded:
+
 Less than 1: 61776, 46.61%
+
 Between 2 and 5: 44672, 33.7%
+
 Between 6 and 10: 12328, 9.3%
+
 Between 11 and 20: 7288, 5.5%
+
 Between 21 and 50: 4593, 3.47% 
+
 Above 51: 1887, 1.42%
 
 Classification of errors: 
+
 Less than 1: 29302, 22.11%
+
 Between 2 and 5: 67964, 51.28%
+
 Between 6 and 10: 24811, 18.72%
+
 Between 11 and 20: 4346, 3.28%
+
 Between 21 and 50: 4705, 3.55% 
+
 Above 51: 1416, 1.07%
 
 Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. The median error is 3.26.
