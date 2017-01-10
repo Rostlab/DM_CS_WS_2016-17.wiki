@@ -93,7 +93,7 @@ By looking at the data, we concluded that in 4% of the attacks at least one perp
 #####Figure 9 - Percentage of suicide by attack type.
 [![ScreenShot](http://i.imgur.com/2hpxHlp.png)](http://i.imgur.com/2hpxHlp.png)
 
-Regarding the type of weapons involved in suicidal attacks (fig. 10), we concluded that Vehicles (excluding car bombs or truck bombs) and explosives have the greatest rates of suicides.
+Regarding the type of weapons involved in suicidal attacks (fig. 10), we concluded that Vehicles (excluding car bombs or truck bombs) and explosives have the greatest rates of suicides.
 
 #####Figure 10 - Percentage of suicide in each weapon type.
 [![ScreenShot](http://i.imgur.com/pH1wowF.png)](http://i.imgur.com/pH1wowF.png)
