@@ -33,7 +33,8 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
  * Detect anomalous areas with respect to criminal behavior based on demographic structure
  * Predict the probability of a person with a specific background getting stopped and searched in a certain area in a day
  * Qualitative assessment of police forces with respect to solving crimes of different types.  
-
+* [[Week-08-(W1-Jan11)-Crimes-in-the-UK]]
+ 
 ## Prediction Goals
 
 * What are the expected outcomes for a crime in a certain region? Has this pattern changed over time?
