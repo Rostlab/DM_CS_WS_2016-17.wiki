@@ -107,9 +107,11 @@ Between 11 and 20: 4346, 3.28%
 Between 21 and 50: 4705, 3.55% 
 Above 51: 1416, 1.07%
 
-<<Insert error vs actual value graph and error distribution chart>>
-
 Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. The median error is 3.26.
+
+![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
+![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
+![Distribution of error magnitude](http://i.imgur.com/7NZ22Qs.png)
 ************************************************************************
 
 #####Figure 1 - Example figure
