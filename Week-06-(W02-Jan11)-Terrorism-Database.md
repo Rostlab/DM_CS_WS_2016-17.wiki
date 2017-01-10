@@ -45,12 +45,23 @@ We used a Linear Regression model to predict the number of victims of an attack.
 We tried to predict nkill, nwound, and nkill+nwound. 
 Total Entries: 132544
 
-### 2.1.1 Predicting nkill
+### 2.1.1 Methodology
+
+
+### 2.1.2 Predicting nkill
 
 **Frequency of number of kills:**
 
+As we can see in fig. 1 we were able to conclude that the majority of the attacks has 1 or less number of kills.
+
+##### Figure 1 - Top 15 groups with more incidents (click on images to open in new tab)
 [![ScreenShot](http://i.imgur.com/0JxED8X.png)](http://i.imgur.com/0JxED8X.png)
 
+We computed a metric of error:
+
+error = predicted_value - actual_value 
+
+In fig. 2 we can see the distribution of the error.
 
 **Classification of errors:** 
 
