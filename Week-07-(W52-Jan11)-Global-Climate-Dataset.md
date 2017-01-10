@@ -23,9 +23,23 @@ The past few weeks we have been working on the analysis of various emissions tha
 * Estimation of average warming
 * Correlation of local temperature with global emissions
 * Analysis of our collective results
+* k-mean clustering of the countries with respect to the emissions
 * Setup of prediction model
 
-## 4 - Biggest contributors to emissions
+## 4- K-mean clustering
+ We further tried detail our experiments with the data by k mean clustering.k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.We wanted to see how our variables ie emissions are inter related with each other or if there are some patterns which all countries are showing for the emissions around the world.So we tried to cluster our data into 3 groups and carried our iteration for 5000 to get the appropriate centroid of the each cluster.
+The results remained the same irrespective of the comparative variables we chose i.e. CO2 emissions vs methane or CO2 vs other greenhouse gasses emissions.
+The clusters we got are as follows
+1 'Angola'	'Albania'	'United Arab Emirates'	'Argentina'	'Armenia'	'Austria'	'Azerbaijan'	'Belgium'	'Benin'	'Bangladesh'	'Bulgaria'	'Bahrain'	'Bosnia and Herzegovina'	'Belarus'	'Bolivia'	'Brunei Darussalam'	'Botswana'	'Switzerland'	'Chile'	'Cote d''Ivoire'	'Cameroon'	'Congo. Rep.'	'Colombia'	'Costa Rica'	'Cuba'	'Cyprus'	'Czech Republic'	'Denmark'	'Dominican Republic'	'Algeria'	'Ecuador'	'Egypt. Arab Rep.'	'Eritrea'	'Spain'	'Estonia'	'Ethiopia'	'Finland'	'France'	'Gabon'	'United Kingdom'	'Georgia'	'Ghana'	'Gibraltar'	'Greece'	'Guatemala'	'Honduras'	'Croatia'	'Haiti'	'Hungary'	'Iran. Islamic Rep.'	'Iraq'	'Iceland'	'Israel'	'Italy'	'Jamaica'	'Jordan'	'Kazakhstan'	'Kenya'	'Kyrgyz Republic'	'Cambodia'	'Korea. Rep.'	'Kuwait'	'Lebanon'	'Libya'	'Sri Lanka'	'Lithuania'	'Luxembourg'	'Latvia'	'Morocco'	'Moldova'	'Mexico'	'Macedonia. FYR'	'Malta'	'Myanmar'	'Mongolia'	'Mozambique'	'Malaysia'	'Namibia'	'Nigeria'	'Nicaragua'	'Netherlands'	'Norway'	'Nepal'	'New Zealand'	'Oman'	'Pakistan'	'Panama'	'Peru'	'Philippines'	'Poland'	'Korea. Dem. People’s Rep.'	'Portugal'	'Paraguay'	'Qatar'	'Romania'	'Sudan'	'Senegal'	'Singapore'	'El Salvador'	'Slovak Republic'	'Slovenia'	'Sweden'	'Syrian Arab Republic'	'Togo'	'Thailand'	'Tajikistan'	'Turkmenistan'	'Trinidad and Tobago'	'Tunisia'	'Turkey'	'Tanzania'	'Ukraine'	'Uruguay'	'Venezuela. RB'	'Vietnam'	'Yemen. Rep.'	'South Africa'	'Congo. Dem. Rep.'	'Zambia'	'Zimbabwe'.
+2 -'Australia'	'Brazil'	'Canada'	'Germany'	'Indonesia'	'India'	'Ireland'	'Japan'	'Russian Federation'	'Saudi Arabia'	'Uzbekistan'
+3-'China'    'Hong Kong SAR. China'    'The United States'
+![]
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/co2%20n%20nitrous.jpg)
+![]
+(https://github.com/magiob/DataMining/blob/master/NewFolder.1/co2nhfc.jpg)
+The interesting thing was that China , Hong Kong SAR and the United States emissions were clustered together and were the main contributors to the emissions around the world.The first group which consisted of mainly the developing nations or undeveloped nations and who were small in size contributed the least in emissions
+
+## 5 - Biggest contributors to emissions
 
 We extracted data about emissions linked to global warming (carbon dioxide, methane, SF6 gas, nitrous oxide, HFC gas) and visualized them on the map based on the countries latitude and longitude with a library on R. We can see the countries with the highest emissions rates, thus the biggest contributors to global warming. As expected USA and China hold the leading position in the emissions. Apart from those, India, Russia, Brazil have also increased emissions but not at the same scale. These countries are also some with the highest population. It makes sense that population is correlated with the emissions in the modern world. Following are the visualized data on maps for year 2010.
 
@@ -43,7 +57,7 @@ In addition to this, we estimated the average warming per country and visualized
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/cfb7205e8c3843fa0d42d435270355156876993a/15942829_1444411398903891_123818812_o.png)
 
-## 5 - Correlation of local average temperature (Austria, India) with global emissions
+## 6 - Correlation of local average temperature (Austria, India) with global emissions
 
 Last week we correlated the average temperature of Austria with the neighboring countries. We could find some noticeable correlation of the total emissions of the neighbors and the temperature of Austria. This time we made use again of the data of previous weeks (climate data for Austria and India) and correlated them with the global emissions. Based on the literature we found, a percentage of emissions can travel through long distances even along oceans through the atmosphere. It is hard to predict though where they will move to as it is affected by a number of complicated factors. With this motivation we decided to correlate the temperature with the regional and global emissions. Following is the correlation analysis for India and Austria respectively. We observe that the correlation results are still not clear, as for some emissions in some regions we have positive correlation, while for others negative or hard to tell. Focusing on the global ones, we can see a slight positive correlation, which is actually the expected result based on the research on climate change.
 
@@ -61,11 +75,13 @@ A different more detailed view of the correlation analysis is presented in the f
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/2957c35c0d18bf2e91e5e7d13dd056c895820df6/15877853_1193510530704690_1833773004_o.png)
 
-## 6 - Strategy for our prediction model
+## 7 - Strategy for our prediction model
 We are planning to create a prediction model that will take as input the country and the target year. The final output will be the temperature at the given year, as well as the countries that are contributing more to this local rise of temperature. Based on the literature we found around 50% of emissions travel through the atmosphere, while the rest is absorbed by the sea, plants, ground. From this 50% of emissions it is really hard to predict towards which direction it will move as it is affected by many complicated and seasonal factors. Nevertheless, there are reports like the one talking about China pollution affecting west coast of USA in our references that support this claim. We will have to make the assumption that emissions can move uniformly towards all targets with a decreasing rate based on the distance of the target country and emissions source. Based on our analysis of previous weeks, we know that emissions are increasing linearly over the years, and for some cases exponentially. Thus regression would be employed to estimate the emissions at the target year. On the other hand, analysis about temperature rise is not clear. There is a clear trend of oscillating temperature rise over a range of many years. Average warming would be around 2 degrees Celsius per century. Also, the function describing temperature-years looks like a semi-sinusoidal one, increasing linearly with fluctuations. On the other hand, correlation of emissions with temperatures does not show a clear positive correlation for all cases. However, we have to make the assumption that there is a clear positive correlation of the global emissions and the local temperature of a country, based on the numerous reports that support this. The challenge lies in predicting the temperature not only based on the average warming of previous years, but also based on the increasing global emissions. We would like to discuss our approach further during class.
 
-## 7 - Next Week Goals
+## 8 - Next Week Goals
 * Prediction model
+* Comparision of PLSR and PCR for determining which emissions in the respective countries are the the main   contributors to the Tavg rise around the World.
+ 
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
