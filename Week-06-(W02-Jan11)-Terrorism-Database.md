@@ -75,14 +75,14 @@ From this two charts we concluded that we can predict to within +-5 nkills with 
 We wanted also to check if the error in the data was constant or depending if the incident had a higher or lower number of victims.
 In the fig. 3 we can see that the error obtained increases when the number of victims also increases.
 
-##### Figure 3 - Frequencies of the error
+##### Figure 3 - Plot of error vs actual value with outliers
 [![ScreenShot](http://i.imgur.com/TUodY93.png)](http://i.imgur.com/TUodY93.png)
 
-Plot of error vs actual value with outliers
-![Nkill + Nwounds with outliers](http://i.imgur.com/TUodY93.png)
+To have a better understanding of this relation, we decided that we should remove some outliers values.
+In fig. 4 we can see the resulting plot.
 
-Without outliers
-![Nkill + Nwounds without outliers](http://i.imgur.com/EA3YZbh.png)
+##### Figure 4 - Plot of error vs actual value without outliers
+[![ScreenShot](http://i.imgur.com/EA3YZbh.png)](http://i.imgur.com/EA3YZbh.png)
 
 ### 2.3.2 Predicting nwound
 
