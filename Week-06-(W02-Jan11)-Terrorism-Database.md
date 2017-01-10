@@ -171,14 +171,6 @@ Without outliers
 ### 2.3.4 Future improvements
 * Currently our prediction does not depend on the group which carried out the attack. We can include a group profile to the predictor variables.
 
-************************************************************************
-
-#####Figure 1 - Example figure
-[![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
-
-#####Video 1 - Example video
-[![ScreenShot](http://i.imgur.com/XU53dLO.png)](https://www.youtube.com/watch?v=EWule71ZrSw)
-
 # 4 - Weekly Presentation
 
 Link
