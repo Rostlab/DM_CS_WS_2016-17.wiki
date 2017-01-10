@@ -42,6 +42,8 @@ London's Real Estate market is known famously for it's non-stop increasing price
   * Further analysis on Bigrams and initial looks at Trigrams.
 * [[Week 06 (W51 Dec21) London RE]]  -- Main findings:
   * We are beginning our look into predictive tasks.
+* [[Week 08 (W2 Jan11) London RE]] -- Main findings:
+  * Over these weeks, we have developed some more vital descriptive features for our dataset and are now looking into developing predictive features using all of the available data attributes. 
 
 ## Long Description
 
