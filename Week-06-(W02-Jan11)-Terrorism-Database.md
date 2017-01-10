@@ -62,9 +62,14 @@ Between 11 and 20: 2309, 1.74%
 Between 21 and 50: 1223, 0.92% 
 Above 51: 393, 0.30%
 
-<<Insert error vs actual value graph and error distribution chart>>
-
 Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median error is 1.27.
+
+Distribution of errors
+![Distribution of error magnitude](http://i.imgur.com/ApkdNiG.png)
+Plot of error vs actual value with outliers
+![Nkill + Nwounds with outliers](http://i.imgur.com/TUodY93.png)
+Without outliers
+![Nkill + Nwounds without outliers](http://i.imgur.com/EA3YZbh.png)
 
 ### 2.3.2 Predicting nwound
 
@@ -84,12 +89,16 @@ Between 11 and 20: 4188, 3.16%
 Between 21 and 50: 2916, 2.2% 
 Above 51: 950, 0.72%
 
-<<Insert error vs actual value graph and error distribution chart>>
-
 Hence we can predict to within +-5 nwounds with an accuracy of 85.97%. The median error is 2.10.
 
+Distribution of errors
+![Distribution of error magnitude](http://i.imgur.com/jTNR8f1.png)
+Plot of error vs actual value with outliers
+![Nkill + Nwounds with outliers](http://i.imgur.com/rnAcX3i.png)
+Without outliers
+![Nkill + Nwounds without outliers](http://i.imgur.com/FD5BNHg.png)
 
-### 2.3.2 Predicting nkill + nwound
+### 2.3.3 Predicting nkill + nwound
 
 Frequency of number of killed + wounded:
 Less than 1: 61776, 46.61%
@@ -109,9 +118,13 @@ Above 51: 1416, 1.07%
 
 Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. The median error is 3.26.
 
-![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
-![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
+Distribution of errors
 ![Distribution of error magnitude](http://i.imgur.com/7NZ22Qs.png)
+Plot of error vs actual values with outliers
+![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
+Without outliers
+![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
+
 ************************************************************************
 
 #####Figure 1 - Example figure
