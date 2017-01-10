@@ -66,8 +66,10 @@ Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median
 
 Distribution of errors
 ![Distribution of error magnitude](http://i.imgur.com/ApkdNiG.png)
+
 Plot of error vs actual value with outliers
 ![Nkill + Nwounds with outliers](http://i.imgur.com/TUodY93.png)
+
 Without outliers
 ![Nkill + Nwounds without outliers](http://i.imgur.com/EA3YZbh.png)
 
@@ -93,8 +95,10 @@ Hence we can predict to within +-5 nwounds with an accuracy of 85.97%. The media
 
 Distribution of errors
 ![Distribution of error magnitude](http://i.imgur.com/jTNR8f1.png)
+
 Plot of error vs actual value with outliers
 ![Nkill + Nwounds with outliers](http://i.imgur.com/rnAcX3i.png)
+
 Without outliers
 ![Nkill + Nwounds without outliers](http://i.imgur.com/FD5BNHg.png)
 
@@ -120,8 +124,10 @@ Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. 
 
 Distribution of errors
 ![Distribution of error magnitude](http://i.imgur.com/7NZ22Qs.png)
+
 Plot of error vs actual values with outliers
 ![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
+
 Without outliers
 ![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
 
