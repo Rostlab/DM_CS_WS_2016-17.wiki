@@ -84,6 +84,8 @@ In fig. 4 we can see the resulting plot.
 ##### Figure 4 - Plot of error vs actual value without outliers
 [![ScreenShot](http://i.imgur.com/EA3YZbh.png)](http://i.imgur.com/EA3YZbh.png)
 
+The results obtained so far in both pictures prove that due to the large density of data in the lower number of victims it is not possible to see clearly what is hapening in this area. In the next weeks we should continue and explore this. 
+
 ### 2.3.2 Predicting nwound
 
 **Frequency of number of wounded:**
