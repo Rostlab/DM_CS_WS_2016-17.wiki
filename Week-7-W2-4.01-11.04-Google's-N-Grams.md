@@ -28,3 +28,7 @@ This algorithm can be used for our Tasks 4) and 2):
 In task 2) we want to analyze by which words Shakespeare words could have been replaced according to Google's N-Grams. Our first idea was to always take the second word of the bi-gram and search for all words that precede that second word in Google's N-Grams. This will be extremely time consuming. With the Markov Algorithm we can establish a probability model of which words will most likely precede and follow our sample in both contexts - Shakespeare and Google's N-Gram database. We can then analyze the replacements over time. 
 
 In task 4) we want to predict predecessors and successors of samples. So we will fuse these two tasks and program a GUI which will give us results for these two tasks.
+
+
+### This week's presentation
+http://prezi.com/aajft3a-uftv/?utm_campaign=share&utm_medium=copy&rc=ex0share
