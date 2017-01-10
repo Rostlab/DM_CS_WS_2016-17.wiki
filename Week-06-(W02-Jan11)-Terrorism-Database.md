@@ -64,18 +64,8 @@ error = predicted_value - actual_value
 In fig. 2 we can see the distribution of the error.
 
 **Classification of errors:** 
-
-**Less than 1:** 57863, 43.66%
-
-**Between 2 and 5:** 63616, 48.0%
-
-**Between 6 and 10:** 7140, 5.39%
-
-**Between 11 and 20:** 2309, 1.74%
-
-**Between 21 and 50:** 1223, 0.92% 
-
-**Above 51:** 393, 0.30%
+##### Figure 1 - Top 15 groups with more incidents (click on images to open in new tab)
+[![ScreenShot](http://i.imgur.com/TFgTauj.png)](http://i.imgur.com/TFgTauj.png)
 
 Hence we can predict to within +-5 nkills with an accuracy of 91.66%. The median error is 1.27.
 
