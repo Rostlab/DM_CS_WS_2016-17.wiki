@@ -55,7 +55,7 @@ Regarding the median number of perpetrators, Central America and Caribbean have 
 However, it is also interesting to notice that Australasia & Oceania has a high median value of perpetrators per attack, despite the low number of attacks (see fig. 3) in this area.
 
 #####Figure 3 - Top Regions with median highest number of perpetrators in one attack
-[![ScreenShot](http://i.imgur.com/0JxED8X.png)](http://i.imgur.com/0JxED8X.png)
+[![ScreenShot](https://i.imgur.com/hlvkrMl.png)](https://i.imgur.com/hlvkrMl.png)
 
 ### Which kind of attack do they use? Does the type of attack depend on the group?
 
