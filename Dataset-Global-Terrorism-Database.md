@@ -40,9 +40,8 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * In the next weeks we should do some tasks of predictive analysis.
 
 * [[Week 06 (W02 Jan11) Terrorism Database]] -- Main findings:
-  * ...
-  * ...
-  * ...
+  * A preliminar experience in predicting the number of victims achieved good results.
+  * In the future it is also important to know how to predict the terrorist group.
 
 ## Long Description
 
