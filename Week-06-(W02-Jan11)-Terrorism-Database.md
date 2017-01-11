@@ -108,7 +108,7 @@ Finally, we try also to predict the "number of kill + number of wound". We achie
 [![ScreenShot](http://i.imgur.com/SsTQUoI.png)](http://i.imgur.com/SsTQUoI.png)
 
 ##### Figure 9 - Frequencies of the error in the "number of kills + number of wounded" prediction task.
-[![ScreenShot](...)](...)
+[![ScreenShot](http://i.imgur.com/fWLv8yH.png)](http://i.imgur.com/fWLv8yH.png)
 
 ##### Figure 10 - Plot of error vs actual value for the "number of kills + number of wounded" prediction task.
 [![ScreenShot](http://i.imgur.com/gwIN8mc.png)](http://i.imgur.com/gwIN8mc.png)
