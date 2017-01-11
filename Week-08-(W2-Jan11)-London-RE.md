@@ -20,4 +20,7 @@ Using OpenStreetMap, extracted vital information about the metro public transit 
 We are planning to use our current data as training data.
 
 ## More data-mining
-We are going to grab more recent entries from the Zoopla api and we will begin to use that data for our predictions.  We will factor in some correlations and previous data and try to predict prices for these newer listings.
+We are going to grab more recent entries from the Zoopla api and we will begin to use that data for our tests.  The information gathered from the training data will be able to somewhat accurately predict information for the test data.
+
+## Learning
+We are still exploring techniques and ways to accomplish this.
