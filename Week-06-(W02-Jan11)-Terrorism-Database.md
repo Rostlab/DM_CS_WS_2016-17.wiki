@@ -1,7 +1,7 @@
 # Summary & Index:
 In this week we started the predictive phase of our work. The main conclusions achieved are:
 
-- A preliminar experience in predicting the number of victims achieved good results.
+- A preliminarY experience in predicting the number of victims achieved good results.
 - In the future it is also important to know how to predict the terrorist group.
 
 ## Wiki Status - Concluded waiting for feedback
@@ -20,7 +20,7 @@ During the descriptive analysis of the data we reached into some conclusions tha
 
 - Despite the high number of terrorist groups present in the dataset there is a subset of terrorist groups that is responsible for the larger majority of the attacks and therefore only this subset should be considered in future analysis.
 
-- Some attacks have particular caracteristics, for instance, when kidnapping is involved.
+- Some attacks have particular cHaracteristics, for instance, when kidnapping is involved.
 
 - The majority of the text fields in the dataset are redundant with the numeric fields, and it does not worth to conduct a text mining analysis.
 
@@ -70,7 +70,7 @@ In fig. 2 we can see the distribution of the error.
 
 From this two charts we concluded that we can predict to within +-5 nkills with an accuracy of 91.66% (the median error was 1.27). despite this good result we should take into account that the majority of the attacks has a low number of victims, therefore it is expected a low value in the estimated value.
 
-###**Error variation dependinf on number of kills** 
+###**Error variation dependinG on number of kills** 
 We wanted also to check if the error in the data was constant or depending if the incident had a higher or lower number of victims.
 In the fig. 3 we can see that the error obtained increases when the number of victims also increases.
 
@@ -83,7 +83,7 @@ In fig. 4 we can see the resulting plot.
 ##### Figure 4 - Plot of error vs actual value without outliers for the number of kills prediction task.
 [![ScreenShot](http://i.imgur.com/EA3YZbh.png)](http://i.imgur.com/EA3YZbh.png)
 
-The results obtained so far in both pictures prove that due to the large density of data in the lower number of victims it is not possible to see clearly what is hapening in this area. In the next weeks we should continue and explore this. 
+The results obtained so far in both pictures prove that due to the large density of data in the lower number of victims it is not possible to see clearly what is happening in this area. In the next weeks we should continue and explore this. 
 
 ### 2.1.3 Predicting "Number of wound"
 
@@ -92,7 +92,7 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 ##### Figure 5 - Frequency of number of wounded
 [![ScreenShot](http://i.imgur.com/UzvwSTg.png)](http://i.imgur.com/UzvwSTg.png)
 
-##### Figure 6 - Frequencies of the error in the number of wonded prediction task.
+##### Figure 6 - Frequencies of the error in the number of wounded prediction task.
 [![ScreenShot](http://i.imgur.com/RG80MYi.png)](http://i.imgur.com/RG80MYi.png)
 
 ##### Figure 7 - Plot of error vs actual value for the wound number prediction task.
