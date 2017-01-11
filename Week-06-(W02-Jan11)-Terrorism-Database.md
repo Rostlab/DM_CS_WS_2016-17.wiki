@@ -66,7 +66,7 @@ error = predicted_value - actual_value
 
 In fig. 2 we can see the distribution of the error.
 
-##### Figure 2 - Frequencies of the error
+##### Figure 2 - Frequencies of the error in the number of kills prediction task.
 [![ScreenShot](http://i.imgur.com/TFgTauj.png)](http://i.imgur.com/TFgTauj.png)
 
 From this two charts we concluded that we can predict to within +-5 nkills with an accuracy of 91.66% (the median error was 1.27). despite this good result we should take into account that the majority of the attacks has a low number of victims, therefore it is expected a low value in the estimated value.
@@ -81,26 +81,28 @@ In the fig. 3 we can see that the error obtained increases when the number of vi
 To have a better understanding of this relation, we decided that we should remove some outliers values.
 In fig. 4 we can see the resulting plot.
 
-##### Figure 4 - Plot of error vs actual value without outliers
+##### Figure 4 - Plot of error vs actual value without outliers for the number of kills prediction task.
 [![ScreenShot](http://i.imgur.com/EA3YZbh.png)](http://i.imgur.com/EA3YZbh.png)
 
 The results obtained so far in both pictures prove that due to the large density of data in the lower number of victims it is not possible to see clearly what is hapening in this area. In the next weeks we should continue and explore this. 
 
-### 2.1.3 Predicting "Number of wound" and "number of kill + number of wound" 
+### 2.1.3 Predicting "Number of wound"
 
-Similarly to the prediction task for the number of kills, we try to predict "Number of wound" and "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
+Similarly to the prediction task for the number of kills, we try to predict "Number of wound". We achieved similar results, as we can see in the following figures.
 
 ##### Figure 5 - Frequency of number of wounded
 [![ScreenShot](http://i.imgur.com/UzvwSTg.png)](http://i.imgur.com/UzvwSTg.png)
 
-##### Figure 6 - ... wounded
+##### Figure 6 - Frequencies of the error in the number of wonded prediction task.
 [![ScreenShot](http://i.imgur.com/FXGxsbx.png)](http://i.imgur.com/FXGxsbx.png)
 
-##### Figure 8 - ... wounded Plot of error vs actual value without outliers
+##### Figure 8 - Plot of error vs actual value for the wound number prediction task.
 [![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
 
 
 ### 2.3.3 Predicting nkill + nwound
+
+Finally, we try also to predict the "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
 
 Frequency of number of killed + wounded:
 
