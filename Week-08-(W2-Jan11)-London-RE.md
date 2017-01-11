@@ -11,3 +11,13 @@ Short summary of the work done over this time period is:
 ## Public Transit data:
 Using OpenStreetMap, extracted vital information about the metro public transit system 
 
+## Histogram of Nearest Public Station
+![Histo!](https://github.com/Rostlab/DM_CS_WS_2016-17/blob/londonre/Distance%20in%20Kilometers.png?raw=true)
+
+# Predictive Tasks - Future Work
+
+## Use of current values as training data
+We are planning to use our current data as training data.
+
+## More data-mining
+We are going to grab more recent entries from the Zoopla api and we will begin to use that data for our predictions.  We will factor in some correlations and previous data and try to predict prices for these newer listings.
