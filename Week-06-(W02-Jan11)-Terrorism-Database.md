@@ -96,13 +96,7 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 ##### Figure 6 - ... wounded
 [![ScreenShot](http://i.imgur.com/FXGxsbx.png)](http://i.imgur.com/FXGxsbx.png)
 
-##### Figure 7 - ... wounded Distribution of errors
-[![ScreenShot](http://i.imgur.com/jTNR8f1.png)](http://i.imgur.com/jTNR8f1.png)
-
-##### Figure 8 - ... wounded Plot of error vs actual value with outliers
-[![ScreenShot](http://i.imgur.com/jTNR8f1.png)](http://i.imgur.com/jTNR8f1.png)
-
-##### Figure 9 - ... wounded Plot of error vs actual value without outliers
+##### Figure 8 - ... wounded Plot of error vs actual value without outliers
 [![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
 
 
