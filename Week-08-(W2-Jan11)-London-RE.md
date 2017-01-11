@@ -23,4 +23,4 @@ We are planning to use our current data as training data.
 We are going to grab more recent entries from the Zoopla api and we will begin to use that data for our tests.  The information gathered from the training data will be able to somewhat accurately predict information for the test data.
 
 ## Learning
-We are still exploring techniques and ways to accomplish this.
+We are still exploring techniques and ways to accomplish this.  As we have just gotten back from Holidays, we are planning on meeting this week to discuss our tasks.  Please stay tuned.
