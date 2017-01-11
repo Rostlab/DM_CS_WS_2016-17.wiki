@@ -9,7 +9,15 @@ Short summary of the work done over this time period is:
 # Details of work done:
 
 ## Public Transit data:
-Using OpenStreetMap, extracted vital information about the metro public transit system 
+Using OpenStreetMap, extracted vital information about the metro public transit system. Just like Munich, London is divided into zones (in the form of rings) starting from the middle of the city and then spreading outwards. Most of our listings lie between the 1st and 2.5th zone, approximately 80% to be more accurate.
+
+Location of the Public Transit points:
+![](http://i.imgur.com/lMQcc9a.png) 
+
+Location of the property listings:
+![](http://i.imgur.com/mF0RUcf.png)
+
+The majority of the listings have a public transit point within a 1 kilometer radius. A conclusive correlation between the price and just the distance is difficult to make because of this nature of data.
 
 ## Histogram of Nearest Public Station
 ![Histo!](https://github.com/Rostlab/DM_CS_WS_2016-17/blob/londonre/Distance%20in%20Kilometers.png?raw=true)
