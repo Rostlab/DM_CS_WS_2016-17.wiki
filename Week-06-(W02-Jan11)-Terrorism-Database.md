@@ -46,6 +46,7 @@ Total Entries: 132544
 
 ### 2.1.1 Methodology
 
+In order to have a first appraisal on predicting the number of victims/wounded, we fitted a linear model (Linear Regression) with several categorical and numeric variables (e.g. year of the attack, success of the attack, existence of suicides, weapon type, target type, attack type). Throughout these experiments we used 10-fold cross validation.
 
 ### 2.1.2 Predicting nkill
 
