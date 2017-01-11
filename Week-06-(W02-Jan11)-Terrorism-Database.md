@@ -8,8 +8,6 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 ## Index 
 
-###[**name**](link)
-
 # Weekly work 
 
 # 1 - Descriptive phase Conclusions
