@@ -33,9 +33,9 @@ After considering the descriptive analysis, the group decided that the most prom
 
 - **Predict the terrorist group based on the attack characteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
 
-- **Predict the number of victims of an attack**, based on the type of attack, target of the attack, and weapons used.
+- **Predict the number of victims of an attack**, based on the type of attack, target of the attack, and weapons used. This can be useful for the civil protection to better allocate resources when a terrorist attack occurs. 
 
-- **Predict the demographic characteristics of the places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data.
+- **Predict the demographic characteristics of the places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data. And this task is also useful in order for governments to take preventive measures.
 
 
 ## 2.1 Prediction of Number of Victims
