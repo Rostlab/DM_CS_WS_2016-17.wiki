@@ -100,7 +100,7 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 [![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
 
 
-### 2.3.3 Predicting nkill + nwound
+### 2.1.4 Predicting nkill + nwound
 
 Finally, we try also to predict the "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
 
@@ -114,52 +114,12 @@ Finally, we try also to predict the "number of kill + number of wound". We achie
 [![ScreenShot](http://i.imgur.com/gwIN8mc.png)](http://i.imgur.com/gwIN8mc.png)
 
 
-
-Frequency of number of killed + wounded:
-
-Less than 1: 61776, 46.61%
-
-Between 2 and 5: 44672, 33.7%
-
-Between 6 and 10: 12328, 9.3%
-
-Between 11 and 20: 7288, 5.5%
-
-Between 21 and 50: 4593, 3.47% 
-
-Above 51: 1887, 1.42%
-
-Classification of errors: 
-
-Less than 1: 29302, 22.11%
-
-Between 2 and 5: 67964, 51.28%
-
-Between 6 and 10: 24811, 18.72%
-
-Between 11 and 20: 4346, 3.28%
-
-Between 21 and 50: 4705, 3.55% 
-
-Above 51: 1416, 1.07%
-
-Hence we can predict to within +-5 nkills + nwounds with an accuracy of 73.39%. The median error is 3.26.
-
-Distribution of errors
-![Distribution of error magnitude](http://i.imgur.com/7NZ22Qs.png)
-
-Plot of error vs actual values with outliers
-![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
-
-Without outliers
-![Nkill + Nwounds without outliers]()
-
-### 2.3.4 Future improvements
+### 2.1.5 Future improvements
 * Currently our prediction does not depend on the group which carried out the attack. We can include a group profile to the predictor variables.
 
 # 4 - Weekly Presentation
 
-Link
+https://docs.google.com/presentation/d/1NuD8CwMMkfFydBnP1C-p3W9Jke0yRPuM5eZ0STfF7DA/edit?usp=sharing
 
 # 5 - Perceived Feedback
 
