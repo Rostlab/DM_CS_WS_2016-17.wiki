@@ -35,8 +35,7 @@ After considering the descriptive analysis, the group decided that the most prom
 
 - **Predict the number of victims of an attack**, based on the type of attack, target of the attack, and weapons used. This can be useful for the civil protection to better allocate resources when a terrorist attack occurs. 
 
-- **Predict the demographic characteristics of the places where terrorist attacks occur.** In this case the group need to join the current dataset with another one with demographic data. And this task is also useful in order for governments to take preventive measures.
-
+- **Predict the cities where terrorist attacks can occur.** In this case the group need to join the current dataset with another one with demographic data. Based on demographic characteristics of previous attacks it is possible to predict new ones. This task is also useful in order for governments to take preventive measures.
 
 ## 2.1 Prediction of Number of Victims
 
