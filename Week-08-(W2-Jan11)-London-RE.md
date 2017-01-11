@@ -13,6 +13,7 @@ Using OpenStreetMap, extracted vital information about the metro public transit 
 
 ## Histogram of Nearest Public Station
 ![Histo!](https://github.com/Rostlab/DM_CS_WS_2016-17/blob/londonre/Distance%20in%20Kilometers.png?raw=true)
+As one can see, most listings are within 1-2 kilometers to public transit.  
 
 # Predictive Tasks - Future Work
 
