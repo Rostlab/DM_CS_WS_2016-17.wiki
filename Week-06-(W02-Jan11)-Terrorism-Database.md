@@ -96,13 +96,24 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 ##### Figure 6 - Frequencies of the error in the number of wonded prediction task.
 [![ScreenShot](http://i.imgur.com/FXGxsbx.png)](http://i.imgur.com/FXGxsbx.png)
 
-##### Figure 8 - Plot of error vs actual value for the wound number prediction task.
+##### Figure 7 - Plot of error vs actual value for the wound number prediction task.
 [![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
 
 
 ### 2.3.3 Predicting nkill + nwound
 
 Finally, we try also to predict the "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
+
+##### Figure 8 - Frequency of number of "number of kills + number of wounded"
+[![ScreenShot](...)](...)
+
+##### Figure 9 - Frequencies of the error in the "number of kills + number of wounded" prediction task.
+[![ScreenShot](...)](...)
+
+##### Figure 10 - Plot of error vs actual value for the "number of kills + number of wounded" prediction task.
+[![ScreenShot](http://i.imgur.com/gwIN8mc.png)](http://i.imgur.com/gwIN8mc.png)
+
+
 
 Frequency of number of killed + wounded:
 
@@ -141,7 +152,7 @@ Plot of error vs actual values with outliers
 ![Nkill + Nwounds with outliers](http://i.imgur.com/G0uce5u.png)
 
 Without outliers
-![Nkill + Nwounds without outliers](http://i.imgur.com/gwIN8mc.png)
+![Nkill + Nwounds without outliers]()
 
 ### 2.3.4 Future improvements
 * Currently our prediction does not depend on the group which carried out the attack. We can include a group profile to the predictor variables.
