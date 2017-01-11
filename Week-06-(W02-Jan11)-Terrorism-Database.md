@@ -94,7 +94,7 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 [![ScreenShot](http://i.imgur.com/UzvwSTg.png)](http://i.imgur.com/UzvwSTg.png)
 
 ##### Figure 6 - Frequencies of the error in the number of wonded prediction task.
-[![ScreenShot](http://i.imgur.com/FXGxsbx.png)](http://i.imgur.com/FXGxsbx.png)
+[![ScreenShot](http://i.imgur.com/RG80MYi.png)](http://i.imgur.com/RG80MYi.png)
 
 ##### Figure 7 - Plot of error vs actual value for the wound number prediction task.
 [![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
