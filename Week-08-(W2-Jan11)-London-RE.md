@@ -8,7 +8,7 @@ Short summary of the work done over this time period is:
 
 # Details of work done:
 
-## Public Transit data:
+## Public Transit data and distance of the nearest station from each listing:
 Using OpenStreetMap, extracted vital information about the metro public transit system. Just like Munich, London is divided into zones (in the form of rings) starting from the middle of the city and then spreading outwards. Most of our listings lie between the 1st and 2.5th zone, approximately 80% to be more accurate.
 
 Location of the Public Transit points:
@@ -17,12 +17,15 @@ Location of the Public Transit points:
 Location of the property listings:
 ![](http://i.imgur.com/mF0RUcf.png)
 
-The majority of the listings have a public transit point within a 1 kilometer radius. A conclusive correlation between the price and just the distance is difficult to make because of this nature of data.
+The majority of the listings have a public transit point within a 1-2 kilometer radius. A conclusive correlation between the price and just the distance is difficult to make because of this nature of data.
 
-## Histogram of Nearest Public Station
+## Histogram of Nearest Public Station:
 ![Histo!](https://github.com/Rostlab/DM_CS_WS_2016-17/blob/londonre/Distance%20in%20Kilometers.png?raw=true)
 
 As one can see, most listings are within 1-2 kilometers to public transit.  
+
+## Rework on the property area measurement:
+Incorporated feedback received regarding this on the last wiki. However, predictions about area measurements for those that don't have it mentioned failed, because an appropriate model cold not be created due to insufficient training data since only about 35% of the listings have area mentioned for them.
 
 # Predictive Tasks - Future Work
 
