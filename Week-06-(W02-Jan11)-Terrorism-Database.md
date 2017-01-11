@@ -86,46 +86,25 @@ In fig. 4 we can see the resulting plot.
 
 The results obtained so far in both pictures prove that due to the large density of data in the lower number of victims it is not possible to see clearly what is hapening in this area. In the next weeks we should continue and explore this. 
 
-### 2.3.2 Predicting nwound
+### 2.1.3 Predicting "Number of wound" and "number of kill + number of wound" 
 
-**Frequency of number of wounded:**
+Similarly to the prediction task for the number of kills, we try to predict "Number of wound" and "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
 
-**Less than 1:** 88938, 67.1%
+##### Figure 5 - Frequency of number of wounded
+[![ScreenShot](http://i.imgur.com/UzvwSTg.png)](http://i.imgur.com/UzvwSTg.png)
 
-**Between 2 and 5:** 26379, 19.9%
+##### Figure 6 - ... wounded
+[![ScreenShot](http://i.imgur.com/FXGxsbx.png)](http://i.imgur.com/FXGxsbx.png)
 
-**Between 6 and 10:** 8230, 6.21%
+##### Figure 7 - ... wounded Distribution of errors
+[![ScreenShot](http://i.imgur.com/jTNR8f1.png)](http://i.imgur.com/jTNR8f1.png)
 
-**Between 11 and 20:** 4712, 3.56%
+##### Figure 8 - ... wounded Plot of error vs actual value with outliers
+[![ScreenShot](http://i.imgur.com/jTNR8f1.png)](http://i.imgur.com/jTNR8f1.png)
 
-**Between 21 and 50:** 3058, 2.31% 
+##### Figure 9 - ... wounded Plot of error vs actual value without outliers
+[![ScreenShot](http://i.imgur.com/FD5BNHg.png)](http://i.imgur.com/FD5BNHg.png)
 
-**Above 51:** 1227, 0.93%
-
-**Classification of errors: **
-
-**Less than 1:** 39526, 29.82%
-
-**Between 2 and 5:** 74419, 56.15%
-
-**Between 6 and 10:** 10545, 7.96%
-
-**Between 11 and 20:** 4188, 3.16%
-
-**Between 21 and 50:** 2916, 2.2% 
-
-**Above 51:** 950, 0.72%
-
-Hence we can predict to within +-5 nwounds with an accuracy of 85.97%. The median error is 2.10.
-
-Distribution of errors
-![Distribution of error magnitude](http://i.imgur.com/jTNR8f1.png)
-
-Plot of error vs actual value with outliers
-![Nkill + Nwounds with outliers](http://i.imgur.com/rnAcX3i.png)
-
-Without outliers
-![Nkill + Nwounds without outliers](http://i.imgur.com/FD5BNHg.png)
 
 ### 2.3.3 Predicting nkill + nwound
 
