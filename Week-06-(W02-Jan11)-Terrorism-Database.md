@@ -1,7 +1,7 @@
 # Summary & Index:
 In this week we started the predictive phase of our work. The main conclusions achieved are:
 
-- A preliminarY experience in predicting the number of victims achieved good results.
+- A preliminary experience in predicting the number of victims achieved good results.
 - In the future it is also important to know how to predict the terrorist group.
 
 ## Wiki Status - Concluded waiting for feedback
