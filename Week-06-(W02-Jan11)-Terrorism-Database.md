@@ -105,7 +105,7 @@ Similarly to the prediction task for the number of kills, we try to predict "Num
 Finally, we try also to predict the "number of kill + number of wound". We achieved similar results, as we can see in the following figures.
 
 ##### Figure 8 - Frequency of number of "number of kills + number of wounded"
-[![ScreenShot](...)](...)
+[![ScreenShot](http://i.imgur.com/SsTQUoI.png)](http://i.imgur.com/SsTQUoI.png)
 
 ##### Figure 9 - Frequencies of the error in the "number of kills + number of wounded" prediction task.
 [![ScreenShot](...)](...)
