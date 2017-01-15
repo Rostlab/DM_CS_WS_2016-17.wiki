@@ -4,7 +4,7 @@ We changed our method of evaluating how good our predictions are from accuracy t
 
 Next we visualized chocolates to see whether we could find clusters that would indicate whether chocolates can be predicted.
 
-Then we created a random forest for predicting dark chocolate instead of all chocolate types and applied the above to it as well. 
+Then we created a random forest for predicting dark chocolate instead of all chocolate types and applied the above to it as well in addition to trying out different combinations of attributes for prediction. 
 
 # 1 - Weekly Work
 
