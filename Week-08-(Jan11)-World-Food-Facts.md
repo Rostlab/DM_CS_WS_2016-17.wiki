@@ -17,6 +17,14 @@ To get a sense of how useful the attributes we used to predict the chocolate are
 There's a bit of a cluster around ~1700 to 2600 J of Energy, but surprisingly little clustering around sugar. 
 ![choc-sugar-energy](http://i.imgur.com/trctYYu.png)
 
+Fat doesn't look promising, but there's a tight cluster around salt between 0g and 2g.
+![choc-fat-salt](http://i.imgur.com/vZ8WhPZ.png)
+
+Sadly a low-salt cluster happens for all foods as well. Still, the very low salt content of just 0-2g seems to be a characteristic that can be used to identify chocolates, since the entirety of food clusters around 0-10g.
+![food-fat-salt](http://i.imgur.com/n7pV8Pl.png)
+
+
+
 ## 1.2 Predicting Dark Chocolate
 
 - made a dark choc forest, played around with prediction-attributes, describe how well it did in comparison (mention #of_chocolates vs #of_dark_chocolates in total)
