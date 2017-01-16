@@ -8,9 +8,15 @@ Then we created a random forest for predicting dark chocolate instead of all cho
 
 # 1 - Weekly Work
 
-## 1.1 Predicting Dark Chocolate
-- regular choc did poorly on new metrics
+## 1.1 Evaluating Last Weeks Prediction of Chocolate
+
+Last week we trained a random forest to predict chocolate and tested it with a test subset of the entire food database and with our known-sweets subset of the database. Due to the overwhelming amount of non-chocolate items the predictor had a very high accuracy score. Now we calculated the precision, the recall and the f1-score (which combines recall and precision into one metric). The predictor managed to find ~64% of chocolate items from the food database (recall) and ~69.2% of items that were predicted to be chocolate actually are chocolate (precision). This combines to an f1-score of ~0.665, which is better than we feared it would be. Still, the current predictor leaves much to be desired.
+
+To get a sense of how useful the attributes we used to predict the chocolate are, we visualized the distribution of chocolate based on these attributes. Our hope was to find tight clusters that would indicate that chocolate would be easy to predict using these attributes.
 - regular choc didnt look promising on visualization (add images here)
+
+## 1.2 Predicting Dark Chocolate
+
 - made a dark choc forest, played around with prediction-attributes, describe how well it did in comparison (mention #of_chocolates vs #of_dark_chocolates in total)
 
 # 2 - Future Work
