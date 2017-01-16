@@ -27,6 +27,11 @@ Sadly a low-salt cluster happens for all foods as well. Still, the very low salt
 
 ## 1.2 Predicting Dark Chocolate
 
+Our next step to improve the prediction quality was to try to be more precise in what we want to predict, so we started with dark chocolate.
 - made a dark choc forest, played around with prediction-attributes, describe how well it did in comparison (mention #of_chocolates vs #of_dark_chocolates in total)
 
 # 2 - Future Work
+
+* Predict other chocolate-subtypes
+* Assemble subtype predictions into one big chocolate predictor
+* Play around with more attributes to improve prediction quality
