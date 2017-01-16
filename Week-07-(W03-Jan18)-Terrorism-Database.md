@@ -12,6 +12,9 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 # 1 - Number of kills prediction
 
+##### Figure 1 - Frequencies of the number of kills
+[![ScreenShot](http://i.imgur.com/q3FO23r.png)](http://i.imgur.com/q3FO23r.png)
+
 # 2 - Terrorist group prediction
 
 # 3 - Geographic prediction
@@ -20,8 +23,6 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 ## 2.1 Prediction of Number of Victims
 
-##### Figure 1 - Frequencies of the number of kills
-[![ScreenShot](http://i.imgur.com/ucla4rU.png)](http://i.imgur.com/ucla4rU.png)
 
 
 
