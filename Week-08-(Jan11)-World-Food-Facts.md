@@ -27,8 +27,14 @@ Sadly a low-salt cluster happens for all foods as well. Still, the very low salt
 
 ## 1.2 Predicting Dark Chocolate
 
-Our next step to improve the prediction quality was to try to be more precise in what we want to predict, so we started with dark chocolate.
-- made a dark choc forest, played around with prediction-attributes, describe how well it did in comparison (mention #of_chocolates vs #of_dark_chocolates in total)
+Our next step to improve the prediction quality was to try to be more precise in what we want to predict, so we started with dark chocolate. We also visualized dark chocolate with the attributes we used to predict all chocolates to find clusters.
+
+We compared the distribution of dark chocolates to the distribution of all chocolates on sugar and energy. Luckily, the cluster for energy is much tighter and clearer with dark chocolate. It also clusters around 20g - 55g of sugar. This makes dark chocolate prediction based on these attributes look more promising than regular chocolate prediction. 
+![dark-choc-sugar-energy-comparison](http://i.imgur.com/Cc4fNJ7.png)
+
+On the other hand it has to be considered that there are only 724 dark chocolate items in our dataset. The low sample size might be an issue.
+
+Next we trained a couple of random forest with a training subset of dark chocolate items using different attributes. Using the same attributes we used for predicting regular chocolate [fat, sugar, salt, energy], we achieved a recall of ~68% and a precision of ~74%, which combines to an f1-score of 0.70. This is an improvement of ~0.035 over our chocolate predictor, which is not bad, but not great either. Sadly, we were unable to achieve a better result using different attributes, albeit we haven't exhausted our options yet. Adding "sodium per 100g" mildly improved precision, but damaged recall and lowered the overall f1-score. Surprisingly, the same thing happened when we removed "fat per 100g" even though there was little clustering around fat, suggesting that it wasn't a valuable attribute for predicting dark chocolate. Other combinations of these attributes just produced worse results across the board.
 
 # 2 - Future Work
 
