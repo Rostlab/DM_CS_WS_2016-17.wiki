@@ -63,7 +63,9 @@ https://github.com/brosequartz/GoogleNGramDataset
 [[Week 8 W3 11.01 18.04 Google's N Grams]] --Summary:
 * Work in progress: GUI & algorithm for "Following word prediction"
 * Categorization:
-* Downlading and cleaning: Processes are killed -> Probably memory issue?
+* Downlading and cleaning: Processes are killed -> Probably memory issue? 
+  Solution: Only download a few sets that contain interesting words.
+
 
 ## Long Description
 
