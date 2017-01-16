@@ -39,7 +39,10 @@ The algorithm that achieved the best solution was Random Forest:
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
-Sub problem
+For this specific task we used different algorithms, the neural networks proved to have the best results. 
+
+##### Figure 3- ...
+[![ScreenShot](...)](....)
 
 
 
