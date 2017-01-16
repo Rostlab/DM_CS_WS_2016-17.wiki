@@ -76,6 +76,34 @@ Weighted Avg.    0.808     0.197      0.808     0.808     0.808      0.867
  43942 12614 |     a = [1,inf[
  11471 57522 |     b = 0.0
 
+ADABOOST
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances       92907               74.0006 %
+Incorrectly Classified Instances     32642               25.9994 %
+Kappa statistic                          0.4622
+Mean absolute error                      0.3718
+Root mean squared error                  0.4202
+Relative absolute error                 75.0973 %
+Root relative squared error             84.46   %
+Total Number of Instances           125549     
+Ignored Class Unknown Instances               6995     
+
+=== Detailed Accuracy By Class ===
+
+               TP Rate   FP Rate   Precision   Recall  F-Measure   ROC Area  Class
+                 0.581     0.129      0.786     0.581     0.668      0.799    [1,inf[
+                 0.871     0.419      0.717     0.871     0.786      0.786    0.0
+Weighted Avg.    0.74      0.289      0.748     0.74      0.733      0.792
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 32838 23718 |     a = [1,inf[
+  8924 60069 |     b = 0.0
+
 
 
 # 2 - Terrorist group prediction
