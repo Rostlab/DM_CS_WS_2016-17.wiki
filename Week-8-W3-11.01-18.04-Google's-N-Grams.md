@@ -10,7 +10,11 @@ The processes started on the server are "killed" without any error message. Acco
 This way we could predict successing words but no predecessors.
 
 ###Word Prediction:
+During the feedback of last week's presentation it has been discussed to automatically write a new Shakespeare play, based on following word prediction. The algorithm explained here: https://sookocheff.com/post/nlp/ngram-modeling-with-markov-chains/, uses a dictionary to establish a list of successing words of a key. To build sentences it randomly picks a word from such a list - the possibility of words that occur more often to be picked is higher than that of less occurring ones. However, we would like to always pick the word most likely to be the successor. Therefore we decided to change the algorithm in such a way that it uses a tree where each node has it's followers as children and each node is assigned a possibility. 
+This way we can pick the word with the highest possibility out of the children's list of a node. 
+For a start we will only look at total counts and calculate 
 
+P(sample_word successed by word) = # of times word successes sample / # of successors of sample.
 
 ### This week's presentation
 
