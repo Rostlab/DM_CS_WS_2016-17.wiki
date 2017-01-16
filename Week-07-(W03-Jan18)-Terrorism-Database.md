@@ -18,7 +18,33 @@ In this week we started the predictive phase of our work. The main conclusions a
 ##### Figure 2 - Frequencies of the number of kills
 [![ScreenShot](http://i.imgur.com/k7AStX9.png)](http://i.imgur.com/k7AStX9.png)
 
+Sub problem
 
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances       96196               76.6203 %
+Incorrectly Classified Instances     29353               23.3797 %
+Kappa statistic                          0.5302
+Mean absolute error                      0.2547
+Root mean squared error                  0.4109
+Relative absolute error                 51.446  %
+Root relative squared error             82.5816 %
+Total Number of Instances           125549     
+Ignored Class Unknown Instances               6995     
+
+=== Detailed Accuracy By Class ===
+
+               TP Rate   FP Rate   Precision   Recall  F-Measure   ROC Area  Class
+                 0.77      0.237      0.727     0.77      0.748      0.85     [1,inf[
+                 0.763     0.23       0.802     0.763     0.782      0.821    0.0
+Weighted Avg.    0.766     0.233      0.768     0.766     0.767      0.834
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 43527 13029 |     a = [1,inf[
+ 16324 52669 |     b = 0.0
 
 # 2 - Terrorist group prediction
 
