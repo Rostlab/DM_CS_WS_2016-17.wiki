@@ -53,6 +53,11 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Correlation of local temperature with global emissions
   * Setup of prediction model
 
+* [[Week 08 (W53 Jan18) Global Climate Dataset]] -- Main findings:
+  * 
+  * 
+  * 
+
 
 ## Long Description
 
