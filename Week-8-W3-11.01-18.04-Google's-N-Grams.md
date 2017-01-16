@@ -1,5 +1,5 @@
 ###Summary:
-* **Categorization by scenes** : The categorization algorithm was tested to classify scenes from Shakespeare play dataset.  
+* **Categorization by scenes** : The categorization algorithm was tested to classify scenes from Shakespeare play dataset based on bi-grams.  
 * **Downloading and cleaning** : Unfortunately, the processes are still killed probably due to some memory issues. Solution: Pick significant words and download, clean the N-Gram datasets that contain these words
 * **Word prediction** : Developping the algorithm to predict following words and populating it into a GUI is work in progress. The idea for the algorithm has been refined and is now being implemented.
 
