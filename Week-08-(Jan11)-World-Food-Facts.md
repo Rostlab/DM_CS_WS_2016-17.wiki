@@ -13,7 +13,9 @@ Then we created a random forest for predicting dark chocolate instead of all cho
 Last week we trained a random forest to predict chocolate and tested it with a test subset of the entire food database and with our known-sweets subset of the database. Due to the overwhelming amount of non-chocolate items the predictor had a very high accuracy score. Now we calculated the precision, the recall and the f1-score (which combines recall and precision into one metric). The predictor managed to find ~64% of chocolate items from the food database (recall) and ~69.2% of items that were predicted to be chocolate actually are chocolate (precision). This combines to an f1-score of ~0.665, which is better than we feared it would be. Still, the current predictor leaves much to be desired.
 
 To get a sense of how useful the attributes we used to predict the chocolate are, we visualized the distribution of chocolate based on these attributes. Our hope was to find tight clusters that would indicate that chocolate would be easy to predict using these attributes.
-- regular choc didnt look promising on visualization (add images here)
+
+There's a bit of a cluster around ~1700 to 2600 J of Energy, but surprisingly little clustering around sugar. 
+![choc-sugar-energy](http://i.imgur.com/trctYYu.png)
 
 ## 1.2 Predicting Dark Chocolate
 
