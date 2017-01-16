@@ -10,31 +10,20 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 # Weekly work 
 
-# 1 - Descriptive phase Conclusions
+# 1 - Number of kills prediction
 
-During the descriptive analysis of the data we reached into some conclusions that we should bear in mind during the next phases of our work. The main conclusions are: 
+# 2 - Terrorist group prediction
 
-- Terrorism has been increasing in the latest years, however it has different characteristics depending on space and time.
+# 3 - Geographic prediction
 
-- Despite the high number of terrorist groups present in the dataset there is a subset of terrorist groups that is responsible for the larger majority of the attacks and therefore only this subset should be considered in future analysis.
 
-- Some attacks have particular cHaracteristics, for instance, when kidnapping is involved.
-
-- The majority of the text fields in the dataset are redundant with the numeric fields, and it does not worth to conduct a text mining analysis.
-
-- Finally, for final analysis we consider not all dataset. We excluded, on one hand, the attacks where exist doubt about being terrorism. On the other hand, we also excluded the variables that presented a high number of missing values, and the variables with unstructured text fields.
-
-# 2 - Predictive tasks
-
-After considering the descriptive analysis, the group decided that the most promising predictive analysis that should be considered are:
-
-- **Predict the terrorist group based on the attack characteristics.** This is a very useful predictive task because when a terrorist attack occurs sometimes there is no group claiming this attack (e. g. a high number of terrorist attacks has no author). Besides, it can also happen that a terrorist groups falsely claim an attack, and in this case we can check on the probability of this to be true.
-
-- **Predict the number of victims of an attack**, based on the type of attack, target of the attack, and weapons used. This can be useful for the civil protection to better allocate resources when a terrorist attack occurs. 
-
-- **Predict the cities where terrorist attacks can occur.** In this case the group need to join the current dataset with another one with demographic data. Based on demographic characteristics of previous attacks it is possible to predict new ones. This task is also useful in order for governments to take preventive measures.
 
 ## 2.1 Prediction of Number of Victims
+
+##### Figure 1 - Frequencies of the number of kills
+[![ScreenShot](http://i.imgur.com/ucla4rU.png)](http://i.imgur.com/ucla4rU.png)
+
+
 
 We used a Linear Regression model to predict the number of victims of an attack. The training and prediction are done based on the variables which can be used to define an attack: 
 'iyear', 'extended', 'suicide', 'nperps', 'ishostkid', 'nhostkid', 'weaptype','attacktype', 'targtype'
