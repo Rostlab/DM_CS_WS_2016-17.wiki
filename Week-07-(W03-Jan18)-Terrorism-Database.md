@@ -20,6 +20,8 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 Sub problem
 
+FOR Naive bayes:
+
 === Stratified cross-validation ===
 === Summary ===
 
@@ -45,6 +47,36 @@ Weighted Avg.    0.766     0.233      0.768     0.766     0.767      0.834
      a     b   <-- classified as
  43527 13029 |     a = [1,inf[
  16324 52669 |     b = 0.0
+
+For Random Forest
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances      101464               80.8163 %
+Incorrectly Classified Instances     24085               19.1837 %
+Kappa statistic                          0.6118
+Mean absolute error                      0.245 
+Root mean squared error                  0.3674
+Relative absolute error                 49.4807 %
+Root relative squared error             73.847  %
+Total Number of Instances           125549     
+Ignored Class Unknown Instances               6995     
+
+=== Detailed Accuracy By Class ===
+
+               TP Rate   FP Rate   Precision   Recall  F-Measure   ROC Area  Class
+                 0.777     0.166      0.793     0.777     0.785      0.881    [1,inf[
+                 0.834     0.223      0.82      0.834     0.827      0.856    0.0
+Weighted Avg.    0.808     0.197      0.808     0.808     0.808      0.867
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 43942 12614 |     a = [1,inf[
+ 11471 57522 |     b = 0.0
+
+
 
 # 2 - Terrorist group prediction
 
