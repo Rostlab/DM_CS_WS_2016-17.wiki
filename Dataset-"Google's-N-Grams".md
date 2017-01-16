@@ -60,6 +60,11 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Downloading and cleaning  <- Problems with access to server
 * Following word prediction <- Ideas
 
+[[Week 8 W3 11.01 18.04 Google's N Grams]] --Summary:
+* Work in progress: GUI & algorithm for "Following word prediction"
+* Categorization:
+*Downlading and cleaning: 
+
 ## Long Description
 
 An N-gram is a sequence of N consecutive segments of a text, e.g. for the sentence "_Everyday friendly cows eat grapes._" All the 2-grams that can be found are:
