@@ -25,6 +25,8 @@ For this reason we want to find out at which point the PCC reaches its maximum, 
 ## 3 - Goals achieved
 ![Percentage covariance shown by variance components](https://github.com/magiob/DataMining/blob/master/NewFolder.1/percentagevariance.jpg)
 the above plot suggests that PLSR with 4 components explains most of the variance in the observed y.The fitted response values for the 4 component model.
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/untitled.jpg
+As can be seen here
 
 
 
