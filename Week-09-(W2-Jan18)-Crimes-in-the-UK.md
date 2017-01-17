@@ -26,6 +26,6 @@ Stop and Search Probability for a person that visits an area
 Qualitative assessment of police forces
 
 ## Next steps
-*Testing different algorithms on the dataset that we prepared this week for the first prediction goal.
-*Afterwards, we will compare the different algorithms and choose a winner.
-*Start working on the next prediction goals
+* Testing different algorithms on the dataset that we prepared this week for the first prediction goal.
+* Afterwards, we will compare the different algorithms and choose a winner.
+* Start working on the next prediction goals
