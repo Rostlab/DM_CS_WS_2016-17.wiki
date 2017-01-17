@@ -54,9 +54,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Setup of prediction model
 
 * [[Week 08 (W53 Jan18) Global Climate Dataset]] -- Main findings:
-  * 
-  * 
-  * 
+  * PCA
+  * PLSR
+  * Failure linear regression model
 
 
 ## Long Description
