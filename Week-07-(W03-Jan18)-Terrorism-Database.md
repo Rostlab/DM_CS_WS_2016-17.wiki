@@ -26,7 +26,7 @@ In order to simplify our problem we decided to divide this problem in two subtas
 With this approach we need to develop two models, one for each subtask as we can see in Fig. 2.
 
 ##### Figure 2 - Strategy for the number of kills prediction.
-[![ScreenShot](http://i.imgur.com/aEO5AgLm.png)](http://i.imgur.com/aEO5AgLm.png)
+[![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
 
 We then started the first task.
 
