@@ -22,7 +22,7 @@ As preparation to predict the number of crimes in such an area, we firstly have 
 
 For the computation, we have downloaded the boundaries of the areas ([MSOA](http://geoportal.statistics.gov.uk/datasets/826dc85fb600440889480f4d9dbb1a24_0), [LSOA](http://geoportal.statistics.gov.uk/datasets/da831f80764346889837c72508f046fa_0)) from the Open Geography Portal and performed the calculations using PostGIS.
 
-A MSOA has an average size of 21km² and a LSOA an average size of 4km². Here is a map of the centrum of London where the border of MSOA are black: 
+A MSOA has an average size of 21km² and a LSOA an average size of 4km². Here is a map of the centrum of London where the border of MSOA are black: (Open the images in a new tab to see them in a larger size!)
 
 ![MSOA](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-09/ausschnitt_london_1.png)
 
