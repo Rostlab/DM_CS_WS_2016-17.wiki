@@ -25,7 +25,7 @@ In order to simplify our problem we decided to divide this problem in two subtas
 
 With this approach we need to develop two models, one for each subtask as we can see in Fig. 2.
 
-##### Figure 2 - Frequencies of the number of kills
+##### Figure 2 - Strategy for the number of kills prediction.
 [![ScreenShot](http://i.imgur.com/aEO5AgLm.png)](http://i.imgur.com/aEO5AgLm.png)
 
 We then started the first task.
@@ -39,7 +39,13 @@ As we can see (Fig.3) the number of attacks "with no victims" and "low victim nu
 [![ScreenShot](http://i.imgur.com/yGuXfsF.png)](http://i.imgur.com/yGuXfsF.png)
 
 We build the model for this classification problem.
-The algorithm that achieved the best solution was Random Forest:
+The algorithm that achieved the best solution was Random Forest. We can see in Fig. 4 and 5 the performance of this algorithm.
+
+##### Figure 4 - Performance of random forest
+[![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
+
+##### Figure 5 - Confusion matrix with random forest
+[![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
