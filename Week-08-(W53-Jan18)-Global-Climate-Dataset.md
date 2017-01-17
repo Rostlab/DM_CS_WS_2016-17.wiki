@@ -1,9 +1,11 @@
 # Week 08 (W53 Jan18) Global Climate Dataset
 
 ## 1- Summary
-This week what we tried to reduce the dimensionality of our variables and determine the most important variables contributing in Tavg rise in the respective countries around the world. The workflow for doing so is visualized in **Figure 1**.  
-<div align="center"><br><img src="img/workflow.jpg" width="600" /> <br>
-<b>Figure 1</b>: Workflow for dimensionality reduction <br></div>
+This week what we tried to reduce the dimensionality of our variables and determine the most important variables contributing in Tavg rise in the respective countries around the world. As we don't know a priori which of the methods yields the most optimal result with regards to accuracy *and* performance, we execute all of the necessary steps for both approaches (`PCA`/`PCR` and `PLSR`). As a measure of how well the output vector is approximated we used the **Pearson Correlation Coefficient** (or `PCC`).
+The `PCC` is defined as: <br>
+<img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/f76ccfa7c2ed7f5b085115086107bbe25d329cec" width="200" />
+, where cov is the covariance and σ the standard deviation. The value of the PCC can range from -1 to +1, with the plus sign denoting that Y grows linearly with X. In case of a negative PCC the Y would fall with increasing X. Either way, if the absolute value is large (i.e. close to |1|) it means that the correlation is high and therefore the scattering low. In our case we calculate the PCC between the fitted and the observed response (so X="fitted Y" and Y="observed Y" in the above equation).
+For this reason we want to find out at which point the PCC reaches its maximum, while discarding a variable in every iteration. So in every iteration, we discard the variable with the smallest weight and calculate the PCC. The outcome can be plotted and analyzed for a maximum. The corresponding X-value of the maximum gives us the amount of variables we can drop in order to preserve the maximum PCC. 
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
