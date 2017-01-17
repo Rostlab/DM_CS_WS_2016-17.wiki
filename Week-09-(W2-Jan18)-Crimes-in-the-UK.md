@@ -43,13 +43,6 @@ We prepared the data for our [first prediction goal](https://github.com/Rostlab/
 
 The same as the "Google's N Grams" team, we were not able to use the server. The server always killed our process. However, we used our own powers and created a monster VM in Microsoft Azure that we used to compute the feature selection. It took 340 minutes, with an average RAM usage of 33Gb, to compute the feature selection.
 
-## Evaluation
-
-Effects of demographic structure on criminal behaviour:
-Anomaly detection
-Stop and Search Probability for a person that visits an area
-Qualitative assessment of police forces
-
 ## Next steps
 * Testing different algorithms on the dataset that we prepared this week for the first prediction goal.
 * Afterwards, we will compare the different algorithms and choose a winner.
