@@ -4,7 +4,9 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Feature Selection](#deature-selection)
+1. [Geographical Granularity](#geographical-granularity)
+2. [Feature Selection](#feature-selection)
+3. [Next steps](#next-steps)
 
 ***
 ## Geographical Granularity
