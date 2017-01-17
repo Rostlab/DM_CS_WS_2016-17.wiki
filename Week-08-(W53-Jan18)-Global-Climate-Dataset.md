@@ -22,7 +22,7 @@ For this reason we want to find out at which point the PCC reaches its maximum, 
 * Features: 82
 * Source Date: 1960 - 2015
 
-## 3 - Goals achieved
+## 3 - Data Analysis
 ![Percentage covariance shown by variance components](https://github.com/magiob/DataMining/blob/master/NewFolder.1/percentagevariance.jpg)
 the above plot suggests that PLSR with 4 components explains most of the variance in the observed y.The fitted response values for the 4 component model.
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/untitled.jpg)
@@ -37,7 +37,28 @@ Cross-validation is a more statistically sound method for choosing the number of
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/PLSR.jpg)
 But here it is not possible to reduce dimension to less than five atleast.
 
-## 4 - Next Week Goals
+## 4 - Failure of linear regression model for emissions
+This week we tried to create a linear regression model for the emissions of the biggest contributors (USA, China, India, Russia, Brazil, Germany) over the years. However linear regression gave very big errors. Due to limited yearly data (1960 to 2016) we have 56 values for each emission type. We also had to use linear spline of order 2 interpolation to fill in the missing values. What we did is divide our data into two parts. First train data from 1960 to 2006 and secondly predict 2007 to 2016. We would have to try exponential or logarithmic curve fitting for our cases. Problem is it seems like the trend during the latter years is turning over in compare to previous ones. The results are shown below. 
+
+**Brazil**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/brazil.png)
+
+**USA**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/usa.png)
+
+**China**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/china.png)
+
+**Russia**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/russia.png)
+
+**India**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/india.png)
+
+**Germany**
+![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/germany.png)
+
+## 5 - Next Week Goals
 * Keep working with the prediction model
  
 
