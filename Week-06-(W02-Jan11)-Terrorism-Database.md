@@ -120,5 +120,9 @@ https://docs.google.com/presentation/d/1NuD8CwMMkfFydBnP1C-p3W9Jke0yRPuM5eZ0STfF
 
 # 5 - Perceived Feedback
 
-- ...
-
+- The relative error can be more informative.
+- Errors with fewer victims are worse.
+- Use mean absolute error, mean square error, relative absolute error, because this way is confusing (at least put the bars next to each other.
+- Give the performance on the different types of attacks.
+- Transform this into a classification attack (either it's the right number, or it's not) - small attack, medium attack, big attack. We can generate a model for small attacks and another model for big attacks.
+- Choose the task that sells the best
