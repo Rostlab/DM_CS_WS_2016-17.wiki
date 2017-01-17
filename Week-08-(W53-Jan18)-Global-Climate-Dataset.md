@@ -26,8 +26,9 @@ For this reason we want to find out at which point the PCC reaches its maximum, 
 ![Percentage covariance shown by variance components](https://github.com/magiob/DataMining/blob/master/NewFolder.1/percentagevariance.jpg)
 the above plot suggests that PLSR with 4 components explains most of the variance in the observed y.The fitted response values for the 4 component model.
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/untitled.jpg)
-As can be seen here PLSR and PCR are showing equal estimation accuraccy with the four components. Although, it's often said that PLSR is more efficient in predicting with less number of components but for our case it is not valid. And one more important finding is that number of variables used are still less to appropirately approximate the prediction. 
-
+As can be seen here PLSR and PCR are showing equal estimation accuracy with the four components. Although, it's often said that PLSR is more efficient in predicting with less number of components but for our case it is not seen till now or it is not that much visible.  
+![] (https://github.com/magiob/DataMining/blob/master/NewFolder.1/percentage%20variance.jpg)
+But, here on this you can see the actual difference. PCR being above suggests why it works poorly with less number of components as it  ignore the information in the data that is important in fitting the observed y.
 
 
 
