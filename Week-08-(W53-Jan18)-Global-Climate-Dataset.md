@@ -37,8 +37,8 @@ Cross-validation is a more statistically sound method for choosing the number of
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/PLSR.jpg)
 But here it is not possible to reduce dimension to less than five atleast.
 
-## 8 - Next Week Goals
-* Prediction model
+## 4 - Next Week Goals
+* Keep working with the prediction model
  
 
 ## References
