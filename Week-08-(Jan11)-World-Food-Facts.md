@@ -36,6 +36,8 @@ On the other hand it has to be considered that there are only 724 dark chocolate
 
 Next we trained a couple of random forest with a training subset of dark chocolate items using different attributes. Using the same attributes we used for predicting regular chocolate [fat, sugar, salt, energy], we achieved a recall of ~68% and a precision of ~74%, which combines to an f1-score of 0.70. This is an improvement of ~0.035 over our chocolate predictor, which is not bad, but not great either. So now we tried using different attributes for prediction. Adding "sodium per 100g" mildly improved precision, but damaged recall and lowered the overall f1-score. Surprisingly, the same thing happened when we removed "fat per 100g" even though there was little clustering around fat, suggesting that it wasn't a valuable attribute for predicting dark chocolate. Adding "proteins per 100g" and "carbohydrates per 100g" both improved our prediction, combining to and f1-score of 0.77 (precision: ~80%, recall: ~75%).
 
+We could also look into using attributes that are not numerical, like allergens.
+
 # 2 - Future Work
 
 * Predict other chocolate-subtypes
