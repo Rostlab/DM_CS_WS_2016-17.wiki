@@ -1,10 +1,14 @@
 ###Summary:
-* **Categorization by scenes** : The categorization algorithm was tested to classify scenes from Shakespeare play dataset based on bi-grams.  
+* **Categorization by scenes** : The dataset was divided into paragraphs(speeches). The categorization algorithm was tested to classify scenes&paragraphs from Shakespeare play dataset based on bi-grams.  
 * **Downloading and cleaning** : Unfortunately, the processes are still killed probably due to some memory issues. Solution: Pick significant words and download, clean the N-Gram datasets that contain these words
 * **Word prediction** : Developping the algorithm to predict following words and populating it into a GUI is work in progress. The idea for the algorithm has been refined and is now being implemented.
 
 ###Categorization by scenes:
 
+Since categorization by scenes showed 90% correct results, we decided to divide the dataset to even smaller texts. This way the number of instances increases, but the number of attributes decreases. The dataset was divided into paragraphs, one paragraph being one person's speech. In the original dataset we have column with character names. Using uni-grams & Multinomial Naive Bayes classifier, the performance was 54% correctly classified paragraphs. However, if we discard small paragraphs with less than 3 lines, the result improves to 75%. 
+
+Also we are working on classification based on bi-grams. Multinomial Naive Bayes classifier is also used for that. The results were nearly the same for only uni-gram and uni-gram & bi-gram classification. The problem is that the extraction of bi-grams from test set is more time-consuming than uni-grams. 
+  
 ###Downloading and cleaning:
 The processes started on the server are "killed" without any error message. According to the web this is a memory issue on the server caused by the memory usage of our Download and Clean script. Due to a lack of time to develop a new download and clean strategy an idea for a solution would be to pick significant words, based on Task 1) and only download those datasets on the team member's computers.
 This way we could predict successing words but no predecessors.
