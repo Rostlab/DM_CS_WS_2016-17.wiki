@@ -34,6 +34,8 @@ But, here on this you can see the actual difference. PCR being above suggests wh
 
 It's often useful to choose the number of components to minimize the expected error when predicting the response from future observations on the predictor variables. Simply using a large number of components will do a good job in fitting the current observed data, but is a strategy that leads to overfitting. Fitting the current data too well results in a model that does not generalize well to other data, and gives an overly-optimistic estimate of the expected error.
 Cross-validation is a more statistically sound method for choosing the number of components in either PLSR or PCR. It avoids overfitting data by not reusing the same data to both fit a model and to estimate prediction error. Thus, the estimate of prediction error is not optimistically biased downwards.
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/PLSR.jpg)
+But here it is not possible to reduce dimension to less than five atleast.
 
 ## 8 - Next Week Goals
 * Prediction model
