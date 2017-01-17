@@ -43,6 +43,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * A preliminar experience in predicting the number of victims achieved good results.
   * In the future it is also important to know how to predict the terrorist group.
 
+* [[Week 07 (W03 Jan18) Terrorism Database]] -- Main findings:
+  *
+
 ## Long Description
 
 ### 1 - Dataset Description
