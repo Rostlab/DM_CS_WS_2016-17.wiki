@@ -10,7 +10,7 @@ In this week we continued the predictive phase of our work. The main conclusions
 
 # 1 - Number of kills prediction
 
-To start the task of predicting the number of kills in a terrorist attack we checked the frequencies for this variable (Fig. 1). The majority of the attacks do not have mortal victims.
+To start the task of predicting the number of kills in a terrorist attack we checked the frequencies for this variable (Fig. 1). The majority of the attacks does not have mortal victims.
 
 ##### Figure 1 - Frequencies of the number of kills
 [![ScreenShot](http://i.imgur.com/q3FO23r.png)](http://i.imgur.com/q3FO23r.png)
