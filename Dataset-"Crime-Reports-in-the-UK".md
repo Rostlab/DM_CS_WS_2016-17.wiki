@@ -37,6 +37,10 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
  * Conducted descriptive statistics on the crime data, location accuracy, and demographical influences.
  * Included two new datasets about i) police forces ii) demographical structure of LSOAs and MSOAs.
  * Measured the inaccuracy rate of crime locations, demonstrated in the dark maps. 
+* [[Week-09-(W2-Jan18)-Crimes-in-the-UK]]
+ * 
+ * 
+ * 
  
 ## Prediction Goals
 
