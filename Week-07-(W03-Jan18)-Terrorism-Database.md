@@ -6,8 +6,6 @@ In this week we continued the predictive phase of our work. The main conclusions
 
 ## Wiki Status - In progress
 
-## Index 
-
 # Weekly work 
 
 # 1 - Number of kills prediction
@@ -39,10 +37,15 @@ The algorithm that achieved the best solution was Random Forest:
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
-For this specific task we used different algorithms, but none of them achieved good results. The example from the neural networks: 
+For this specific task we used different algorithms, in the Fig. 3 we can see that the linear regression performed better than the other algorithms. 
 
-##### Figure 3- ...
-[![ScreenShot](http://i.imgur.com/C7YJowD.png)](http://i.imgur.com/C7YJowD.png)
+##### Figure 3- Metrics obtained when performed Linear Regression, Multilayer Perceptron and RepTrees.
+[![ScreenShot](http://i.imgur.com/rUM81hV.png)](http://i.imgur.com/rUM81hV.png)
+
+In the Fig. 4 we can see that, despite linear regression being the algorithm with better performance, the results are far from ideal. 
+
+##### Figure 4 - Comparison between Real value (x axis) and predicted value (y axis) using Linear Regression.
+[![ScreenShot](http://i.imgur.com/E4VNMqY.png)](http://i.imgur.com/E4VNMqY.png)
 
 
 # 2 - Terrorist group prediction
