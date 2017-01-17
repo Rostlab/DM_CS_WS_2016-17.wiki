@@ -30,7 +30,7 @@ Here are the LSOA (red borders):
 
 ![LSOA](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-09/ausschnitt_london_2.png)
 
-In the following map, the points of interests are display as circles. The white triangles are locations, where a crime was marked:
+In the following map, the points of interests are displayed as circles. The white triangles are locations, where a crime was marked:
 
 ![POI+Crimes](https://raw.githubusercontent.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/master/wiki/week-09/ausschnitt_london_3.png)
 
