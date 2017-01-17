@@ -15,23 +15,25 @@ To start the task of predicting the number of kills in a terrorist attack we che
 ##### Figure 1 - Frequencies of the number of kills
 [![ScreenShot](http://i.imgur.com/q3FO23r.png)](http://i.imgur.com/q3FO23r.png)
 
-When we try to conceive a model of prediction we were facing some problems:
-- the large amount of incidents with 0 or 1 mortal victim. This was a problem because in this case the model tended to always guess with this values, which implied a large amount of error.
-- few attacks were  having a large amount of victims, which we can consider outliers.
+When we tried to conceive a model for prediction we were facing some problems:
+- the large amount of incidents with 0 or 1 mortal victim. This was a problem because in this case the model tended to always guess with these values, which implied a large amount of error.
+- few attacks were  having a large amount of victims (e. g. less than 1% of the attacks has more than 32 victims). Therefore we consider >32 victims outliers and not regarded in our model.
 
 In order to simplify our problem we decided to divide this problem in two subtasks:
-1) Predict if the attack has no victims; low victim number; or high victim number.
-2) Predict the number of victims when it is in the low cathegory. 
+1) Predict if the attack has no victims (0 victims); low victim number [1;32[; or high victim number [32;inf[.
+2) Predict the number of victims when it is in the low cathegory [1;32[. 
 
 With this approach we need to develop two models, one for each subtask as we can see in Fig. 2.
 
 ##### Figure 2 - Frequencies of the number of kills
-[![ScreenShot](http://i.imgur.com/aEO5AgL.png)](http://i.imgur.com/aEO5AgL.png)
+[![ScreenShot](http://i.imgur.com/aEO5AgLm.png)](http://i.imgur.com/aEO5AgLm.png)
+
+We then started the first task.
 
 
 ### 1) Task 1: Are there mortal victims?
 
-As we can see (Fig.3) the number of attacks "with no victims" and "low victim number" is similar. However there is only a minority of attacks with a "high victim number". Because of this we aim to develop a model that performs good for "with no victims" and "low victim number".
+As we can see (Fig.3) the number of attacks "with no victims" and "low victim number" is similar. However there is only a minority of attacks with a "high victim number". Because of this we aim to develop a model that performs good for "with no victims" and "low victim number". We consider attacks with more than 32 victims outliers. 
 
 ##### Figure 3 - Frequencies of the number of kills
 [![ScreenShot](http://i.imgur.com/yGuXfsF.png)](http://i.imgur.com/yGuXfsF.png)
@@ -41,7 +43,7 @@ The algorithm that achieved the best solution was Random Forest:
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
-For this specific task we used different algorithms, in the Fig. 4 we can see that the linear regression performed better than the other algorithms. 
+For this specific task we used different algorithms, in the Fig. 4 we can see that the linear regression was the one that performed better. 
 
 ##### Figure 4 - Metrics obtained when performed Linear Regression, Multilayer Perceptron and RepTrees.
 [![ScreenShot](http://i.imgur.com/rUM81hV.png)](http://i.imgur.com/rUM81hV.png)
