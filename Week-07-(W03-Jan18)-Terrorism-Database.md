@@ -47,6 +47,8 @@ The algorithm that achieved the best solution was Random Forest. We can see in F
 ##### Figure 5 - Confusion matrix with random forest
 [![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
 
+We can conclude that the obtained model is good to solve this problem (e. g. has an accuracy of 80%). Besides, we should also point out that it does not perform well for attacks with high number of victims. This is not problematic in our point of view, due to the low frequency of this type of attacks.
+
 ### 2) Predict the number of victims when it is a "low victim number"
 
 For this specific task we used different algorithms, in the Fig. 4 we can see that the linear regression was the one that performed better. 
