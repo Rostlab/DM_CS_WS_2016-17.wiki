@@ -23,13 +23,17 @@ In order to simplify our problem we decided to divide this problem in two subtas
 1) Predict if the attack has no victims; low victim number; or high victim number.
 2) Predict the number of victims when it is in the low cathegory. 
 
-With this approach we need to develop two models, one for each subtask.
-
-### 1) Classify the attack as "with no victims", "low victim number" or "high victim number"
-
-As we can see (Fig.2) the number of attacks "with no victims" and "low victim number" is similar. However there is only a minority of attacks with a "high victim number". Because of this we aim to develop a model that performs good for "with no victims" and "low victim number".
+With this approach we need to develop two models, one for each subtask as we can see in Fig. 2.
 
 ##### Figure 2 - Frequencies of the number of kills
+[![ScreenShot](http://i.imgur.com/aEO5AgL.png)](http://i.imgur.com/aEO5AgL.png)
+
+
+### 1) Task 1: Are there mortal victims?
+
+As we can see (Fig.3) the number of attacks "with no victims" and "low victim number" is similar. However there is only a minority of attacks with a "high victim number". Because of this we aim to develop a model that performs good for "with no victims" and "low victim number".
+
+##### Figure 3 - Frequencies of the number of kills
 [![ScreenShot](http://i.imgur.com/yGuXfsF.png)](http://i.imgur.com/yGuXfsF.png)
 
 We build the model for this classification problem.
@@ -37,16 +41,17 @@ The algorithm that achieved the best solution was Random Forest:
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
-For this specific task we used different algorithms, in the Fig. 3 we can see that the linear regression performed better than the other algorithms. 
+For this specific task we used different algorithms, in the Fig. 4 we can see that the linear regression performed better than the other algorithms. 
 
-##### Figure 3- Metrics obtained when performed Linear Regression, Multilayer Perceptron and RepTrees.
+##### Figure 4 - Metrics obtained when performed Linear Regression, Multilayer Perceptron and RepTrees.
 [![ScreenShot](http://i.imgur.com/rUM81hV.png)](http://i.imgur.com/rUM81hV.png)
 
-In the Fig. 4 we can see that, despite linear regression being the algorithm with better performance, the results are far from ideal. 
+In the Fig. 5 we can see that, despite linear regression being the algorithm with better performance, the results are far from ideal. 
 
-##### Figure 4 - Comparison between Real value (x axis) and predicted value (y axis) using Linear Regression.
+##### Figure 5 - Comparison between Real value (x axis) and predicted value (y axis) using Linear Regression.
 [![ScreenShot](http://i.imgur.com/E4VNMqY.png)](http://i.imgur.com/E4VNMqY.png)
 
+In the next week we will try to find a way to improve this model (e. g. Feature Extraction or Selection)
 
 # 2 - Terrorist group prediction
 
