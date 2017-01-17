@@ -42,7 +42,7 @@ But here it is not possible to reduce dimension to less than five atleast.
 ![](https://scontent.ftxl1-1.fna.fbcdn.net/v/t35.0-12/16121535_1204225092966567_1330171025_o.png?oh=cc8923ffd055e9dc614f874b450fcdaf&oe=58811EBF)
 
 
- K mean correlation showing countries segregated in accordance to Tavg rise.
+ K mean cluster showing countries segregated in accordance to Tavg rise.
 
 
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16145025_1204335206288889_140827949_o.jpg)
