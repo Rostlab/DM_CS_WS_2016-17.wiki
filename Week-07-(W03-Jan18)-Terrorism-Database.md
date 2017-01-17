@@ -42,7 +42,7 @@ We build the model for this classification problem.
 The algorithm that achieved the best solution was Random Forest. We can see in Fig. 4 and 5 the performance of this algorithm.
 
 ##### Figure 4 - Performance of random forest
-[![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
+[![ScreenShot](http://i.imgur.com/BtMKW87.png)](http://i.imgur.com/BtMKW87.png)
 
 ##### Figure 5 - Confusion matrix with random forest
 [![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
