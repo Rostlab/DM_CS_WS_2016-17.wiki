@@ -41,6 +41,11 @@ But here it is not possible to reduce dimension to less than five atleast.
 
 ![](https://scontent.ftxl1-1.fna.fbcdn.net/v/t35.0-12/16121535_1204225092966567_1330171025_o.png?oh=cc8923ffd055e9dc614f874b450fcdaf&oe=58811EBF)
 
+
+ K mean correlation showing countries segregated in accordance to Tavg rise.
+
+
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16145025_1204335206288889_140827949_o.jpg)
 ## 4 - Failure of linear regression model for emissions
 This week we tried to create a linear regression model for the emissions of the biggest contributors (USA, China, India, Russia, Brazil, Germany) over the years. However linear regression gave very big errors. Due to limited yearly data (1960 to 2016) we have 56 values for each emission type. We also had to use linear spline of order 2 interpolation to fill in the missing values. What we did is divide our data into two parts. First train data from 1960 to 2006 and secondly predict 2007 to 2016. We would have to try exponential or logarithmic curve fitting for our cases. Problem is it seems like the trend during the latter years is turning over in compare to previous ones. Also the fact that we have little data to train and test, play a major role in the increased errors. The results are shown below. 
 
@@ -72,8 +77,7 @@ This week we tried to create a linear regression model for the emissions of the 
 **Germany**
 
 ![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/germany.png)
- K mean correlation showing countries segregated in accordance to Tavg rise.
-![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16145025_1204335206288889_140827949_o.jpg)
+
 ## 5 - Next Week Goals
 * Keep working with the prediction model
  
