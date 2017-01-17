@@ -1,7 +1,9 @@
 # Week 08 (W53 Jan18) Global Climate Dataset
 
 ## 1- Summary
-
+This week what we tried to reduce the dimensionality of our variables and determine the most important variables contributing in Tavg rise in the respective countries around the world. The workflow for doing so is visualized in **Figure 1**.  
+<div align="center"><br><img src="img/workflow.jpg" width="600" /> <br>
+<b>Figure 1</b>: Workflow for dimensionality reduction <br></div>
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
