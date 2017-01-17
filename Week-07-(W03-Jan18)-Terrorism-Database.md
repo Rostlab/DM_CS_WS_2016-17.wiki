@@ -39,10 +39,20 @@ The algorithm that achieved the best solution was Random Forest:
 
 ### 2) Predict the number of victims when it is a "low victim number"
 
-For this specific task we used different algorithms, the neural networks proved to have the best results. 
+For this specific task we used different algorithms, but none of them achieved good results. The example from the neural networks: 
+
+=== Cross-validation ===
+=== Summary ===
+
+Correlation coefficient                  0.0001
+Mean absolute error                      2.7976
+Root mean squared error                  4.5952
+Relative absolute error                 97.3914 %
+Root relative squared error            103.9877 %
+Total Number of Instances            10000     
 
 ##### Figure 3- ...
-[![ScreenShot](...)](....)
+[![ScreenShot](http://i.imgur.com/C7YJowD.png)](http://i.imgur.com/C7YJowD.png)
 
 
 
