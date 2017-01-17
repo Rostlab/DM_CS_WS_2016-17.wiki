@@ -54,7 +54,16 @@ Total Number of Instances            10000
 ##### Figure 3- ...
 [![ScreenShot](http://i.imgur.com/C7YJowD.png)](http://i.imgur.com/C7YJowD.png)
 
+FOr the REPtrees
+=== Cross-validation ===
+=== Summary ===
 
+Correlation coefficient                  0.3989
+Mean absolute error                      0.0207
+Root mean squared error                  0.103 
+Relative absolute error                 83.2437 %
+Root relative squared error             92.3634 %
+Total Number of Instances            10000
 
 
 # 2 - Terrorist group prediction
