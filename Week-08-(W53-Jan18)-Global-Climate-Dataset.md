@@ -42,7 +42,7 @@ But here it is not possible to reduce dimension to less than five atleast.
 ![](https://scontent.ftxl1-1.fna.fbcdn.net/v/t35.0-12/16121535_1204225092966567_1330171025_o.png?oh=cc8923ffd055e9dc614f874b450fcdaf&oe=58811EBF)
 
 
- K mean cluster showing countries segregated in accordance to Tavg rise.
+ K mean cluster showing countries segregated in accordance to Tavg rise.It shows the clusterisation of the countries based on the centroid calculated for the Tavg rise of all countries around the world.Yellow color shows countries with less Tavg rise ,Violet color shows countries with greater Tavg rise than yellow one and blue one shows countries with midium Tavg rise and the red one finally shows the countries with the highest Tavg rise. 
 
 
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16145025_1204335206288889_140827949_o.jpg)
