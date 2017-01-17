@@ -7,6 +7,8 @@ The `PCC` is defined as: <br>
 , where cov is the covariance and σ the standard deviation. The value of the PCC can range from -1 to +1, with the plus sign denoting that Y grows linearly with X. In case of a negative PCC the Y would fall with increasing X. Either way, if the absolute value is large (i.e. close to |1|) it means that the correlation is high and therefore the scattering low. In our case we calculate the PCC between the fitted and the observed response (so X="fitted Y" and Y="observed Y" in the above equation).
 For this reason we want to find out at which point the PCC reaches its maximum, while discarding a variable in every iteration. So in every iteration, we discard the variable with the smallest weight and calculate the PCC. The outcome can be plotted and analyzed for a maximum. The corresponding X-value of the maximum gives us the amount of variables we can drop in order to preserve the maximum PCC. 
 
+Finally, we attempted to create a linear regression model for the emissions over the years based on our environmental data from 1960 to 2016. We used spline interpolation of order 2 for filling the missing values. Trained data from 1960 to 2006 and tried to predict 2007-2016. However, our results show big errors and we have to rethink our approach and examine different curve fitting or manipulate the training/test data size.
+
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
 * Number of files: 100.791
