@@ -14,3 +14,12 @@ We used the following attributes:
 * Area measurement (derived attribute by us, also the target column)
 
 Once we had the predicted values, a mere accuracy of only 0.28 was achieved. we believe this is because of the very small corpus of Area measurements. Thus we have decided to discard this approach and will look for alternatives.
+
+## Price prediction using regression
+This week we also tried using Sci-kit-learn in attempt to predict property_rental_prices_per_month using regression.
+
+### K-means clustering and PCA
+First, we decided to look at clustering to get a general idea on how our data set looks.  This was done using the K-means model with the numeric data in our dataset.  For the number of clusters we chose to do five.
+To display it in a plot, we created a principle component analysis model in order to reduce the dimensions of the set.
+
+(https://raw.githubusercontent.com/Rostlab/DM_CS_WS_2016-17/londonre/k-means_clustering_.png)[image of the clusters]
