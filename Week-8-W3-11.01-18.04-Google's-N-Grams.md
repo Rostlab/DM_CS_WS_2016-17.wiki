@@ -24,11 +24,11 @@ Histograms for visualization:
 
 [[http://i.imgur.com/MEVgLe6.png]]
 
-[[http://i.imgur.com/uel4f8N.png]]
+[[http://i.imgur.com/EpSNf3k.png]]
 
 [[http://i.imgur.com/yQVJYJX.png]]
 
-[[http://i.imgur.com/7kixsPp.png]]
+[[http://i.imgur.com/BJQnLLP.png]]
 
 
   
