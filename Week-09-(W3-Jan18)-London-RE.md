@@ -41,7 +41,7 @@ Afterwards, we decided to venture into using regression to predict our ``propert
 | property_rental_prices_per_month | 1.000000    |
 | property_rental_prices_per_week  | 1.000000    |
 
-As one can see, the strongest correlation to the price is the ``property_num_bedrooms`` variable.  We do not consider ``property_rental_prices_per_month`` or `` property_rental_prices_per_week`` as these are directly related to ``property_price``.  Also ''property_longitude`` and ``property_listing_id`` have a negative correlation so they will also not be used in the regresson.
+As one can see, the strongest correlation to the price is the ``property_num_bedrooms`` variable.  We do not consider ``property_rental_prices_per_month`` or `` property_rental_prices_per_week`` as these are directly related to ``property_price``.  Also ''property_longitude`` and ``property_listing_id`` have a negative correlation so they will also not be used in the regresson.  This then leaves us with only four variables to build our Regression on and they do not appear to have very strong correlations at all.
 
 We then used sci-kit-learn to split our dataset 80/20 for training/test.  Now it was time to use the regression model for predictions.  First we tried using the LinearRegression model and then took a look at using a RandomForestRegressor.
 
