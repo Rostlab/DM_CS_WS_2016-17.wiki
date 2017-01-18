@@ -7,7 +7,7 @@
 
 Since categorization by scenes showed 90% correct results, we decided to divide the dataset to even smaller texts. This way the number of instances increases, but the number of attributes decreases. The dataset was divided into paragraphs, one paragraph being one person's speech. In total there are 29999 speeches. In the original dataset we have column with character names. Using uni-grams & Multinomial Naive Bayes classifier, the performance was 60% correctly classified paragraphs. However, if we discard small paragraphs with 1-2 lines, the performance of classifier improves to 75%. As a result we have 11250 paragraphs/instances.
 
-Also we are working on classification based on bi-grams. Multinomial Naive Bayes classifier is also used for that. The results were nearly the same for only uni-gram and uni-gram & bi-gram classification. The problem is that the extraction of bi-grams from test set is more time-consuming than uni-grams. 
+Also we are working on classification based on bi-grams. Multinomial Naive Bayes classifier is also used for that. Unfortunately the results were better when using only uni-gram than when using both uni-gram & bi-gram data. The results for scenes is 83%, and for speeches 70%. The code can be found (here)[https://github.com/brosequartz/GoogleNGramDataset/blob/master/bigram_NBC.py]. The other problem is that the extraction of bi-grams from test set is more time-consuming than uni-grams. 
 
 For next week, classification by plays for scenes and paragraphs will be attempted.
 
