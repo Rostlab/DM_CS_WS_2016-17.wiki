@@ -81,7 +81,9 @@ This week we tried to create a linear regression model for the emissions of the 
 ## 5 - Next Week Goals
 * Keep working with the prediction model, try alternatives to linear regressions
 * Train for more years, predict one year
- 
+
+## 6 - Presentation Link
+[https://docs.google.com/presentation/d/1M13c3j9F6-leLRTgoSktYTPeHUNqAyJDxIVoPlv7ius/edit#slide=id.p](https://docs.google.com/presentation/d/1M13c3j9F6-leLRTgoSktYTPeHUNqAyJDxIVoPlv7ius/edit#slide=id.p)
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
