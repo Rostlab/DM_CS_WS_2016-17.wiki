@@ -154,14 +154,11 @@ It's noticeable from this table that the classes "Taliban" and "Other" are the m
 ##### Figure 6 - Confusion matrix of the predicted group.
 [![ScreenShot](http://i.imgur.com/haQzPyK.png)](http://i.imgur.com/haQzPyK.png)
 
+# 3 - Weekly Presentation
 
-# 3 - Geographic prediction
+https://docs.google.com/presentation/d/1uW9iSe1YXwRk-u6SEjXpkTEjhZR53Nzyc7-9dc9C8AI/edit?usp=sharing
 
-
-# 4 - Weekly Presentation
-
-
-# 5 - Perceived Feedback
+# 4 - Perceived Feedback
 
 - ...
 
