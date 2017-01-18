@@ -62,6 +62,9 @@ As, you can see locally in Austria CO2 is the major contributor for rise in aver
 * Improve visualization, attempt map visualization to show effects
 * Set up prediction model about the biggest contributor to a country's pollution level
 
+## 7 - Presentation Link
+[https://docs.google.com/presentation/d/1hRdQWh9MT18LGzfl7lc9_xwBNityZomhsJ-u5CfHotk/edit#slide=id.p](https://docs.google.com/presentation/d/1hRdQWh9MT18LGzfl7lc9_xwBNityZomhsJ-u5CfHotk/edit#slide=id.p)
+
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
 of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric 
