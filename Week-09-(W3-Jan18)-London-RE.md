@@ -45,7 +45,7 @@ As one can see, the strongest correlation to the price is the ``property_num_bed
 
 We then used sci-kit-learn to split our dataset 80/20 for training/test.  Now it was time to use the regression model for predictions.  First we tried using the LinearRegression model and then took a look at using a RandomForestRegressor.
 
-In order to check our error for the prediction, a mean square error was calculated.  For the LinearRegression, the MSE was found to be 132995.389257 pounds squared and for the RandomForestRegressor, 111789.492947 pounds squared.  These two numbers are way too high for our predictions to be accurate.  These numbers indicate that the predicted prices are still off by an average of 330-370 based on the regression type used.
+In order to check our error for the prediction, a mean square error was calculated.  For the LinearRegression, the MSE was found to be 132995.389257 pounds squared and for the RandomForestRegressor, 111789.492947 pounds squared.  These two numbers are way too high for our predictions to be accurate.  These numbers indicate that the predicted prices are still off by an average of 330-370 pounds based on the regression type used.
 
 ### Further steps
 Because we only used numeric variables in these predictions, we are going to look into using other non-numeric variables.  For instance, we believe that the post code may also have a strong correlation.  Also we will look into the additional data we have gathered such as distance to public transit or the gathered apartment size from the description (however this will severly reduce our data set as only around a third of them have apartment sizes).  
