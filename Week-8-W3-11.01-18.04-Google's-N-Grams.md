@@ -9,7 +9,13 @@ Since categorization by scenes showed 90% correct results, we decided to divide 
 
 Also we are working on classification based on bi-grams. Multinomial Naive Bayes classifier is also used for that. The results were nearly the same for only uni-gram and uni-gram & bi-gram classification. The problem is that the extraction of bi-grams from test set is more time-consuming than uni-grams. 
 
+For next week, classification by plays for scenes and paragraphs will be attempted.
+
+Histograms for visualization:
+
 [[http://i.imgur.com/LgYkZTn.png]]
+
+[[http://i.imgur.com/UGVYJiA.png]]
   
 ###Downloading and cleaning:
 The processes started on the server are "killed" without any error message. According to the web this is a memory issue on the server caused by the memory usage of our Download and Clean script. Due to a lack of time to develop a new download and clean strategy an idea for a solution would be to pick significant words, based on Task 1) and only download those datasets on the team member's computers.
