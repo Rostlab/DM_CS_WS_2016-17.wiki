@@ -1,7 +1,7 @@
 # Summary & Index:
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
-- ...
+- We provide a model that can predict with good accuracy if a terrorist attack will have mortal victims or not. However, predicting the precise number of victims is a more challenging task.
 - ...
 
 ## Wiki Status - In progress
