@@ -1,6 +1,6 @@
 # Summary:
 * As our first predictive task, we decided to try and fill in the missing area measurement values for the listings using Probabilistic Neural Network. However, the predictions were not very accurate and therefore we decided that they can not cannot be used to fill in the missing values.
-* Additionally predictions were also done using regression using exisiting data.
+* Additionally, price predictions were also done using regression using exisiting data.
 * We also downloaded fresh data off the Zoopla server to incorporate into our existing corpus. Around 10,000 listings were added.
 # Details of work done:
 
