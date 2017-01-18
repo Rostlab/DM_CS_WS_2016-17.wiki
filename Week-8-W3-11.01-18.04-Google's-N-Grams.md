@@ -24,7 +24,7 @@ Histograms for visualization:
 
 [[http://i.imgur.com/MEVgLe6.png]]
 
-[[http://i.imgur.com/EpSNf3k.png]]
+[[http://i.imgur.com/T6tu525.png]]
 
 [[http://i.imgur.com/yQVJYJX.png]]
 
