@@ -110,7 +110,9 @@ During this prediction task we used the following features:
 
 The categorical features were encoded using One-hot enconding (meaning they were transformed in the boolean variables).
 
-In order to solve this prediction problem, we divided the dataset according to the geographic region of the attack (12 in total) and modeled the problem as a multi-classification problem by building a different model for each regional sub-dataset and considering 5 different classes as the 5 terrorist groups with more incidents in each region. We then trained a Random Forest model for each geographical region (using the Training (60%), Validation (20%), Test (20%) methodology).
+In order to solve this prediction problem, we divided the dataset according to the geographic region of the attack (12 in total) and modeled the problem as a multi-classification problem by building a different model for each regional sub-dataset and considering 5 different classes as the 4 terrorist groups with more incidents in each region, plus one class that includes all the other groups in each region ("Other").
+
+We then trained a Random Forest model (using a One-vs-All Multiclass Classifier) for each geographical region (using the Training (60%), Validation (20%), Test (20%) methodology).
 
 ## 2.2 - Results
 
@@ -118,24 +120,38 @@ The accuracies over the Validation set are presented below::
 
 | Geographical region | Accuracy fraction | Accuracy value |
 |-----------------------------|-------------------|----------------|
-| Sub-Saharan Africa          | 1042/1121         | 0.92952720785  |
-| Middle East & North Africa  | 1491/1655         | 0.900906344411 |
-| Central America & Caribbean | 683/770           | 0.887012987013 |
-| South Asia                  | 2052/2323         | 0.883340507964 |
-| Western Europe              | 1171/1433         | 0.817166782973 |
-| South America               | 1718/2177         | 0.789159393661 |
-| Southeast Asia              | 515/675           | 0.762962962963 |
-| North America               | 161/224           | 0.71875        |
-| East Asia                   | 23/32             | 0.71875        |
-| Australasia & Oceania       | 8/12              | 0.666666666667 |
-| Eastern Europe              | 24/43             | 0.558139534884 |
-| Central Asia                | 5/10              | 0.5            |
+| Sub-Saharan Africa          | 1040/1121         | 0.92774308653  |
+| Middle East & North Africa  | 1488/1655         | 0.899093655589 |
+| South Asia                  | 2058/2323         | 0.885923374946 |
+| Central America & Caribbean | 681/770           | 0.884415584416 |
+| North America               | 179/224           | 0.799107142857        |
+| Western Europe              | 1141/1433         | 0.796231681786 |
+| Southeast Asia              | 530/675           | 0.785185185185 |
+| South America               | 1707/2177         | 0.784106568672 |
+| Australasia & Oceania       | 9/12              | 0.75 |
+| Eastern Europe              | 27/43             | 0.627906976744 |
+| Central Asia                | 6/10              | 0.6            |
+| East Asia                   | 17/32             | 0.53125        |
 
 Given the high accuracy of the model when predicting terrorist groups in South Asia, as well as the high number of correctly predicted instances, we decided to study further the model in this geographic region.
 
 ### 2.2.1 - South Asia study case
 
+First it's important to analyze the frequencies of the different classes in this region, which is presented below:
 
+| Terrorist group                                | Incidents |
+|------------------------------------------------|-----------|
+| Taliban                                        | 4762      |
+| Other                                          | 2790      |
+| Communist Party of India - Maoist (CPI-Maoist) | 1612      |
+| Liberation Tigers of Tamil Eelam (LTTE)        | 1085      |
+| Tehrik-i-Taliban Pakistan (TTP)                | 990       |
+| People's Liberation Front (JVP)                | 377       |
+
+It's noticeable from this table that the classes "Taliban" and "Other" are the most dominant ones. An analysis of the confusion matrix (on the figure below) reveals that the model is balanced even with the class unbalance here. 
+
+##### Figure 6 - Confusion matrix of the predicted group.
+[![ScreenShot](http://i.imgur.com/haQzPyK.png)](http://i.imgur.com/haQzPyK.png)
 
 
 # 3 - Geographic prediction
