@@ -13,11 +13,11 @@ For next week, classification by plays for scenes and paragraphs will be attempt
 
 Histograms for visualization:
 
-[[hhttp://i.imgur.com/8hKCGmB.png]]
+[[http://i.imgur.com/iD437fw.png]]
 
 [[http://i.imgur.com/RBMi7ah.png]]
 
-[[http://i.imgur.com/LgYkZTn.png]]
+[[http://i.imgur.com/8hKCGmB.png]]
 
 [[http://i.imgur.com/OJBrGX2.png]]
   
