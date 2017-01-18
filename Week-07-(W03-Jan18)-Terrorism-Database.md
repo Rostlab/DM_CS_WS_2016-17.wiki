@@ -65,6 +65,79 @@ In the next week we will try to find a way to improve this model (e. g. Feature 
 
 # 2 - Terrorist group prediction
 
+During this week we also started researching on the prediction of the terrorist group, given the characteristics of the attack. This prediction task has 2 motivations behind it:
+
+- Terrorist groups may not claim responsibility right away (or even never): our model can help tracking terrorists groups before they claim responsibility, in order (for example) for the police to track faster active cells of that terrorist group and catch potential perpetrators preparing to be on the run.
+- Terrorist groups may claim responsibility falsely: our model can help detect terrorist groups that claim attacks they were not responsible for (which they may advertise for propaganda purposes) and help finding the real perpetrators.
+
+## 2.1 - Methodology Definition
+
+For this prediction task, we dropped all attacks that were marked as doubtful as whether they should be considered terrorist attacks or not. We also made a manual selection of the "real terrorist groups" by using search engines (for example, "Palestines" should not be considered a terrorist group) and we kept terrorist groups that were marked as "Other".
+
+The top 10 most frequent groups worldwide are represented in the table below:
+
+| Terrorist group                                  | Incidents  |
+|--------------------------------------------------|------------|
+| Other                                            | 14695      |
+| Taliban                                          | 4762       |
+| Shining Path (SL)                                | 4134       |
+| Islamic State of Iraq and the Levant (ISIL)      | 2372       |
+| Farabundo Marti National Liberation Front (FMLN) | 2129       |
+| Revolutionary Armed Forces of Colombia (FARC)    | 2037       |
+| Basque Fatherland and Freedom (ETA)              | 1903       |
+| Irish Republican Army (IRA)                      | 1884       |
+| Boko Haram                                       | 1700       |
+| Communist Party of India - Maoist (CPI-Maoist)   | 1612       |
+
+During this prediction task we used the following features:
+- Year of the attack (Numeric)
+- Existence of multiple attacks (Boolean)
+- Success or not of the attack (Boolean)
+- Existence of suicide regarding one or more perpetrators (Boolean)
+- Number of perpetrators (Numeric)
+- Number of perpetrators captured (Numeric)
+- Number of killings (Numeric)
+- Number of wounded (Numeric)
+- Number of hostages kidnapped (Numeric)
+- Asked ransom amount (Numeric)
+- Paid ransom amount (Numeric)
+- Number of released hostages (Numeric)
+- Type of the attack (Categorical)
+- Type of the target (Categorical)
+- Nationality of the victims (Categorical)
+- Type of the weapon (Categorical)
+- Subtype of the weapon (Categorical)
+
+The categorical features were encoded using One-hot enconding (meaning they were transformed in the boolean variables).
+
+In order to solve this prediction problem, we divided the dataset according to the geographic region of the attack (12 in total) and modeled the problem as a multi-classification problem by building a different model for each regional sub-dataset and considering 5 different classes as the 5 terrorist groups with more incidents in each region. We then trained a Random Forest model for each geographical region (using the Training (60%), Validation (20%), Test (20%) methodology).
+
+## 2.2 - Results
+
+The accuracies over the Validation set are presented below::
+
+| Geographical region | Accuracy fraction | Accuracy value |
+|-----------------------------|-------------------|----------------|
+| Sub-Saharan Africa          | 1042/1121         | 0.92952720785  |
+| Middle East & North Africa  | 1491/1655         | 0.900906344411 |
+| Central America & Caribbean | 683/770           | 0.887012987013 |
+| South Asia                  | 2052/2323         | 0.883340507964 |
+| Western Europe              | 1171/1433         | 0.817166782973 |
+| South America               | 1718/2177         | 0.789159393661 |
+| Southeast Asia              | 515/675           | 0.762962962963 |
+| North America               | 161/224           | 0.71875        |
+| East Asia                   | 23/32             | 0.71875        |
+| Australasia & Oceania       | 8/12              | 0.666666666667 |
+| Eastern Europe              | 24/43             | 0.558139534884 |
+| Central Asia                | 5/10              | 0.5            |
+
+Given the high accuracy of the model when predicting terrorist groups in South Asia, as well as the high number of correctly predicted instances, we decided to study further the model in this geographic region.
+
+### 2.2.1 - South Asia study case
+
+
+
+
 # 3 - Geographic prediction
 
 
