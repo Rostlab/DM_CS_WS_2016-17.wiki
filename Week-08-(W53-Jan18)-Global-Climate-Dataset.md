@@ -79,7 +79,8 @@ This week we tried to create a linear regression model for the emissions of the 
 ![](https://raw.githubusercontent.com/magiob/DataMining/810373dc81a19f21cf959574802823959700480b/germany.png)
 
 ## 5 - Next Week Goals
-* Keep working with the prediction model
+* Keep working with the prediction model, try alternatives to linear regressions
+* Train for more years, predict one year
  
 
 ## References
