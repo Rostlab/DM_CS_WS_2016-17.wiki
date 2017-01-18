@@ -15,11 +15,13 @@ Histograms for visualization:
 
 [[http://i.imgur.com/iD437fw.png]]
 
-[[http://i.imgur.com/RBMi7ah.png]]
+[[http://i.imgur.com/OJBrGX2.png]]
 
 [[http://i.imgur.com/8hKCGmB.png]]
 
-[[http://i.imgur.com/OJBrGX2.png]]
+[[http://i.imgur.com/RBMi7ah.png]]
+
+
   
 ###Downloading and cleaning:
 The processes started on the server are "killed" without any error message. According to the web this is a memory issue on the server caused by the memory usage of our Download and Clean script. Due to a lack of time to develop a new download and clean strategy an idea for a solution would be to pick significant words, based on Task 1) and only download those datasets on the team member's computers.
