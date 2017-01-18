@@ -13,8 +13,6 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 As we have written in [[Week 07 (W51 Dec28) Crimes in the UK]], we want to examine the connection between the demographic structure of an area and the number of crimes. Thereby, there area a lot of possibilities to divide UK in areas. Some area types are described in [[Week 03 (W48 Nov30) Crimes in the UK]], furthermore we have also experimented with "Local Authory Areas" during the last weeks and months. Each of the granularities have certainly some advantages; for example, we wanted to use postcode areas at the beginning of the lab, because it is a well known area type, and it is easy to find out which postcode a certain location has.
 
-Unfortunately, there are very few data about postcode areas available. Thus, we have decided to use MSOA and LSOA instead; for them, there are tons of data provided from the [census 2011](https://www.nomisweb.co.uk/census/2011).
-
 As preparation to predict the number of crimes in such an area, we firstly have computed the attributes using the datasets we already had:
 
 * Number of crimes broken down to the crime types
