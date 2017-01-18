@@ -82,7 +82,9 @@ We are planning to create a prediction model that will take as input the country
 ## 8 - Next Week Goals
 * Prediction model
 * Comparision of PLSR and PCR for determining which emissions in the respective countries are the the main   contributors to the Tavg rise around the World.
- 
+
+## 9 - Presentation Link
+[https://docs.google.com/presentation/d/1hRdQWh9MT18LGzfl7lc9_xwBNityZomhsJ-u5CfHotk/edit#slide=id.p](https://docs.google.com/presentation/d/1hRdQWh9MT18LGzfl7lc9_xwBNityZomhsJ-u5CfHotk/edit#slide=id.p)
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
