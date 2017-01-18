@@ -44,7 +44,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * In the future it is also important to know how to predict the terrorist group.
 
 * [[Week 07 (W03 Jan18) Terrorism Database]] -- Main findings:
-  *
+  * For our first prediction task, we provide a model that can predict with good accuracy if a terrorist attack will have mortal victims or not. However, predicting the precise number of victims is a more challenging task.
+  * For our second prediction task, creating a model for each region proved to be a good strategy. The accuracy of the models found is around 0.80.
+  * Relating the terrorism with demographic data is a more difficult prediction task. It was not possible yet to find any demographic dataset.
 
 ## Long Description
 
