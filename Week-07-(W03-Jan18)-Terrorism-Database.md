@@ -160,5 +160,7 @@ https://docs.google.com/presentation/d/1uW9iSe1YXwRk-u6SEjXpkTEjhZR53Nzyc7-9dc9C
 
 # 4 - Perceived Feedback
 
-- ...
+- Get better evaluation metrics for regression.
+- Use weight functions in the classifiers or balance the bins of deaths (using over or undersampling).
+- Maybe use the country in which the attack took place to predict the group.
 
