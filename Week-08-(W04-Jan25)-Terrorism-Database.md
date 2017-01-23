@@ -22,44 +22,19 @@ In the previous week we already concluded that it would be important to make a m
 We concluded that we should have a better balance between smaller and larger values, and see if this allows us to improve the model results.
 
 We tested several different approaches (Fig. 3):
-1) Undersample each of these buckets and have 1000 instances in each.
-2) Assure that each integer value has 500 or less instances in the dataset.
+- Undersample each of these buckets and have 1000 instances in each.
+- Assure that each integer value has 500 or less instances in the dataset.
  
+INSERT FIGURE HERE
+
+## 1.1 Undersample each bucket of datat
+
+## 1.2 Limit the number of repetitions for each integer value
 
 
 
 
-### 1) Task 1: Are there mortal victims?
 
-As we can see (Fig.3) the number of attacks "with no victims" and "low victim number" is similar. However there is only a minority of attacks with a "high victim number". Because of this we aim to develop a model that performs good for "with no victims" and "low victim number". We consider attacks with more than 32 victims outliers. 
-
-##### Figure 3 - Frequencies of the number of kills
-[![ScreenShot](http://i.imgur.com/yGuXfsF.png)](http://i.imgur.com/yGuXfsF.png)
-
-We build the model for this classification problem.
-The algorithm that achieved the best solution was Random Forest. We can see in Fig. 4 and 5 the performance of this algorithm.
-
-##### Figure 4 - Performance of random forest
-[![ScreenShot](http://i.imgur.com/BtMKW87.png)](http://i.imgur.com/BtMKW87.png)
-
-##### Figure 5 - Confusion matrix with random forest
-[![ScreenShot](http://i.imgur.com/gbKMlVL.png)](http://i.imgur.com/gbKMlVL.png)
-
-We can conclude that the obtained model is good to solve this problem (e. g. has an accuracy of 80%). Besides, we should also point out that it does not perform well for attacks with high number of victims. However, this is not problematic in our point of view, due to the low frequency of this type of attacks.
-
-### 2) Predict the number of victims when it is a "low victim number"
-
-For this specific task we used different algorithms, in the Fig. 4 we can see that the linear regression was the one that performed better. 
-
-##### Figure 4 - Metrics obtained when performed Linear Regression, Multilayer Perceptron and RepTrees.
-[![ScreenShot](http://i.imgur.com/rUM81hV.png)](http://i.imgur.com/rUM81hV.png)
-
-In the Fig. 5 we can see that, despite linear regression being the algorithm with better performance, the results are far from ideal. 
-
-##### Figure 5 - Comparison between Real value (x axis) and predicted value (y axis) using Linear Regression.
-[![ScreenShot](http://i.imgur.com/E4VNMqY.png)](http://i.imgur.com/E4VNMqY.png)
-
-In the next week we will try to find a way to improve this model (e. g. Feature Extraction or Selection)
 
 # 2 - Terrorist group prediction
 
