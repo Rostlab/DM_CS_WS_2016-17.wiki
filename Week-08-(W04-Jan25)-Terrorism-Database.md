@@ -29,11 +29,34 @@ INSERT FIGURE HERE
 
 ## 1.1 Undersample each bucket of datat
 
+To better understand this procedure, the achieved result is presented in the Fig. 4.
+
+##### Figure 4 - ...
+| Bucket                                           | N          |
+|--------------------------------------------------|------------|
+| 1                                                | 1000       |
+| [2;4[                                            | 1000       |
+| [4;8[                                            | 1000       |
+| [8;16[                                           | 1000       |
+| [16;32[                                          | 1000       |
+
+The real frequencies are presented in the Fig. 5
+
+##### Figure 5 - ...
+[![ScreenShot](http://i.imgur.com/DC8FrPt.png)](http://i.imgur.com/DC8FrPt.png)
+
 ## 1.2 Limit the number of repetitions for each integer value
 
+To better understand this procedure, the achieved result is presented in the Fig. 6.
+
+##### Figure 6 - ...
+[![ScreenShot](http://i.imgur.com/8P19tsN.png)](http://i.imgur.com/8P19tsN.png)
 
 
 
+
+
+We used Weka to build a model. The analysis of the performance achieved is presented in Fig. 6.
 
 
 # 2 - Terrorist group prediction
