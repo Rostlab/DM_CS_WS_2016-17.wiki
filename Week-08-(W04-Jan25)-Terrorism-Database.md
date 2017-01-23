@@ -18,22 +18,20 @@ We continue with this prediction task, focusing on the second part: predicting t
 For this subtask we are only considering the attacks with victims in the range [1;32[.
 In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyse the frequencies distribution within this set (Fig. 2).
 
-##### Figure 2 - ...
+##### Figure 2 - Frequencies of the number of kills in the range [1;32[
 [![ScreenShot](http://i.imgur.com/XIw1U0Z.png)](http://i.imgur.com/XIw1U0Z.png)
 
 We concluded that we should have a better balance between smaller and larger values, and see if this allows us to improve the model results.
 
-We tested several different approaches (Fig. 3):
+We tested several different approaches:
 - Undersample each of these buckets and have 1000 instances in each.
 - Assure that each integer value has 500 or less instances in the dataset.
- 
-INSERT FIGURE HERE
 
 ## 1.1 Undersample each bucket of data
 
-To better understand this procedure, the achieved result is presented in the Fig. 4.
+To better understand this procedure, the achieved result is presented in the Fig. 3.
 
-##### Figure 4 - ...
+##### Figure 3 - Strategy of assuring that each folder is represented with 1000 instances.
 | Bucket                                           | N          |
 |--------------------------------------------------|------------|
 | 1                                                | 1000       |
@@ -42,27 +40,26 @@ To better understand this procedure, the achieved result is presented in the Fig
 | [8;16[                                           | 1000       |
 | [16;32[                                          | 1000       |
 
-The real frequencies achieved for each integer value are presented in the Fig. 5
+The real frequencies achieved for each integer value are presented in the Fig. 4
 
-##### Figure 5 - ...
+##### Figure 4 - Real frequencies in the sample, after balancing the buckets.
 [![ScreenShot](http://i.imgur.com/DC8FrPt.png)](http://i.imgur.com/DC8FrPt.png)
 
 ## 1.2 Limit the number of repetitions for each integer value
 
 In the previous section we undersample the data in a way that some values were still much more represented than the other. We then decided to assure that we would also test a more uniform distribution.
-To better understand this procedure, the achieved result is presented in the Fig. 6.
+To better understand this procedure, the achieved result is presented in the Fig. 5.
 
-##### Figure 6 - ...
+##### Figure 5 - Real frequencies in the sample, after Limit the number of repetitions for each integer value.
 [![ScreenShot](http://i.imgur.com/8P19tsN.png)](http://i.imgur.com/8P19tsN.png)
 
-
-
+In the next subchapter we analyse the results achieved with this two different strategies.
 
 ## 1.3 Achieved results
 
-As we can see in the Figure 7, the achieved results overcome the ones we had in the previous week.
+As we can see in the Figure 6, the achieved results overcome the ones we had in the previous week.
 
-##### Figure 7 - ...
+##### Figure 6 - Comparison between the different undersampling strategies
 | Linear Regression Evaluation | last week  |1.1 - bucket|1.2 - limit |
 |------------------------------|------------|------------|------------|
 | Correlation coefficient      | 0.39       | 0.45       | 0.39       |
@@ -71,8 +68,7 @@ As we can see in the Figure 7, the achieved results overcome the ones we had in 
 | Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |
 | Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |
 
-We concluded that the first approach (1.1 - bucket) allowed us to slighty improve the results from the last week. However in the second one (1.2 - limit) that was not the case.
-After conducting this experiment, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
+We concluded that the first approach (1.1 - bucket) allowed us to slighty improve the results from the last week. However in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
 We then concluded that probably we do not have some features that would be important for this prediction task.
 
 # 2 - Terrorist group prediction
