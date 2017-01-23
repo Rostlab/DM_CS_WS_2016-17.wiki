@@ -48,7 +48,7 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * For our second prediction task, creating a model for each region proved to be a good strategy. The accuracy of the models found is around 0.80.
   * Relating the terrorism with demographic data is a more difficult prediction task. It was not possible yet to find any demographic dataset.
 
-* [[Week 07 (W04 Jan25) Terrorism Database]] -- Main findings:
+* [[Week 08 (W04 Jan25) Terrorism Database]] -- Main findings:
   * 
 
 ## Long Description
