@@ -27,7 +27,7 @@ We tested several different approaches (Fig. 3):
  
 INSERT FIGURE HERE
 
-## 1.1 Undersample each bucket of datat
+## 1.1 Undersample each bucket of data
 
 To better understand this procedure, the achieved result is presented in the Fig. 4.
 
@@ -40,13 +40,14 @@ To better understand this procedure, the achieved result is presented in the Fig
 | [8;16[                                           | 1000       |
 | [16;32[                                          | 1000       |
 
-The real frequencies are presented in the Fig. 5
+The real frequencies achieved for each integer value are presented in the Fig. 5
 
 ##### Figure 5 - ...
 [![ScreenShot](http://i.imgur.com/DC8FrPt.png)](http://i.imgur.com/DC8FrPt.png)
 
 ## 1.2 Limit the number of repetitions for each integer value
 
+In the previous section we undersample the data in a way that some values were still much more represented than the other. We then decided to assure that we would also test a more uniform distribution.
 To better understand this procedure, the achieved result is presented in the Fig. 6.
 
 ##### Figure 6 - ...
@@ -55,8 +56,18 @@ To better understand this procedure, the achieved result is presented in the Fig
 
 
 
+## 1.3 Achieved results
 
-We used Weka to build a model. The analysis of the performance achieved is presented in Fig. 6.
+As we can see in the Figure 7, the achieved results overcome the ones we had in the previous week.
+
+##### Figure 7 - ...
+| Linear Regression Evaluation | last week  | bucket 1.1 | limit 1.2  |
+|------------------------------|------------|------------|------------|
+| Correlation coefficient      | 0.39       | 0.45       |            |
+| Mean Absolute error          | 2.54       | 5.32       |            |
+| Root mean sq. error          | 4.10       | 6.96       |            |
+| Relative absolute error      | 88.53%     | 84.18      |            |
+| Root relative sq. error      | 92.82%     | 89.62      |            |
 
 
 # 2 - Terrorist group prediction
