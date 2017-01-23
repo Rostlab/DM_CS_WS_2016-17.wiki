@@ -63,11 +63,11 @@ As we can see in the Figure 7, the achieved results overcome the ones we had in 
 ##### Figure 7 - ...
 | Linear Regression Evaluation | last week  |1.1 - bucket|1.2 - limit |
 |------------------------------|------------|------------|------------|
-| Correlation coefficient      | 0.39       | 0.45       |            |
-| Mean Absolute error          | 2.54       | 5.32       |            |
-| Root mean sq. error          | 4.10       | 6.96       |            |
-| Relative absolute error      | 88.53%     | 84.18%     |            |
-| Root relative sq. error      | 92.82%     | 89.62%     |            |
+| Correlation coefficient      | 0.39       | 0.45       | 0.39       |
+| Mean Absolute error          | 2.54       | 5.32       | 5.36       |
+| Root mean sq. error          | 4.10       | 6.96       | 6.90       |
+| Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |
+| Root relative sq. error      | 92.82%     | 89.62%     | 92.07      |
 
 
 # 2 - Terrorist group prediction
