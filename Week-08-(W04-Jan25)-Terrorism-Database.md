@@ -61,7 +61,7 @@ To better understand this procedure, the achieved result is presented in the Fig
 As we can see in the Figure 7, the achieved results overcome the ones we had in the previous week.
 
 ##### Figure 7 - ...
-| Linear Regression Evaluation | last week  | bucket 1.1 | limit 1.2  |
+| Linear Regression Evaluation | last week  |1.1 - bucket|1.2 - limit |
 |------------------------------|------------|------------|------------|
 | Correlation coefficient      | 0.39       | 0.45       |            |
 | Mean Absolute error          | 2.54       | 5.32       |            |
