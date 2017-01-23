@@ -167,7 +167,7 @@ It's noticeable from this table that the classes "Taliban" and "Other" are the m
 
 # 3 - Weekly Presentation
 
-https://docs.google.com/presentation/d/1uW9iSe1YXwRk-u6SEjXpkTEjhZR53Nzyc7-9dc9C8AI/edit?usp=sharing
+https://docs.google.com/presentation/d/1IjsYMErD8Y69cW_of0e7M-JQgaChe7Z5S5RQw7QWSzU/edit?usp=sharing
 
 # 4 - Perceived Feedback
 
