@@ -1,29 +1,18 @@
 # Summary & Index:
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
-- 
+- ...
+
 # Weekly work 
 
 # 1 - Number of kills prediction
 
-To start the task of predicting the number of kills in a terrorist attack we checked the frequencies for this variable (Fig. 1). The majority of the attacks does not have mortal victims.
+In the last week we concluded that it would be better if we develop two models for prediction of the number of victims as we can see in Fig. 1.
 
-##### Figure 1 - Frequencies of the number of kills
-[![ScreenShot](http://i.imgur.com/q3FO23r.png)](http://i.imgur.com/q3FO23r.png)
-
-When we tried to conceive a model for prediction we were facing some problems:
-- the large amount of incidents with 0 or 1 mortal victim. This was a problem because in this case the model tended to always guess with these values, which implied a large amount of error.
-- few attacks were  having a large amount of victims (e. g. less than 1% of the attacks has more than 32 victims). Therefore we consider >32 victims outliers and not regarded in our model.
-
-In order to simplify our problem we decided to divide this problem in two subtasks:
-1) Predict if the attack has no victims (0 victims); low victim number [1;32[; or high victim number [32;inf[.
-2) Predict the number of victims when it is in the low cathegory [1;32[. 
-
-With this approach we need to develop two models, one for each subtask as we can see in Fig. 2.
-
-##### Figure 2 - Strategy for the number of kills prediction.
+##### Figure 1 - Strategy for the number of kills prediction.
 [![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
 
+We continue with this prediction task, focusing on the second step.
 We then started the first task.
 
 
