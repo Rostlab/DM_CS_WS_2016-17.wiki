@@ -66,8 +66,8 @@ As we can see in the Figure 7, the achieved results overcome the ones we had in 
 | Correlation coefficient      | 0.39       | 0.45       |            |
 | Mean Absolute error          | 2.54       | 5.32       |            |
 | Root mean sq. error          | 4.10       | 6.96       |            |
-| Relative absolute error      | 88.53%     | 84.18      |            |
-| Root relative sq. error      | 92.82%     | 89.62      |            |
+| Relative absolute error      | 88.53%     | 84.18%     |            |
+| Root relative sq. error      | 92.82%     | 89.62%     |            |
 
 
 # 2 - Terrorist group prediction
