@@ -67,8 +67,11 @@ As we can see in the Figure 7, the achieved results overcome the ones we had in 
 | Mean Absolute error          | 2.54       | 5.32       | 5.36       |
 | Root mean sq. error          | 4.10       | 6.96       | 6.90       |
 | Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |
-| Root relative sq. error      | 92.82%     | 89.62%     | 92.07      |
+| Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |
 
+We concluded that the first approach (1.1 - bucket) allowed us to slighty improve the results from the last week. However in the second one (1.2 - limit) that was not the case.
+After conducting this experiment, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
+We then concluded that probably we do not have some features that would be important for this prediction task.
 
 # 2 - Terrorist group prediction
 
