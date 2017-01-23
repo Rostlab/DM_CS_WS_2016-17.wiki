@@ -2,7 +2,9 @@
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
 - ...
+
 # Wiki status: on progress
+
 # Weekly work 
 
 # 1 - Number of kills prediction
