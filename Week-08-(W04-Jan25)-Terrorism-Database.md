@@ -12,9 +12,20 @@ In the last week we concluded that it would be better if we develop two models f
 ##### Figure 1 - Strategy for the number of kills prediction.
 [![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
 
-We continue with this prediction task, focusing on the second: predicting the number of victims.
+We continue with this prediction task, focusing on the second part: predicting the number of victims.
 For this subtask we are only considering the attacks with victims in the range [1;32[.
-In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided:
+In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyse the frequencies distribution within this set (Fig. 2).
+
+##### Figure 2 - ...
+[![ScreenShot](http://i.imgur.com/XIw1U0Z.png)](http://i.imgur.com/XIw1U0Z.png)
+
+We concluded that we should have a better balance between smaller and larger values, and see if this allows us to improve the model results.
+
+We tested several different approaches (Fig. 3):
+1) Undersample each of these buckets and have 1000 instances in each.
+2) Assure that each integer value has 500 or less instances in the dataset.
+ 
+
 
 
 
