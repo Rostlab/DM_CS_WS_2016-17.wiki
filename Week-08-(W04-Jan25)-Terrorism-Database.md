@@ -12,8 +12,10 @@ In the last week we concluded that it would be better if we develop two models f
 ##### Figure 1 - Strategy for the number of kills prediction.
 [![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
 
-We continue with this prediction task, focusing on the second step.
-We then started the first task.
+We continue with this prediction task, focusing on the second: predicting the number of victims.
+For this subtask we are only considering the attacks with victims in the range [1;32[.
+In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided:
+
 
 
 ### 1) Task 1: Are there mortal victims?
