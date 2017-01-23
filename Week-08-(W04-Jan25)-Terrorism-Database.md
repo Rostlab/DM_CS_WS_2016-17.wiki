@@ -161,6 +161,14 @@ It's noticeable from this table that the classes "Taliban" and "Other" are the m
 ##### Figure 6 - Confusion matrix of the predicted group.
 [![ScreenShot](http://i.imgur.com/haQzPyK.png)](http://i.imgur.com/haQzPyK.png)
 
+# 3 - World bank dataset
+
+In order to add some demographic data to our dataset we found the demographic data concerning the number of people living in a country, the fuel consumption and also the national income, that is provided by World Bank.
+For the purpose of our work, we subselected the information between 1970 and 2015.
+Concerning this new features we have in mind we plan for the next week:
+- add this features to the nkill prediction regression model.
+- try some more exploratory analysis.
+
 # 3 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1IjsYMErD8Y69cW_of0e7M-JQgaChe7Z5S5RQw7QWSzU/edit?usp=sharing
