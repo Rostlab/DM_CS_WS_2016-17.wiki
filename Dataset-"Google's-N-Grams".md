@@ -66,6 +66,11 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Downlading and cleaning: Processes are killed -> Probably memory issue? 
   Solution: Only download a few sets that contain interesting words.
 
+[[Week 9 W4 18.01 24.04 Google's N Grams]] --Summary:
+* Work in progress: 
+* Categorization: 
+* Downlading and cleaning: New try with use of python csv reader instead of python pandas library
+
 
 ## Long Description
 
