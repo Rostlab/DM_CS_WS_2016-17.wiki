@@ -56,9 +56,10 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    
 
 [[Week 08  (W Jan) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-08-(Jan11)-World-Food-Facts)] -- Summary:   
-*    
-*    
-*    
+* Used precision, recall and f1-score to evaluate predictions
+* Visualized Chocolate attributes to find clusters for prediction quality
+* Created random forest for dark chocolate to specialize (instead of trying to predict all chocolate types at once)
+
 
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
