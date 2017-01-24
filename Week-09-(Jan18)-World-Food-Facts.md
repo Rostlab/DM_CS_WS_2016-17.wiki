@@ -5,3 +5,6 @@ We visualized clustering around attributes we can use for prediction for white c
 Next we built random forests for white chocolate and milk chocolate, which don't perform as well as our predictor for dark chocolate. We might remove the white chocolate predictor as we have very few samples of white chocolate.  [work in progress: assembling the three forests to create one predictor of chocolate & comparing that to our original chocolate predictor]
 
 # 1 - Weekly Work
+
+## 1.1 Visualization of attributes to find clusters for prediction
+
