@@ -20,12 +20,18 @@ We split our data into training, testing and validating. For i) we followed a 3-
 * Features: 82
 * Source Date: 1960 - 2015
 
-## 3 - Data Analysis
+## 3 - Prediction of emissions over the years
+According to our analysis of previous weeks linear regression seemed a good fit for this purpose. Last week however our approach gave bad results.
 
-## 5 - Next Week Goals
+## 4 - PLSR
+
+## 5 - Abhi
+
+
+## 6 - Next Week Goals
 * Combine models and finalize prediction model
 
-## 6 - Presentation Link
+## 7 - Presentation Link
 
 
 ## References
