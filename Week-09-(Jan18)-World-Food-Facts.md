@@ -47,7 +47,7 @@ Recall below 50% is unsatisfying. If we remove energy as a prediction attribute,
    
 ## 1.3.1 Random Forests for Juice and Non - Juice using whole dataset   
    
-First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium. The predictions was too good:   
+First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium. The predictions was too good with low precision:   
    
 * Number of Trees = 500      
 * Accuracy = 0.9857068   
@@ -65,7 +65,7 @@ The accuracy was really high so we tried to extract the data that categorized_ta
 * Recall = 0.8630137    
 * F1 score = 0.7304348   
    
-By splitting using dataset that contains only beverage in categorizes_tags and splitting the dataset into train, test and validation set, the accuracy decreased a bit but it increased the F1 score.   
+By splitting using dataset that contains only beverage in categorizes_tags and splitting the dataset into train, test and validation set, the accuracy decreased a bit but it increased the F1 score and Precision score.   
    
 ## 1.3.3 Naive Bayes for Juice and Non - Juice using data that contains "Beverage" in categories_tags   
    
