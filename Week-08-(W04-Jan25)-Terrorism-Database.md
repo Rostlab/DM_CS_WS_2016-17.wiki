@@ -87,6 +87,8 @@ In this previous plot it's noticeable two clusters of regions: one in which the 
 ##### Figure 7 - no tengo paciencia :(
 [![ScreenShot](http://i.imgur.com/Q3er8pv.png)](http://i.imgur.com/Q3er8pv.png)
 
+Figure 7 illustrates the same plot with the "oscillating cluster" removed and we can conclude that most of the regions maintain their accuracy values as we get more detailed on the possible terrorist group to predict (except for North America). However, it's important to notice that the accuracy metric may be misleading in this case. However, we couldn't find any other metric that we could use in multiclass classification (scikit-learn betrayed us :weary: :tired_face: :tired_face: :sob: :sob:).
+
 # 3 - World bank dataset
 
 In order to add some demographic data to our dataset we found the demographic data concerning the number of people living in a country, the fuel consumption and also the national income, that is provided by World Bank.
