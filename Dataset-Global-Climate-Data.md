@@ -59,9 +59,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Failure of our linear regression model
 
 * [[Week 09 (W54 Jan25) Global Climate Dataset]] -- Main findings:
-  * 
-  * 
-  * 
+  * Linear Regression with rolling window for predicting emissions - years
+  * PLSR for predicting the average temperature rise - emissions
+  * Auto-Regression for time series for predicting temperature - years
 
 
 ## Long Description
