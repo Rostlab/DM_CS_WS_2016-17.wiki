@@ -79,7 +79,7 @@ We also used the same attributes as we did with Random Forests and then we got t
 * Neg Pred Value : 0.99622   
 * Balanced Accuracy : 0.73231   
    
-By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. 
+By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. Using we used Naive Bayes we got so many warnings (50 warnings), because alot of NA values in dataset.  
 
 # 2 - Future Work
 * Combining the chocolate sub-type predictors into one chocolate predictor   
