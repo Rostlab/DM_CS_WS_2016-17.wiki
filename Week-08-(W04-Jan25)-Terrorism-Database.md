@@ -73,21 +73,23 @@ We then concluded that probably we do not have some features that would be impor
 
 # 2 - Terrorist group prediction
 
-The assumption behind the our solution for terrorist group prediction, as seen in the previous week, is that the most frequent terrorist groups (i.e. with higher number of incidents) in a region are the ones with higher probability of being responsible for a new attack in which the responsibility was not claimed by any group. With the assumption, we created a multi-class model for each region that could distinguish the responsibility of an attack between the 5 most frequent terrorist groups in that same region, plus an extra class "Other" that encapsulates all the remaining groups that operate in the region.
+The assumption behind the our solution for terrorist group prediction, as seen in the previous week, is that the most frequent terrorist groups (i.e. with higher number of incidents) in a region are the ones with higher probability of being responsible for a new attack in which the responsibility was not claimed by any group. With the assumption, we created a multi-class model for each region that could distinguish the responsibility of an attack between the 5 most frequent terrorist groups in that same region, and an extra group (which designated as "Other") that encapsulates all the remaining groups that operate in the region.
 
-However a question arose: can we adjust the number of terrorist groups that we can distinguish in each region, depending on the data we have?
+However a question arose: can we adjust the number of terrorist groups that we can distinguish in each region, depending on the data we have? Maybe regions with lower volumes of data enable us to only distinguish the attacks' responsibility between 1 specific group or "Other", while areas with higher volumes of data allows us to make more specific predictions regarding the group.
 
-In order to answer this question we calculated the accuracy for each regional-model by varying the number of terrorist groups distinguished by the model from 1 to 50. Figure 6 represents this plot.
+In order to answer this question we calculated the accuracy for each regional-model by varying the number of terrorist groups distinguished by the model from 1 to 50. Figure 6 illustrates this plot.
 
-##### Figure 6 - no tengo paciencia :(
+##### Figure 6 - 
 [![ScreenShot](http://i.imgur.com/0bpgjc0.png)](http://i.imgur.com/0bpgjc0.png)
 
-In this previous plot it's noticeable two clusters of regions: one in which the accuracy values don't change much over the number of terrorist groups and another one in which they oscillate as the number of terrorist groups increases. We can identify that this latter cluster encapsulates the regions "Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia". However, when comparing these results with the number of terrorist attacks in these regions (section 2.2 of the wiki from last week) we conclude that this oscillation seems to happen because of the low number of terrorist attacks in these regions (which will give accuracy values that depend very much on the split "training" - "validation" - "testing").
+In this previous plot it's noticeable two clusters of regions: one in which the accuracy values don't change much over the number of terrorist groups and another one in which they oscillate as the number of terrorist groups increases. We can identify that this latter cluster encapsulates the regions "Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia". When comparing these results with the number of terrorist attacks in these regions (section 2.2 of the wiki from last week) we conclude that this oscillation seems to happen because of the low number of terrorist attacks in these regions (which will give accuracy values that depend very much on the split "training" - "validation" - "testing").
 
 ##### Figure 7 - no tengo paciencia :(
 [![ScreenShot](http://i.imgur.com/Q3er8pv.png)](http://i.imgur.com/Q3er8pv.png)
 
-Figure 7 illustrates the same plot with the "oscillating cluster" removed and we can conclude that most of the regions maintain their accuracy values as we get more detailed on the possible terrorist group to predict (except for North America). However, it's important to notice that the accuracy metric may be misleading in this case. However, we couldn't find any other metric that we could use in multiclass classification (scikit-learn betrayed us :weary: :tired_face: :tired_face: :sob: :sob:).
+Figure 7 illustrates the same plot with the "oscillating cluster" removed and we can conclude there is a subtle decrease in the accuracy as we increase the number of groups (which is more accentuated in North America) until approx. 10 groups. From 10 groups on, the accuracy values seem to stabilize (except in North America). 
+
+The results obtained appear to be very good, as almost all of the regions in Figure 7 achieved an accuracy of at least 0.7, even when the number of groups is high.
 
 # 3 - World bank dataset
 
