@@ -45,3 +45,4 @@ P(sample_word successed by word) = # of times word successes sample / # of succe
 
 ### This week's presentation
 
+https://prezi.com/ye07eq5ljfhg/google039s-ngrams-dataset/
