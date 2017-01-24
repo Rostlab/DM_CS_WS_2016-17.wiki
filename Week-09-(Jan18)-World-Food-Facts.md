@@ -8,3 +8,4 @@ Next we built random forests for white chocolate and milk chocolate, which don't
 
 ## 1.1 Visualization of attributes to find clusters for prediction
 
+![all-foods](http://i.imgur.com/FWDkJzs.png)
