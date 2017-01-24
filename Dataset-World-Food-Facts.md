@@ -51,9 +51,9 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    Find beverages the highest contains sugar in beverages by visualizing it.   
    
 [[Week 06  (W51 Dec21) World Food Facts]] -- Summary:   
-*    
-*    
-*    
+* Investigated and categorized beverages
+* Built a random forest to predict chocolates
+    
 
 [[Week 08  (W Jan) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-08-(Jan11)-World-Food-Facts)] -- Summary:   
 * Used precision, recall and f1-score to evaluate predictions
