@@ -43,6 +43,6 @@ Recall below 50% is unsatisfying. If we remove energy as a prediction attribute,
 * precision:  0.628
 * f1_score:  0.560
 
-# 1.3 Combining the chocolate sub-type predictors into one chocolate predictor
+## 1.3 Combining the chocolate sub-type predictors into one chocolate predictor
 
 # 2 - Future Work
