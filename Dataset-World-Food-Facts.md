@@ -55,7 +55,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    
 *    
 
-[[Week 08  (W51 Dec21) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-08-(Jan11)-World-Food-Facts)] -- Summary:   
+[[Week 08  (W Jan) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-08-(Jan11)-World-Food-Facts)] -- Summary:   
 *    
 *    
 *    
