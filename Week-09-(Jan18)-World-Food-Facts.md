@@ -19,3 +19,12 @@ All attributes differ from the distribution of all foods. In salt and fat white 
 
 ![Milk-Chocolate](http://i.imgur.com/THRwXhA.png)
 Milk chocolate seems very similar to dark chocolate, except that there are fewer items with low sugar or carbohydrates. Also the cluster around fat is tighter.
+
+
+## 1.2 Random Forests for White Chocolate and Milk Chocolate
+
+First we created a random forest to predict white chocolate using energy, fat, sugar, salt, carbohydrates and proteins. The prediction quality was very poor:
+
+recall: 0.133333333333
+precision:  1.0
+f1_score:  0.235294117647
