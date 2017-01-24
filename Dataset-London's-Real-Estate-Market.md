@@ -45,7 +45,11 @@ London's Real Estate market is known famously for it's non-stop increasing price
 * [[Week 08 (W2 Jan11) London RE]] -- Main findings:
   * Over these weeks, we have developed some more vital descriptive features for our dataset and are now looking into developing predictive features using all of the available data attributes. 
 * [[Week 09 (W3 Jan18) London RE]] -- Main findings:
-
+  * Created estimation of flat areas.
+  * Starting doing price predictions using regression techniques.
+  * Mined additional data for use as test data.
+* [[Week 10 (W4 Jan25) London RE]] -- Main  findings:
+  * Tried last week's price predictions but on sale prices.
 
 
 ## Long Description
