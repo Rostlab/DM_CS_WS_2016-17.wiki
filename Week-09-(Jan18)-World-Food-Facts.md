@@ -25,6 +25,6 @@ Milk chocolate seems very similar to dark chocolate, except that there are fewer
 
 First we created a random forest to predict white chocolate using energy, fat, sugar, salt, carbohydrates and proteins. The prediction quality was very poor:
 
-recall: 0.133333333333
-precision:  1.0
-f1_score:  0.235294117647
+* recall: 0.133333333333
+* precision:  1.0
+* f1_score:  0.235294117647
