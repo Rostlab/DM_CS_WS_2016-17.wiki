@@ -91,3 +91,9 @@ Through following this approach we believe that we can determine what makes an o
 ## Update for the UK Police:
 
 As mentioned in the previous wiki entry, last week we have collected all our findings of the descriptive statistics part of the lab in one centralized pdf document (link). We thought it would be a good idea to share these findings with the UK police and therefore we have sent them this document. Furthermore, we have informed them in the mail about our prediction goals and that we will send them a document in 2 weeks with our findings with respect to those prediction goals for their information. We will post their reply on the wiki as soon as we receive one.
+
+## Preparing the data for stop and search predictions
+
+Our third prediction goal is to determimne what is the probability that a person (of a specific gender, in a specific age range, and with a specific ethniticity) will be stopped and searched in an area (on a specific weekday). An example of such a prediction would be the probability that a 27 years old asian male would be stopped in the MSOA "E02002139". 
+
+For this prediction we have created a new table which contains stop and search data and demographic data pro MSOA. The initial stop and search table did not have information about the MSOA where the stop and searches have been made. Therefore, we computed the MSOA of each stop and search by using the given geolocations. 
