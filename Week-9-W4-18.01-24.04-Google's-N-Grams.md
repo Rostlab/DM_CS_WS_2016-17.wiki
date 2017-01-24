@@ -18,3 +18,5 @@ During last week's presentation it has become apparent that the downloading issu
 
 ### This week's presentation
 
+https://prezi.com/aq29w01_tgfh/edit/#1_24309637
+
