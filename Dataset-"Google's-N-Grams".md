@@ -67,7 +67,7 @@ https://github.com/brosequartz/GoogleNGramDataset
   Solution: Only download a few sets that contain interesting words.
 
 [[Week 9 W4 18.01 24.04 Google's N Grams]] --Summary:
-* Word prediction: 
+* Word prediction: Work in progress
 * Categorization: prediction of play given several lines
 * Downlading and cleaning: New try with use of python csv reader instead of python pandas library
 
