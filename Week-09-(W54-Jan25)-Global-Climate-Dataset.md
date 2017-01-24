@@ -89,7 +89,7 @@ year 2015 - predicted=24.459462, expected=25.413250
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
 
-According to This Model the Predicted Average Temperature For India for 2016 is **24.4571305104 ** Degree Celcius. 
+According to This Model the Predicted Average Temperature For India for 2016 is **24.4571305104**  Degree Celcius. 
 
 ## 6 - Overview
 
