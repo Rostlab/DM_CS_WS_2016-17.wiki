@@ -4,7 +4,7 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Predicting Number of Crimes](#predicting-crimes)
+1. [Predicting Number of Crimes](#predicting-number-of-crimes)
 2. [Outlier detection](#outlier-detection)
 3. [Update for the UK Police](#update-police)
 4. [Preparing the data for stop and search predictions](#prepare-stopandsearch)
