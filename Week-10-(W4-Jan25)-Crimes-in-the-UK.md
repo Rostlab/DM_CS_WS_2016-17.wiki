@@ -4,7 +4,10 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. ...
+1. [Predicting Number of Crimes](#predicting-crimes)
+2. [Outlier detection](#outlier-detection)
+3. [Update for the UK Police](#update-police)
+4. [Preparing the data for stop and search predictions](#prepare-stopandsearch)
 
 ***
 ## Predicting Number of Crimes
@@ -17,9 +20,9 @@ Our general RapidMiner-process looks as following:
 
 * Retrieve data: We have worked both with the MSOAs (~7200 tuples) and LSOAs (~35,000 tuples), thereby, the data were retrieved from CSV files.
 * Select Attributes: three types of attributes were used:
-    - The attribute that should be predicted: number_crimes or number_robbery or number_bulgary ...
-    - Demographic data: 150 attributes in case of MSOA and 100 attributes in case of LSOA, which are selected by a [feature selection algorithm](Week-09-%28W2-Jan18%29-Crimes-in-the-UK#feature-selection).
-    - Number of points of interst: the total number as well as for 36 categories
+  - The attribute that should be predicted: number_crimes or number_robbery or number_bulgary ...
+  - Demographic data: 150 attributes in case of MSOA and 100 attributes in case of LSOA, which are selected by a [feature selection algorithm](Week-09-%28W2-Jan18%29-Crimes-in-the-UK#feature-selection).
+  - Number of points of interst: the total number as well as for 36 categories
 * Set Role: Here, we set the attribute that should be predicted and "msoa_code"/"lsoa_code" as ID.
 * Split Data: We have split the data in a training set (70%) and a test set (30%).
 * Cross Validation: See below.
@@ -96,4 +99,9 @@ As mentioned in the previous wiki entry, last week we have collected all our fin
 
 Our third prediction goal is to determimne what is the probability that a person (of a specific gender, in a specific age range, and with a specific ethniticity) will be stopped and searched in an area (on a specific weekday). An example of such a prediction would be the probability that a 27 years old asian male would be stopped in the MSOA "E02002139". 
 
-For this prediction we have created a new table which contains stop and search data and demographic data pro MSOA. The initial stop and search table did not have information about the MSOA where the stop and searches have been made. Therefore, we computed the MSOA of each stop and search by using the given geolocations. 
+For this prediction, we have created a new table which contains stop and search data and demographic data pro MSOA. The initial stop and search table did not have information about the MSOA where the stop and searches have been made. Therefore, we computed the MSOA of each stop and search by using the given geolocations. 
+
+## Last steps
+
+* Finish the stop and search prediction table.
+* Run the prediction algorithms on the dataset.
