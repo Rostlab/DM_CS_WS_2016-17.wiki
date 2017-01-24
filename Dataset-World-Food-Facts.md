@@ -55,6 +55,11 @@ The Open Food facts is a database for food products and is for everyone to use a
 *    
 *    
 
+[[Week 08  (W51 Dec21) World Food Facts]] -- Summary:   
+*    
+*    
+*    
+
 ## Long Description
    It contains 105060 products and hence there are lots of areas to apply for Data Mining.
 
