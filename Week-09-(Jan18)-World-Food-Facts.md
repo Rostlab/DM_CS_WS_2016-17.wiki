@@ -8,7 +8,13 @@ Next we built random forests for white chocolate and milk chocolate, which don't
 
 ## 1.1 Visualization of attributes to find clusters for prediction
 
+
 ![all-foods](http://i.imgur.com/FWDkJzs.png)
+First we created this visualization of all foods as a reference value, since clusters are only useful for prediction if they're unique to the item we want to predict.
+
 ![Dark-Chocolate](http://i.imgur.com/fxXbbXP.png)
+We already visualized dark chocolate last week, but used several different graphs and fewer attributes. Now we have all of them in one graph. We can see clearly that especially salt and proteins in dark chocolate differ greatly from the distribution of all foods.
+
 ![White-Chocolate](http://i.imgur.com/zLnOhni.png)
+
 ![Milk-Chocolate](http://i.imgur.com/THRwXhA.png)
