@@ -2,8 +2,11 @@
 
 ## 1- Summary
 
-This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. ii) use of auto-regression model for time series to predict temperature over the years. iii) employs PLSR to predict average temperature rise according to emissions rate. 
-We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models into one to form more accurate conclusions.
+This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: 
+i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. 
+ii) Employs PLSR to predict average temperature rise according to emissions rate. 
+iii) Use of auto-regression model for time series to predict temperature over the years. 
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -31,13 +34,17 @@ We employed PLSR to predict the average temperature rise based on the distinct a
 ![](https://scontent.xx.fbcdn.net/v/t35.0-12/16196748_1209679902421086_1412061947_o.jpg?oh=64f0c73fe2b6d79e4507dd3e2370f152&oe=5889B9D8)
 
 ## 5 - Prediction of country temperatures over the years
-In order to predict the temperature of a country based on recent trend of temperature rise over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255.
+Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. For example,  
 
+## 6 - Overview
 
-## 6 - Next Week Goals
-* Combine models and finalize prediction model
+Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates.
 
-## 7 - Presentation Link
+## 7 - Next Week Goals
+* Divide into best and worst case scenario
+* Combine models and finalize prediction models
+
+## 8 - Presentation Link
 
 
 ## References
