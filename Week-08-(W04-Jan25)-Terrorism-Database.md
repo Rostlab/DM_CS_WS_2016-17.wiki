@@ -1,10 +1,11 @@
 # Summary & Index:
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
-- ...
+- We were able to improve the prediction of number of kills, however we are still far from gaving a good model.
 - The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
+- We discover a dataset for demographic data that can help us in the prediction tasks.
 
-# Wiki status: on progress
+# Wiki status: concluded, waiting for feedback
 
 # Weekly work 
 
