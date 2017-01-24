@@ -25,6 +25,24 @@ Milk chocolate seems very similar to dark chocolate, except that there are fewer
 
 First we created a random forest to predict white chocolate using energy, fat, sugar, salt, carbohydrates and proteins. The prediction quality was very poor:
 
-* recall: 0.133333333333
+* recall: 0.133
 * precision:  1.0
-* f1_score:  0.235294117647
+* f1_score:  0.235
+
+We tried different combinations of attributes and adding new attributes like the nutrition score. We also tried using a larger forest (500 trees instead of 100). Sadly, all of these made the prediction quality even worse. We also looked into using non-number attributes like the packaging, but the high amount of N/A values reduced the sample size too much. This is especially a problem for white chocolate, as we only have 76 samples of white chocolate in our database. Due to this low number we are considering to just drop white chocolate prediction altogether.
+
+Next we created a random forest to predict milk chocolate. After some optimization we found that we got the best f1-score using sugar, salt, fat, energy and proteins (no carbohydrates) and 500 instead of 100 trees for prediction. Using these parameters we achieved the following results:
+
+* recall: 0.487
+* precision:  0.661
+* f1_score:  0.561
+
+Recall below 50% is unsatisfying. If we remove energy as a prediction attribute, we can boost recall in exchange for precision with a marginally lower f1-score:
+
+* recall: 0.504
+* precision:  0.628
+* f1_score:  0.560
+
+# 1.3 Combining the chocolate sub-type predictors into one chocolate predictor
+
+# 2 - Future Work
