@@ -3,6 +3,13 @@
 ## Local distribution of sale vs. rent properties
 After we downloaded the latest 10k listings for sale properties we wanted to find out if they are distributed the same way across London. So we looked at the top 10 districts which hat the most properties listed and found out the following top 10 postcodes.
 
+## Prediction of area measurements using a regression predictor
+Having gained extremely inaccurate results from the classifier employed last week, this time we tried a regression model. The results were better, but not by too much of a margin.
+
+# Details of work done
+
+## Local distribution of sale vs rent properties
+
 |sale|rent|
 |---|---|
 |SW8|NW8|
