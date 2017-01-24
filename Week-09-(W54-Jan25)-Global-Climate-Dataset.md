@@ -3,7 +3,7 @@
 ## 1- Summary
 
 This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. ii) use of auto-regression model for time series to predict temperature over the years. iii) employs PLSR to predict average temperature rise according to emissions rate. 
-We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for PLSR a 10-fold validation. The results are pretty satisfying achieving small least square error. What we need to do further is combine our 3 distinct models into one to form more accurate conclusions.
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models into one to form more accurate conclusions.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -22,7 +22,7 @@ We split our data into training, testing and validating. For i) we followed a 3-
 
 ## 3 - Prediction of emissions over the years
 
-According to our analysis of previous weeks linear regression seemed a good fit for the purpose of modeling emissions over the years for most cases. Last week however our approach gave bad results. This is because we trained for a wide number of years and tried to predict a pretty big range also. More specifically, we split our data and we trained from 1960 to 2006 and tried to predict 2007-2016 with linear regression. As a result we had a huge mean least square error, because we did not take into account the concept drift. This week we implemented linear regression with a rolling window of 3 years. We also tried with 5 years, but 3 provided more accurate results. We also applied a 3-fold validation and tried to predict our test data point for year 2016. The accuracy for 2016 prediction of CO2 emissions in Brazil was really good. We achieved a 0.04% relative error and and least square error of 67182. 
+According to our analysis of previous weeks linear regression seemed a good fit for the purpose of modeling emissions over the years for most cases. Last week however our approach gave bad results. This is because we trained for a wide number of years and tried to predict a pretty big range also. More specifically, we split our data and we trained from 1960 to 2006 and tried to predict 2007-2016 with linear regression. As a result we had a huge mean least square error, because we did not take into account the concept drift. This week we implemented linear regression with a rolling window of 3 years. We also tried with 5 years, but 3 provided more accurate results. We also applied a 3-fold validation and tried to predict our test data point for year 2016. The accuracy for 2016 prediction of CO2 emissions in Brazil was really good. We achieved a 0.04% relative error and and mean square error of 67182. 
 
 ## 4 - Prediction of average temperature rise based on emissions
 
@@ -30,7 +30,8 @@ We employed PLSR to predict the average temperature rise based on the distinct a
 
 ![](https://scontent.xx.fbcdn.net/v/t35.0-12/16196748_1209679902421086_1412061947_o.jpg?oh=64f0c73fe2b6d79e4507dd3e2370f152&oe=5889B9D8)
 
-## 5 - Abhi
+## 5 - Prediction of country temperatures over the years
+In order to predict the temperature of a country based on recent trend of temperature rise over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255.
 
 
 ## 6 - Next Week Goals
