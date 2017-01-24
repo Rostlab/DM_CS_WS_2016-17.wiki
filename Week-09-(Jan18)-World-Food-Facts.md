@@ -1,8 +1,10 @@
 # 0 - Summary  
 
-We visualized clustering around attributes we can use for prediction for white chocolate, milk chocolate and all foods and updated the visualization for dark chocolate to be more concise and include more attributes. We looked into using more attributes for prediction, including attributes that aren't numbers, but the high amount of N/A values made this futile.
+We visualized clustering around attributes we can use for prediction for white chocolate, milk chocolate and all foods and updated the visualization for dark chocolate to be more concise and include more attributes. We looked into using more attributes for prediction, including attributes that aren't numbers, but the high amount of N/A values made this futile. And we also tried to visualized clustering with attributes that we used for predicting Juices and Non - Juices Beverage.
 
-Next we built random forests for white chocolate and milk chocolate, which don't perform as well as our predictor for dark chocolate. We might remove the white chocolate predictor as we have very few samples of white chocolate.
+Next we built random forests for white chocolate and milk chocolate, which don't perform as well as our predictor for dark chocolate. We might remove the white chocolate predictor as we have very few samples of white chocolate.   
+   
+Then we used 2 methods (Naive Bayes and Random Forests) to built the model for predicting Juice and Non - Juice Beverage and see which method is better for this dataset.
 
 # 1 - Weekly Work
 
@@ -41,7 +43,44 @@ Recall below 50% is unsatisfying. If we remove energy as a prediction attribute,
 
 * recall: 0.504
 * precision:  0.628
-* f1_score:  0.560
+* f1_score:  0.560   
+   
+## 1.3.1 Random Forests for Juice and Non - Juice using whole dataset   
+   
+First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium. The predictions was too good:   
+   
+* Number of Trees = 500      
+* Accuracy = 0.9857068   
+* Precision = 0.5886076   
+* Recall = 0.8500914   
+* F1 score = 0.6955871   
+   
+## 1.3.2 Random Forests for Juice and Non - Juice using data that contains "Beverage" in categories_tags   
+   
+The accuracy was really high so we tried to extract the data that categorized_tags contain beverage and split the data into train, test and validation with ratio 70%, 15%, 15% of the dataset with the same attributes. Then, we got this value:   
+   
+* Number of Trees = 500   
+* Accuracy = 0.9663427   
+* Precision = 0.6331658   
+* Recall = 0.8630137    
+* F1 score = 0.7304348   
+   
+By splitting using dataset that contains only beverage in categorizes_tags and splitting the dataset into train, test and validation set, the accuracy decreased a bit but it increased the F1 score.   
+   
+## 1.3.3 Naive Bayes for Juice and Non - Juice using data that contains "Beverage" in categories_tags   
+   
+We also used the same attributes as we did with Random Forests and then we got these values:   
+   
+* Accuracy =  0.5232   
+* Mcnemar's Test P-Value : <2e-16   
+* Sensitivity : 0.97506   
+* Specificity : 0.48956   
+* Pos Pred Value : 0.12453   
+* Neg Pred Value : 0.99622   
+* Balanced Accuracy : 0.73231   
+   
+By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. 
 
 # 2 - Future Work
-* Combining the chocolate sub-type predictors into one chocolate predictor
+* Combining the chocolate sub-type predictors into one chocolate predictor   
+* Making a simple GUI
