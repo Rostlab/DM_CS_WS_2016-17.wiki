@@ -80,12 +80,12 @@ However a question arose: can we adjust the number of terrorist groups that we c
 
 In order to answer this question we calculated the accuracy for each regional-model by varying the number of terrorist groups distinguished by the model from 1 to 50. Figure 6 illustrates this plot.
 
-##### Figure 6 - 
+##### Figure 6 - Plot of the model accuracy across different regions and varying the number of the terrorist groups to distinguish from.
 [![ScreenShot](http://i.imgur.com/0bpgjc0.png)](http://i.imgur.com/0bpgjc0.png)
 
 In this previous plot it's noticeable two clusters of regions: one in which the accuracy values don't change much over the number of terrorist groups and another one in which they oscillate as the number of terrorist groups increases. We can identify that this latter cluster encapsulates the regions "Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia". When comparing these results with the number of terrorist attacks in these regions (section 2.2 of the wiki from last week) we conclude that this oscillation seems to happen because of the low number of terrorist attacks in these regions (which will give accuracy values that depend very much on the split "training" - "validation" - "testing").
 
-##### Figure 7 - no tengo paciencia :(
+##### Figure 7 - Plot of the model accuracy across different regions (the ones from Figure 6 except "Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia") and varying the number of the terrorist groups to distinguish from.
 [![ScreenShot](http://i.imgur.com/Q3er8pv.png)](http://i.imgur.com/Q3er8pv.png)
 
 Figure 7 illustrates the same plot with the "oscillating cluster" removed and we can conclude there is a subtle decrease in the accuracy as we increase the number of groups (which is more accentuated in North America) until approx. 10 groups. From 10 groups on, the accuracy values seem to stabilize (except in North America). 
