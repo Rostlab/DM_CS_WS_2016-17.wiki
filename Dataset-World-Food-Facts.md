@@ -60,7 +60,7 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Visualized Chocolate attributes to find clusters for prediction quality
 * Created random forest for dark chocolate to specialize (instead of trying to predict all chocolate types at once)
 
-[[Week 09  (W Jan18) World Food Facts]https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(Jan18)-World-Food-Facts]
+[[Week 09  (W Jan18) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(Jan18)-World-Food-Facts)] -- Summary:
 * Visualized attributes/clusters of dark/white/milk chocolate and all foods in a more concise manner (all attributes on one graph)
 * Built random forests for white chocolate and milk chocolate
 * 
