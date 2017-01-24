@@ -40,6 +40,9 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
 * [[Week-09-(W2-Jan18)-Crimes-in-the-UK]]
  * We have computed the points of interest, stop and searches and crimes in LSOAs and MSOAs as preparation for the coming predictive tasks.
  * We selected 150 demographic features from a list of over 130,000 using "scikit learn".
+* [[Week-10-(W4-Jan25)-Crimes-in-the-UK]]
+ * 
+ * 
  
 ## Prediction Goals
 
