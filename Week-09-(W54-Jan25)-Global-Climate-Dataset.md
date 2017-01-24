@@ -21,9 +21,12 @@ We split our data into training, testing and validating. For i) we followed a 3-
 * Source Date: 1960 - 2015
 
 ## 3 - Prediction of emissions over the years
-According to our analysis of previous weeks linear regression seemed a good fit for this purpose. Last week however our approach gave bad results.
+
+According to our analysis of previous weeks linear regression seemed a good fit for the purpose of modeling emissions over the years for most cases. Last week however our approach gave bad results. This is because we trained for a wide number of years and tried to predict a pretty big range also. More specifically, we split our data and we trained from 1960 to 2006 and tried to predict 2007-2016 with linear regression. As a result we had a huge mean least square error, because we did not take into account the concept drift. This week we implemented linear regression with a rolling window of 3 years. We also tried with 5 years, but 3 provided more accurate results. We also applied a 3-fold validation and tried to predict our test data point for year 2016. The accuracy for 2016 prediction of CO2 emissions in Brazil was really good. We achieved a 0.04% relative error and and least square error of 67182. 
 
 ## 4 - PLSR
+
+![](https://scontent.xx.fbcdn.net/v/t35.0-12/16196748_1209679902421086_1412061947_o.jpg?oh=64f0c73fe2b6d79e4507dd3e2370f152&oe=5889B9D8)
 
 ## 5 - Abhi
 
