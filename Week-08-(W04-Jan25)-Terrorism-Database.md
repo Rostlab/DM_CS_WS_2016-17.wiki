@@ -2,6 +2,7 @@
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
 - ...
+- The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
 
 # Wiki status: on progress
 
