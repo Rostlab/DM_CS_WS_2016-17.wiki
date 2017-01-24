@@ -109,7 +109,7 @@ During this prediction task we used the following features:
 
 The categorical features were encoded using One-hot enconding (meaning they were transformed in the boolean variables).
 
-In order to solve this prediction problem, we divided the dataset according to the geographic region of the attack (12 in total) and modeled the problem as a multi-classification problem by building a different model for each regional sub-dataset and considering 5 different classes as the 4 terrorist groups with more incidents in each region, plus one class that includes all the other groups in each region ("Other").
+In order to solve this prediction problem, we divided the dataset according to the geographic region of the attack (12 in total) and modeled the problem as a multi-classification problem by building a different model for each regional sub-dataset and considering 5 different classes as the 5 terrorist groups with more incidents in each region, plus one class that includes all the other groups in each region ("Other").
 
 We then trained a Random Forest model (using a One-vs-All Multiclass Classifier) for each geographical region (using the Training (60%), Validation (20%), Test (20%) methodology).
 
