@@ -36,6 +36,61 @@ We employed PLSR to predict the average temperature rise based on the distinct a
 ## 5 - Prediction of country temperatures over the years
 Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. For example,  
 
+We Attempted to Predict Average Temperature of India. We Cleaned and structured the  Avg Temperature Data for India till 2015 and we Tried to Predict Temperature for 2016 using Autoregression Models for Time Series Forecasting.
+
+**Autoregression** is a time series model that uses observations from previous time steps as input to a regression equation to predict the value at the next time step.
+
+It is a very simple idea that can result in accurate forecasts on a range of time series problems.
+
+A regression model, such as linear regression, models an output value based on a linear combination of input values.
+
+For example:
+
+yhat = b0 + b1*X1
+Where yhat is the prediction, b0 and b1 are coefficients found by optimizing the model on training data, and X is an input value.
+
+This technique can be used on time series where input variables are taken as observations at previous time steps, called lag variables.
+
+For example, we can predict the value for the next time step (t+1) given the observations at the last two time steps (t-1 and t-2). As a regression model, this would look as follows:
+
+X(t+1) = b0 + b1*X(t-1) + b1*X(t-2)
+
+X(t+1) = b0 + b1*X(t-1) + b1*X(t-2)
+Because the regression model uses data from the same input variable at previous time steps, it is referred to as an autoregression (regression of self).
+
+**A line Plot of Dataset with example of Data** :
+
+![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.23.28%20PM.png)
+
+
+**To check  if there is an autocorrelation in our time series dataset** :
+
+Temperature data (t) on the x-axis against the temperature on the previous year (t-1) on the y-axis. 
+
+![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.35.57%20PM.png)
+
+We can see a large ball of observations along a diagonal line of the plot. It clearly shows a relationship or some correlation.
+
+
+Next , We Divided Our Data in Test Data and Training Data , Test Data Contains last 7 years from 2009 to 2015 and Training Data contains other data.
+
+**Autoregrresion  model giving Mean Squared error** = 0.255
+
+year 2009 - predicted=24.518983, expected=24.649917 ;
+year 2010 - predicted=24.544206, expected=24.406000 ;
+year 2011 - predicted=24.481110, expected=25.146667 ;
+year 2012 - predicted=24.440508, expected=25.050833 ;
+year 2013 - predicted=24.466677, expected=24.415583 ;
+year 2014 - predicted=24.506925, expected=24.640833 ;
+year 2015 - predicted=24.459462, expected=25.413250
+
+
+**and Graph Looks like** : 
+
+![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
+
+According to This Model the Predicted Average Temperature For India for 2016 is **24.4571305104 ** Degree Celcius. 
+
 ## 6 - Overview
 
 Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not totally have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests, in compare to previous week when we did not use it. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates. Finally, compare the latter prediction with the prediction of the model of predicting temperature over the years.
