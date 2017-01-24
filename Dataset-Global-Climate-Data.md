@@ -58,6 +58,11 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * PLSR
   * Failure of our linear regression model
 
+* [[Week 09 (W54 Jan25) Global Climate Dataset]] -- Main findings:
+  * 
+  * 
+  * 
+
 
 ## Long Description
 
