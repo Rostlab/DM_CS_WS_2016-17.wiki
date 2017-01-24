@@ -1,5 +1,8 @@
 # Week 09 (W54 Jan25) Global Climate Dataset
 
+This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. ii) use of auto-regression model for time series to predict temperature over the years. iii) employs PLSR to predict average temperature rise according to emissions rate. 
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for PLSR a 10-fold validation. The results are pretty satisfying achieving small least square error. What we need to do further is combine our 3 distinct models into one to form more accurate conclusions.
+
 ## 1- Summary
 
 ## 2 - Dataset Stats
@@ -20,7 +23,7 @@
 ## 3 - Data Analysis
 
 ## 5 - Next Week Goals
-* 
+* Combine models and finalize prediction model
 
 ## 6 - Presentation Link
 
