@@ -76,3 +76,6 @@ To improve the ability of our forest to identify chocolate we might need to spec
 
 * Play around with our machine learning code: Try to specialize more (e.g. predict dark chocolate instead of chocolate), try to predict different attributes, etc.
 * Use a training, validation and test set instead of only training and test
+
+
+[Presentation](https://docs.google.com/presentation/d/1KhgtiqCv2MvofDQPvUf9rzCeOGiKHF_pECNRMLZ8YZQ/edit#slide=id.p)
