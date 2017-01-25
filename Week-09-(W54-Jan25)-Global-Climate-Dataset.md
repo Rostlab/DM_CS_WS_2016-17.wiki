@@ -79,22 +79,22 @@ year 2014 - predicted=24.506925, expected=24.640833 ;
 year 2015 - predicted=24.459462, expected=25.413250
 
 
-**and Graph Looks like** : 
+**and Graph Looks like**: 
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
 
-According to this model the predicted average temperature for India in 2016 is **24.4571305104** degrees Celsius. 
+According to this model the predicted average temperature for India in 2016 is **24.457** degrees Celsius. 
 
 ## 6 - Overview
 
-Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not totally have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests, in compare to previous week when we did not use it. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates. Finally, compare the latter prediction with the prediction of the model of predicting temperature over the years.
+Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not totally have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests, in compare to previous week when we did not use it. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates. Finally, compare the latter prediction with the prediction of the model of predicting temperature over the years. In addition to this, our final model will show the biggest contributors-countries to a specific country's temperature rise (based on their emissions and distance to the country).
 
 ## 7 - Next Week Goals
 * Divide into best and worst case scenario
 * Combine models and finalize prediction models
 
 ## 8 - Presentation Link
-
+[https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0](https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0)
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
