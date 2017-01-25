@@ -32,3 +32,14 @@ We are looking into the data for more factors to take into account for the regre
 We noticed that different postcodes can result in different pricing.  We have added the postcodes with a simple average value into the regression analysis.  This was done by taking the average price for each postcode and adding a variable for each listing for that numeric value.
 
 As we ran the regression analysis (similar to last week) with the newly added postcode values, we have been able to achieve a closer prediction.  For instance our mean square error decreased to 220915.760996 (meaning an average of 470 pounds off from the price).  In addition we also decided to check the percent error of each prediction compared to the actual listing.  This was found to range from 0.01% off to 95% off with an average of 23% off.  Being a third off on predictions is still slightly high.
+
+### Other types of regression
+We are looking into other types of regression such as the Gaussian Process.  Because running the Gaussian Process regression fit ended up taking a much larger amount of memory than expected, we had to reduce the training set size.  
+
+## Regression on the sale price
+Since we did some mining on sale prices last week.  We also decided to do some analysis on the prediction of sale prices.  Note that the data set for this is significally smaller (10,000 entries).  Since the sale prices were all mined at the same time, we split this 80/20 into training and test data.
+
+The results of this Gaussian Process regression was:
+MPE 4.43633580842e+12
+RMPE 2106261.09692
+Average percent difference: 0.39027652479
