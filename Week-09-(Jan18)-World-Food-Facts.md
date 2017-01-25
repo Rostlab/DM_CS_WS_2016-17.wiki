@@ -83,7 +83,7 @@ By looking at the accuracy result that only got a little bit more than 50%, it s
 
 ## 1.3.4 Random Forests for Plant-based products
 
-We derived a dataset,  based on Plant-based products having energy, fat, sugar, salt, carbohydrates and proteins values, from the actual dataset. We created a training, validation and test dataset out of it based on 60-20-20 division method. Then trained our forest model on it and got:
+We derived a dataset,  based on Plant-based products( 23443 in total which exists in the database which are marked) having energy, fat, sugar, salt, carbohydrates and proteins values, from the actual dataset. We created a training, validation and test dataset out of it based on 60-20-20 division method. Then trained our forest model on it and got:
 
 * recall: 0.794009027493
 * precision:  0.862683905484
@@ -100,6 +100,14 @@ We then took a dataset out of the original dataset where categories had missing 
 
 * Sample:  2315 (which had energy, fat, sugar, salt, carbohydrates and proteins as non NaN values)
 * Predicted: 494 rows as plant-based foods.
+
+We repeated this with other categories such as Fruits ( 7128 in total which exists in the database which is marked) and with our test dataset we got:
+
+* recall: 0.656603773585
+* precision:  0.752161383285
+* f1_score:  0.701141705843
+
+Here we can observe the accuracy got decreased with the decreasing number of already labelled items.
   
    
 # 2 - Future Work
