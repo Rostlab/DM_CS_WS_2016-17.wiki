@@ -6,7 +6,7 @@
 i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. 
 ii) Employs PLSR to predict average temperature rise according to emissions rate. 
 iii) Use of auto-regression model for time series to predict temperature over the years. 
-We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.</p>
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -95,7 +95,7 @@ Our models gave satisfactory results. However, several assumptions were made abo
 
 ## 8 - Presentation Link
 [https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0](https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0)
-
+</p>
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
 of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric 
