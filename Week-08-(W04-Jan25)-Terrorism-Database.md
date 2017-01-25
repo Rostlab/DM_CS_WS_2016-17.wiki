@@ -1,7 +1,7 @@
 # Summary & Index:
 In this week we continued the predictive phase of our work. The main conclusions achieved are:
 
-- We were able to improve the prediction of number of kills, however we are still far from gaving a good model.
+- We were able to improve the prediction of number of kills, however we are still far from getting a good model.
 - The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
 - We discover a dataset for demographic data that can help us in the prediction tasks.
 
@@ -18,7 +18,7 @@ In the last week we concluded that it would be better if we develop two models f
 
 We continue with this prediction task, focusing on the second part: predicting the number of victims.
 For this subtask we are only considering the attacks with victims in the range [1;32[.
-In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyse the frequencies distribution within this set (Fig. 2).
+In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyze the frequencies distribution within this set (Fig. 2).
 
 ##### Figure 2 - Frequencies of the number of kills in the range [1;32[
 [![ScreenShot](http://i.imgur.com/XIw1U0Z.png)](http://i.imgur.com/XIw1U0Z.png)
@@ -70,7 +70,7 @@ As we can see in the Figure 6, the achieved results overcome the ones we had in 
 | Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |
 | Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |
 
-We concluded that the first approach (1.1 - bucket) allowed us to slighty improve the results from the last week. However in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
+We concluded that the first approach (1.1 - bucket) allowed us to slightly improve the results from the last week. However in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
 We then concluded that probably we do not have some features that would be important for this prediction task.
 
 # 2 - Terrorist group prediction
