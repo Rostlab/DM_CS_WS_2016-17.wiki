@@ -85,21 +85,21 @@ By looking at the accuracy result that only got a little bit more than 50%, it s
 
 We derived a dataset,  based on Plant-based products having energy, fat, sugar, salt, carbohydrates and proteins values, from the actual dataset. We created a training, validation and test dataset out of it based on 60-20-20 division method. Then trained our forest model on it and got:
 
-*recall: 0.794009027493
-*precision:  0.862683905484
-*f1_score:  0.826923076923
+* recall: 0.794009027493
+* precision:  0.862683905484
+* f1_score:  0.826923076923
 
 We tried different combinations of attributes and adding new attributes like the nutrition score, fibres and few others. With additional attributes, our prediction was even worse. We also looked into using non-number attributes like the packaging, but the high number of N/A values reduced the sample size to too small.
 
 Then we tested our trained model with test dataset and got these results: 
-*recall: 0.790532048597
-*precision:  0.856170598911
-*f1_score:  0.822043127859
+* recall: 0.790532048597
+* precision:  0.856170598911
+* f1_score:  0.822043127859
 
 We then took a dataset out of the original dataset where categories had missing values and tried to label them with the help of our model and the results were: 
 
-Sample:  2315
-Predicted: 494 rows as plant-based foods.
+* Sample:  2315
+* Predicted: 494 rows as plant-based foods.
   
    
 # 2 - Future Work
