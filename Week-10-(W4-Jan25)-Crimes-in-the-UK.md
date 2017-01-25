@@ -80,7 +80,7 @@ Since we are not sure whether we have a clean dataset that represents the popula
 
 Please note that this image is used here only to visually explain the OneClassSVM. It doesn't represent our own dataset. Here is the source of the image (http://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html#sklearn.svm.OneClassSVM) 
 
-OnseClassSVM detected around 600 MSOAs as abnormal. We were confronted with the question “in welcher Hinsicht” are those 673 MSAOs abnormal. Unfortunataly the library didn’t have methods for answering this question. Therefore we planed to follow the following approach:
+OnseClassSVM detected around 600 MSOAs as abnormal. We were confronted with the question: In which respect are those 673 MSAOs abnormal. Unfortunataly the library didn’t have methods for answering this question. Therefore we planed to follow the following approach:
 
 1. Cluster in MSOAs (including the detected outlierts) based only on the demographic structure, without crime data.
 → Gain knowledge about demographicaly similar MSOA to the outliers. This shall serve as a basis for comparison in a later step.
