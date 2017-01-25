@@ -6,7 +6,7 @@
 i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. 
 ii) Employs PLSR to predict average temperature rise according to emissions rate. 
 iii) Use of auto-regression model for time series to predict temperature over the years. 
-We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.</p>
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
@@ -24,18 +24,19 @@ We split our data into training, testing and validating. For i) we followed a 3-
 * Source Date: 1960 - 2015
 
 ## 3 - Prediction of emissions over the years
-
-According to our analysis of previous weeks linear regression seemed a good fit for the purpose of modeling emissions over the years for most cases. Last week however our approach gave bad results. This is because we trained for a wide number of years and tried to predict a pretty big range also. More specifically, we split our data and we trained from 1960 to 2006 and tried to predict 2007-2016 with linear regression. As a result we had a huge mean least square error, because we did not take into account the concept drift. This week we implemented linear regression (scikit-learn Python library) with a rolling window of 3 years. We also tried a 5 years window, but 3 years provided more accurate results. We applied a 3-fold validation and tried to predict our test data point for year 2016. The accuracy for 2016 prediction of CO2 emissions in Brazil was really good. We achieved a 0.04% relative error and and mean square error of 67182.82. 
+<p align="justify">
+According to our analysis of previous weeks linear regression seemed a good fit for the purpose of modeling emissions over the years for most cases. Last week however our approach gave bad results. This is because we trained for a wide number of years and tried to predict a pretty big range also. More specifically, we split our data and we trained from 1960 to 2006 and tried to predict 2007-2016 with linear regression. As a result we had a huge mean least square error, because we did not take into account the concept drift. This week we implemented linear regression (scikit-learn Python library) with a rolling window of 3 years. We also tried a 5 years window, but 3 years provided more accurate results. We applied a 3-fold validation and tried to predict our test data point for year 2016. The accuracy for 2016 prediction of CO2 emissions in Brazil was really good. We achieved a 0.04% relative error and and mean square error of 67182.82. </p>
 
 ![](https://scontent.xx.fbcdn.net/v/t34.0-12/16244259_10154729584860269_1860160609_n.png?oh=1aa1d81ba73ccc61ba56882e4baa7f5d&oe=5889A031)
 
 ## 4 - Prediction of average temperature rise based on emissions
-
+<p align="justify">
 We employed PLSR to predict the average temperature rise based on the distinct and total emissions. PLSR is a method for relating two data matrices, X and Y, by a linear multivariate model, but goes beyond traditional regression in that it models also the structure of X and Y. PLSR derives its usefulness from its ability to analyze data with many, noisy, collinear, and even incomplete variables in both X and Y [www.libpls.net]. What we did is take the mean of all aggregated emissions of all countries and correlate it with average temperature rise for a specific country to quantify the effect of climate warming. We followed a 10-fold validation for this purpose. Our results for predicting the average temperature rise for two countries (Azerbaijan and Panama) are shown in the following graph:
 
 ![](https://scontent.xx.fbcdn.net/v/t35.0-12/16196748_1209679902421086_1412061947_o.jpg?oh=64f0c73fe2b6d79e4507dd3e2370f152&oe=5889B9D8)
 
 ## 5 - Prediction of country temperatures over the years
+<p align="justify">
 Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. 
 More specifically we attempted to predict the average temperature of India. We cleaned and structured the Avg.Temperature Data for India till 2015 and we tried to predict temperature for 2016 using an Autoregression Model for Time Series Forecasting.
 
@@ -83,11 +84,11 @@ year 2015 - predicted=24.459, expected=25.413
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
 
-According to this model the predicted average temperature for India in 2016 is **24.457** degrees Celsius. 
+According to this model the predicted average temperature for India in 2016 is **24.457** degrees Celsius. </p>
 
 ## 6 - Overview
-
-Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not totally have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests, in compare to previous week when we did not use it. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates. Finally, compare the latter prediction with the prediction of the model of predicting temperature over the years. In addition to this, our final model will show the biggest contributors-countries to a specific country's temperature rise (based on their emissions and distance to the country).
+<p align="justify">
+Our models gave satisfactory results. However, several assumptions were made about the contribution of the emissions to temperature rise, concerning the geographical distance of the emissions source and their effect on specific locations. For example, the case of China emissions affecting all countries uniformly. In addition to this, we assume the trend of rising emissions and temperature will keep going on like previous years. All these are necessary to create our models, although they might not totally have a valid physical point. We deal with the concept drift through a regression of rolling window, and it seems to provide low errors in our tests, in compare to previous week when we did not use it. Further, we need to adapt the models of predicting the impact (emissions, temperature rise) on specific locations, taking into account a distance parameter. Finally, we need to combine our models, meaning: the model of predicting emissions over the years feed the model of PLSR for predicting average temperature rise according to emissions rates. Finally, compare the latter prediction with the prediction of the model of predicting temperature over the years. In addition to this, our final model will show the biggest contributors-countries to a specific country's temperature rise (based on their emissions and distance to the country).</p>
 
 ## 7 - Next Week Goals
 * Divide into best and worst case scenario
@@ -95,7 +96,7 @@ Our models gave satisfactory results. However, several assumptions were made abo
 
 ## 8 - Presentation Link
 [https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0](https://docs.google.com/presentation/d/1CG5PhNvzAhNSg_LmW62u7ZPe5yFdyQU20gcYnohhBxc/edit#slide=id.g20b4ecb7a4_0_0)
-</p>
+
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
 of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric 
