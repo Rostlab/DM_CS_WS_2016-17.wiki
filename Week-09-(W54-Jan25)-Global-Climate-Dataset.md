@@ -38,22 +38,25 @@ We employed PLSR to predict the average temperature rise based on the distinct a
 ## 5 - Prediction of country temperatures over the years
 <p align="justify">
 Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. 
-More specifically we attempted to predict the average temperature of India. We cleaned and structured the Avg.Temperature Data for India till 2015 and we tried to predict temperature for 2016 using an Autoregression Model for Time Series Forecasting.
-
+More specifically we attempted to predict the average temperature of India. We cleaned and structured the Avg.Temperature Data for India till 2015 and we tried to predict temperature for 2016 using an Autoregression Model for Time Series Forecasting. </p>
+<p align="justify">
 **Autoregression** is a time series model that uses observations from previous time steps as input to a regression equation to predict the value at the next time step. It is a very simple idea that can result in accurate forecasts on a range of time series problems.
 A regression model, such as linear regression, models an output value based on a linear combination of input values.
-For example:
+For example: </p>
 yh = b0 + b1*X
 Where yh is the prediction, b0 and b1 are coefficients found by optimizing the model on training data, and X is an input value.
 
+<p align="justify">
 This technique can be used on time series where input variables are taken as observations at previous time steps, called lag variables.
 
-For example, we can predict the value for the next time step (t+1) given the observations at the last two time steps (t-1 and t-2). As a regression model, this would look as follows:
+For example, we can predict the value for the next time step (t+1) given the observations at the last two time steps (t-1 and t-2). As a regression model, this would look as follows: </p>
 
 X(t+1) = b0 + b1*X(t-1) + b1*X(t-2)
 
 X(t+1) = b0 + b1*X(t-1) + b1*X(t-2)
-Because the regression model uses data from the same input variable at previous time steps, it is referred to as an autoregression (regression of self).
+
+<p align="justify">
+Because the regression model uses data from the same input variable at previous time steps, it is referred to as an autoregression (regression of self). </p>
 
 **A line Plot of Dataset with example of Data** :
 
@@ -65,9 +68,10 @@ Temperature data (t) on the x-axis against the temperature on the previous year 
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.35.57%20PM.png)
 
+<p align="justify">
 We can see a large ball of observations along a diagonal line of the plot. It clearly shows a relationship or some correlation.
 
-Next, we divided our data in test data and training data , test data Contains last 7 years from 2009 to 2015 and Training Data contains other data.
+Next, we divided our data in test data and training data , test data Contains last 7 years from 2009 to 2015 and Training Data contains other data. </p>
 
 **Autoregression  model giving Mean Squared error** = 0.255
 
@@ -84,7 +88,7 @@ year 2015 - predicted=24.459, expected=25.413
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
 
-According to this model the predicted average temperature for India in 2016 is **24.457** degrees Celsius. </p>
+According to this model the predicted average temperature for India in 2016 is **24.457** degrees Celsius.
 
 ## 6 - Overview
 <p align="justify">
