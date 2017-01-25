@@ -78,4 +78,4 @@ To improve the ability of our forest to identify chocolate we might need to spec
 * Use a training, validation and test set instead of only training and test
 
 
-[Presentation](https://docs.google.com/presentation/d/1KhgtiqCv2MvofDQPvUf9rzCeOGiKHF_pECNRMLZ8YZQ/edit#slide=id.p)
+[Presentation](https://docs.google.com/presentation/d/1KhgtiqCv2MvofDQPvUf9rzCeOGiKHF_pECNRMLZ8YZQ/edit?usp=sharing)
