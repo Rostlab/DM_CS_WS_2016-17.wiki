@@ -40,6 +40,6 @@ We are looking into other types of regression such as the Gaussian Process.  Bec
 Since we did some mining on sale prices last week.  We also decided to do some analysis on the prediction of sale prices.  Note that the data set for this is significally smaller (10,000 entries).  Since the sale prices were all mined at the same time, we split this 80/20 into training and test data.
 
 The results of this Gaussian Process regression was:
-MPE 4.43633580842e+12
-RMPE 2106261.09692
-Average percent difference: 0.39027652479
+*MPE 4.43633580842e+12
+*RMPE 2106261.09692
+*Average percent difference: 0.39027652479
