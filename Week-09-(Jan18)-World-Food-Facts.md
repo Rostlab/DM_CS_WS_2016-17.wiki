@@ -98,7 +98,7 @@ Then we tested our trained model with test dataset and got these results:
 
 We then took a dataset out of the original dataset where categories had missing values and tried to label them with the help of our model and the results were: 
 
-* Sample:  2315
+* Sample:  2315 (which had energy, fat, sugar, salt, carbohydrates and proteins as non NaN values)
 * Predicted: 494 rows as plant-based foods.
   
    
