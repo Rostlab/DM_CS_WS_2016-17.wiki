@@ -70,12 +70,12 @@ Next, we divided our data in test data and training data , test data Contains la
 
 **Autoregression  model giving Mean Squared error** = 0.255
 
-year 2009 - predicted=24.518983, expected=24.649917 ;
-year 2010 - predicted=24.544206, expected=24.406000 ;
-year 2011 - predicted=24.481110, expected=25.146667 ;
-year 2012 - predicted=24.440508, expected=25.050833 ;
-year 2013 - predicted=24.466677, expected=24.415583 ;
-year 2014 - predicted=24.506925, expected=24.640833 ;
+year 2009 - predicted=24.518983, expected=24.649917 ;<br/>
+year 2010 - predicted=24.544206, expected=24.406000 ;<br/>
+year 2011 - predicted=24.481110, expected=25.146667 ;<br/>
+year 2012 - predicted=24.440508, expected=25.050833 ;<br/>
+year 2013 - predicted=24.466677, expected=24.415583 ;<br/>
+year 2014 - predicted=24.506925, expected=24.640833 ;<br/>
 year 2015 - predicted=24.459462, expected=25.413250
 
 
