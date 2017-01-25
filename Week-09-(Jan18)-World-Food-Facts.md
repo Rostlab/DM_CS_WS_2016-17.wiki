@@ -113,3 +113,6 @@ Here we can observe the accuracy got decreased with the decreasing number of alr
 # 2 - Future Work
 * Combining the chocolate sub-type predictors into one chocolate predictor   
 * Making a simple GUI
+
+
+[Presentation](https://docs.google.com/presentation/d/1jDs0CDNwa07mUby4psfGtpV4gnK45bDrO2J78mMFaC4/edit?usp=sharing)
