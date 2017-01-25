@@ -93,7 +93,7 @@ Through following this approach we believe that we can determine what makes an o
 
 ## Update for the UK Police:
 
-As mentioned in the previous wiki entry, last week we have collected all our findings of the descriptive statistics part of the lab in one centralized pdf document (link). We thought it would be a good idea to share these findings with the UK police and therefore we have sent them this document. Furthermore, we have informed them in the mail about our prediction goals and that we will send them a document in 2 weeks with our findings with respect to those prediction goals for their information. We will post their reply on the wiki as soon as we receive one.
+As mentioned in the previous wiki entry, last week we have collected all our findings of the descriptive statistics part of the lab in one centralized pdf document. We thought it would be a good idea to share these findings with the UK police and therefore we have sent them this document. Furthermore, we have informed them in the mail about our prediction goals and that we will send them a document in 2 weeks with our findings with respect to those prediction goals for their information. We will post their reply on the wiki as soon as we receive one.
 
 ## Preparing the data for stop and search predictions
 
