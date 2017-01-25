@@ -43,3 +43,5 @@ We could also look into using attributes that are not numerical, like allergens.
 * Predict other chocolate-subtypes
 * Assemble subtype predictions into one big chocolate predictor
 * Play around with more attributes to improve prediction quality
+
+[Presentation](https://docs.google.com/presentation/d/1tOBjOCUnTi85bnWHpGu7crCtYeDtaLAkSz2bCKds8Kg/edit?usp=sharing)
