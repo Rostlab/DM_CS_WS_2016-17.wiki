@@ -45,6 +45,12 @@ Results of the Gaussian Process regression:
 ## Regression on the sale price
 Since we did some mining on sale prices last week.  We also decided to do some analysis on the prediction of sale prices.  Note that the data set for this is significally smaller (10,000 entries).  Since the sale prices were all mined at the same time, we split this 80/20 into training and test data.
 
+Results of Linear regression:
+  * MSE 85313.9176647
+  * RMSE 292.085462947
+  * Average percent difference 0.325795792376
+
+
 The results of this Gaussian Process regression was:
   * MPE 4.43633580842e+12
   * RMSE 2106261.09692
