@@ -71,7 +71,7 @@ Temperature data (t) on the x-axis against the temperature on the previous year 
 <p align="justify">
 We can see a large ball of observations along a diagonal line of the plot. It clearly shows a relationship or some correlation.
 
-Next, we divided our data in test data and training data , test data Contains last 7 years from 2009 to 2015 and Training Data contains other data. </p>
+Next, we divided our data in test data and training data , test data Contains last 7 years from 2009 to 2015 and Training Data contains all other data. </p>
 
 **Autoregression  model giving Mean Squared error** = 0.255
 
