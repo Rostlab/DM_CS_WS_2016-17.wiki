@@ -2,7 +2,7 @@
 
 We visualized clustering around attributes we can use for prediction for white chocolate, milk chocolate and all foods and updated the visualization for dark chocolate to be more concise and include more attributes. We looked into using more attributes for prediction, including attributes that aren't numbers, but the high amount of N/A values made this futile. And we also tried to visualized clustering with attributes that we used for predicting Juices and Non - Juices Beverage.
 
-Next we built random forests for white chocolate and milk chocolate, which don't perform as well as our predictor for dark chocolate. We might remove the white chocolate predictor as we have very few samples of white chocolate.   
+Next, we built random forests for white chocolate and milk chocolate, which don't perform as well as our predictor for dark chocolate. We might remove the white chocolate predictor as we have very few samples of white chocolate.   
    
 Then we used 2 methods (Naive Bayes and Random Forests) to built the model for predicting Juice and Non - Juice Beverage and see which method is better for this dataset.
 
@@ -79,8 +79,29 @@ We also used the same attributes as we did with Random Forests and then we got t
 * Neg Pred Value : 0.99622   
 * Balanced Accuracy : 0.73231   
    
-By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. Using we used Naive Bayes we got so many warnings (50 warnings), because alot of NA values in dataset.  
+By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. Using we used Naive Bayes we got so many warnings (50 warnings), because of alot of NA values in the dataset.  
 
+## 1.3.4 Random Forests for Plant-based products
+
+We derived a dataset,  based on Plant-based products having energy, fat, sugar, salt, carbohydrates and proteins values, from the actual dataset. We created a training, validation and test dataset out of it based on 60-20-20 division method. Then trained our forest model on it and got:
+
+*recall: 0.794009027493
+*precision:  0.862683905484
+*f1_score:  0.826923076923
+
+We tried different combinations of attributes and adding new attributes like the nutrition score, fibres and few others. With additional attributes, our prediction was even worse. We also looked into using non-number attributes like the packaging, but the high number of N/A values reduced the sample size to too small.
+
+Then we tested our trained model with test dataset and got these results: 
+*recall: 0.790532048597
+*precision:  0.856170598911
+*f1_score:  0.822043127859
+
+We then took a dataset out of the original dataset where categories had missing values and tried to label them with the help of our model and the results were: 
+
+Sample:  2315
+Predicted: 494 rows as plant-based foods.
+  
+   
 # 2 - Future Work
 * Combining the chocolate sub-type predictors into one chocolate predictor   
 * Making a simple GUI
