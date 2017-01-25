@@ -2,11 +2,11 @@
 
 ## 1- Summary
 
-This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: 
+<p align="justify">This week we worked further on our prediction model and fixed some mistakes of the previous week. We followed three approaches for our prediction model: 
 i) Predict emissions over the years with linear regression of a rolling window to deal with the concept drift. 
 ii) Employs PLSR to predict average temperature rise according to emissions rate. 
 iii) Use of auto-regression model for time series to predict temperature over the years. 
-We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.
+We split our data into training, testing and validating. For i) we followed a 3-fold validation, while for ii) PLSR a 10-fold validation. The results are pretty satisfying achieving small mean square error. What we need to do further is combine our 3 distinct models to derive more accurate predictions and conclusions for specific locations.</p>
 
 ## 2 - Dataset Stats
 **Global Climate Data (GCD) : Main Dataset**
