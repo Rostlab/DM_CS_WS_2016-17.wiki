@@ -20,7 +20,19 @@ We already visualized dark chocolate last week, but used several different graph
 All attributes differ from the distribution of all foods. In salt and fat white chocolate is very similar to dark chocolate, whereas it seems to differ in sugar and carbohydrates. This could also be due to the low number of white chocolate samples.
 
 ![Milk-Chocolate](http://i.imgur.com/THRwXhA.png)
-Milk chocolate seems very similar to dark chocolate, except that there are fewer items with low sugar or carbohydrates. Also the cluster around fat is tighter.
+Milk chocolate seems very similar to dark chocolate, except that there are fewer items with low sugar or carbohydrates. Also the cluster around fat is tighter.   
+   
+
+## 1.1.1 Visualization of attributes to find clusters for Juices   
+   
+![Juice and Non Juice](http://i.imgur.com/5EGPjMF.png)   
+There are a lot of empty rows in the dataset, so after removing the empty rows in the dataset and collect the Juice data and non Juice, we found that there are 1953 data of juice in dataset.   
+   
+![Energy to fruit.nut.vegetable](http://i.imgur.com/syI93Fn.png)   
+After extracting beverage data to whole dataset, it can be seen that (Juice and Non Juice in beverage), Energy to Fruit.Nuts.Vegetables. attributes does not really show clustering. Because of a lot of beverages produce small energy.   
+   
+![Sugar to fruit.nut.vegetable](http://i.imgur.com/52ImT0u.png)   
+We tried to visualize fruit.nut.vegetable with another attribute and now is sugar. We can see a little bit clustering around 12.5g of sugar and from 25g to 100g of Fruits.Nuts.Vegetables. Most of the juice lay on that range. 
 
 
 ## 1.2 Random Forests for White Chocolate and Milk Chocolate
