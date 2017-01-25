@@ -36,20 +36,14 @@ We employed PLSR to predict the average temperature rise based on the distinct a
 ![](https://scontent.xx.fbcdn.net/v/t35.0-12/16196748_1209679902421086_1412061947_o.jpg?oh=64f0c73fe2b6d79e4507dd3e2370f152&oe=5889B9D8)
 
 ## 5 - Prediction of country temperatures over the years
-Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. For example,  
+Finally we attempted to predict directly the average local temperature, based on the temperature trend of previous years independent of emissions. In order to predict the temperature of a country over the years we employed an auto-regression model for time series. We trained data from 1960 to 2015 and tried to validate with data of 2016. The results achieved were satisfactory with mean square error of 0.255. This model could work as an extra validation point for our previous two models. 
+More specifically we attempted to predict the average temperature of India. We cleaned and structured the Avg.Temperature Data for India till 2015 and we tried to predict temperature for 2016 using an Autoregression Model for Time Series Forecasting.
 
-We Attempted to Predict Average Temperature of India. We Cleaned and structured the  Avg Temperature Data for India till 2015 and we Tried to Predict Temperature for 2016 using Autoregression Models for Time Series Forecasting.
-
-**Autoregression** is a time series model that uses observations from previous time steps as input to a regression equation to predict the value at the next time step.
-
-It is a very simple idea that can result in accurate forecasts on a range of time series problems.
-
+**Autoregression** is a time series model that uses observations from previous time steps as input to a regression equation to predict the value at the next time step. It is a very simple idea that can result in accurate forecasts on a range of time series problems.
 A regression model, such as linear regression, models an output value based on a linear combination of input values.
-
 For example:
-
-yhat = b0 + b1*X1
-Where yhat is the prediction, b0 and b1 are coefficients found by optimizing the model on training data, and X is an input value.
+yh = b0 + b1*X
+Where yh is the prediction, b0 and b1 are coefficients found by optimizing the model on training data, and X is an input value.
 
 This technique can be used on time series where input variables are taken as observations at previous time steps, called lag variables.
 
@@ -64,8 +58,7 @@ Because the regression model uses data from the same input variable at previous 
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.23.28%20PM.png)
 
-
-**To check  if there is an autocorrelation in our time series dataset** :
+**To check if there is an autocorrelation in our time series dataset** :
 
 Temperature data (t) on the x-axis against the temperature on the previous year (t-1) on the y-axis. 
 
@@ -73,10 +66,9 @@ Temperature data (t) on the x-axis against the temperature on the previous year 
 
 We can see a large ball of observations along a diagonal line of the plot. It clearly shows a relationship or some correlation.
 
+Next, we divided our data in test data and training data , test data Contains last 7 years from 2009 to 2015 and Training Data contains other data.
 
-Next , We Divided Our Data in Test Data and Training Data , Test Data Contains last 7 years from 2009 to 2015 and Training Data contains other data.
-
-**Autoregrresion  model giving Mean Squared error** = 0.255
+**Autoregression  model giving Mean Squared error** = 0.255
 
 year 2009 - predicted=24.518983, expected=24.649917 ;
 year 2010 - predicted=24.544206, expected=24.406000 ;
@@ -91,7 +83,7 @@ year 2015 - predicted=24.459462, expected=25.413250
 
 ![]( https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-01-24%20at%203.48.02%20PM.png)
 
-According to This Model the Predicted Average Temperature For India for 2016 is **24.4571305104**  Degree Celcius. 
+According to this model the predicted average temperature for India in 2016 is **24.4571305104** degrees Celsius. 
 
 ## 6 - Overview
 
