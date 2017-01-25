@@ -42,8 +42,8 @@ More specifically we attempted to predict the average temperature of India. We c
 <p align="justify">
 Autoregression is a time series model that uses observations from previous time steps as input to a regression equation to predict the value at the next time step. It is a very simple idea that can result in accurate forecasts on a range of time series problems.
 A regression model, such as linear regression, models an output value based on a linear combination of input values.
-For example: </p>
-yh = b0 + b1*X
+For example: </p><br/>
+yh = b0 + b1*X<br/>
 Where yh is the prediction, b0 and b1 are coefficients found by optimizing the model on training data, and X is an input value.
 
 <p align="justify">
