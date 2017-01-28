@@ -51,6 +51,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
 * [[Week 08 (W04 Jan25) Terrorism Database]] -- Main findings:
   * 
 
+* [[Week 09 (W05 Fev01) Terrorism Database]] -- Main findings:
+  * 
+
 ## Long Description
 
 ### 1 - Dataset Description
