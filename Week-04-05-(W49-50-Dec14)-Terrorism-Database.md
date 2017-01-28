@@ -4,7 +4,7 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 - It is possible to cluster the terrorist groups based on target type, attack type and weapons used.
 - In the next weeks we should do some tasks of predictive analysis.
 
-## Wiki Status - concluded (except index) waiting for feedback
+## Wiki Status - concluded 
 
 ## Index 
 
