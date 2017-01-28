@@ -5,7 +5,7 @@ In this week we continued the predictive phase of our work. The main conclusions
 - The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
 - We discover a dataset for demographic data that can help us in the prediction tasks.
 
-# Wiki status: concluded, waiting for feedback
+# Wiki status: concluded
 
 # Weekly work 
 
