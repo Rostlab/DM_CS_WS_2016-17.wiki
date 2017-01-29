@@ -8,8 +8,10 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 ## Index 
 ###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
-###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
-###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Predictive-Tasks-2)
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Weekly-Presentation-3)
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Percieved-Feedback-4)
+
 # Weekly work 
 
 # 1 - Descriptive Phase Conclusions
@@ -26,7 +28,7 @@ During the descriptive analysis of the data, we reached some conclusions that we
 
 - Finally, for final analysis, we consider not all dataset. We excluded, on one hand, the attacks where exist doubt about being terrorism. On the other hand, we also excluded the variables that presented a high number of missing values and the variables with unstructured text fields.
 
-# 2 - Predictive tasks
+# 2 - Predictive Tasks
 
 After considering the descriptive analysis, the group decided that the most promising predictive analysis that should be considered are:
 
