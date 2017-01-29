@@ -1,8 +1,8 @@
 # Summary & Index:
-In this weeks we conducted the final steps of our descriptive tasks: analysis of terrorism perpretators. The main conclusions are:
-- Around half of the attacks have no identified perpretator.
-- It is possible to cluster the terrorist groups based on target type, attack type and weapons used.
-- In the next weeks we should do some tasks of predictive analysis.
+In this weeks we conducted the final steps of our descriptive tasks: analysis of terrorism perpetrators. The main conclusions are:
+- Around half of the attacks have no identified perpetrator.
+- It is possible to cluster the terrorist groups based on target type, attack type, and weapons used.
+- In the next weeks, we should do some tasks of predictive analysis.
 
 ## Wiki Status - concluded 
 
@@ -16,14 +16,14 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 
 ### 1.1 - Research Questions
 
-In this weeks we focus in dfferent research questions in order to describe and better understand the terrorism perpretators:
+In this weeks we focus on different research questions in order to describe and better understand the terrorist perpetrators:
 
 - Who are the terrorism perpretators? Where are they from? Do they act in groups? Are they working alone?
 - Which kind of attack do they use? Does the type of attack depend on the group?
 - Which kind of weapons do they use? Does the type of weapon depend on the group or on the type of attack?
 - Do they commit suicide? Does commiting suicide depends on the type of attack or group?
-- Are they captured? Does this depends on the region?
-- Are there terrorist groups more successful in theirs attack?
+- Are they captured? Does this depend on the region?
+- Are there terrorist groups more successful in their attack?
 
 We present here the answers found.
 
@@ -36,7 +36,7 @@ Regarding to the perpetrator(s) of the terrorist attacks we found:
 
 Based on this, we can conclude that in ~48% of the attacks it's not possible to find out who is the responsible for it.
 
-Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and active during the largest periods of time for each region. This originated a list of 513 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. palestinians), ending with a list with 403 names.
+Besides, ~52% of the terrorist attacks are conducted by terrorist groups. In order to better understand and study these groups, we analyzed the union set of the top 30 groups with more incidents, more killings and active during the largest periods of time for each region. This originated a list of 513 different terrorist organizations. From this list we excluded the terrorist group names that are vague (e. g. Palestinians), ending with a list of 403 names.
 
 ### Who are they?
 In fig. 1 it's possible to see the top 15 groups with more incidents. The Taliban and Shining Path (Communist Party of Peru) are the most noticeable groups, both with more than 4000 incidents confirmed.  
@@ -45,7 +45,7 @@ In fig. 1 it's possible to see the top 15 groups with more incidents. The Taliba
 [![ScreenShot](http://i.imgur.com/vPWQEKD.png)](http://i.imgur.com/vPWQEKD.png)
 
 ### Where are they from?
-Regarding the countries with more incidents registered, fig. 2 indicates that Afghanistan, Peru and Colombia distanciate from the other ones, having more attacks. This could be related to the high number of incidents from the groups acting in these countries, the Taliban (Afghanistan) and Shining Path (Peru), which in fig. 1 are also the more active groups.
+Regarding the countries with more incidents registered, fig. 2 indicates that Afghanistan, Peru and Colombia distantiate from the other ones, having more attacks. This could be related to the high number of incidents from the groups acting in these countries, the Taliban (Afghanistan) and Shining Path (Peru), which in fig. 1 are also the more active groups.
 
 #####Figure 2 - Top countries with more incidents 
 [![ScreenShot](http://i.imgur.com/oHeYWSz.png)](http://i.imgur.com/oHeYWSz.png)
@@ -77,16 +77,16 @@ In fig. 6, we can notice that explosives and firearms are the most used weapons.
 #####Figure 7 - Types of weapons in each terrorist group.
 [![ScreenShot](http://i.imgur.com/WnlaHHP.png)](http://i.imgur.com/WnlaHHP.png)
 
-When analyzing the association between the attack types and the weapon types (fig. 8) it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios. The types that seem to belong to this cluster are: Hostage Taking, Hijacking, Assassination and Armed Assault.
+When analyzing the association between the attack types and the weapon types (fig. 8) it's possible to identify 1 cluster of similar types of attacks, regarding the weapon type ratios. The types that seem to belong to this cluster are Hostage Taking, Hijacking, Assassination and Armed Assault.
 
 #####Figure 8 - Interaction between the attack types and the weapon types.
 [![ScreenShot](http://i.imgur.com/O4bSgvH.png)](http://i.imgur.com/O4bSgvH.png)
 
-### Do they commit suicide? Does commiting suicide depends on the type of attack or group?
+### Do they commit suicide? Does commit suicide depends on the type of attack or group?
 
-By looking at the data, we concluded that in 4% of the attacks at least one perpetrator commited suicide. In fig. 9 it's visible that the type of attacks that involve more suicides are:
+By looking at the data, we concluded that in 4% of the attacks at least one perpetrator committed suicide. In fig. 9 it's visible that the type of attacks that involve more suicides are:
 - Bombings
-- Hostake Takings
+- Hostage Takings
 - Hijacking (of vehicles)
 - Assassinations
 
@@ -103,27 +103,27 @@ In terms of terrorist groups, fig. 11 illustrates the top 15 groups with more th
 #####Figure 11 - Top 15 groups that attack more with suicide.
 [![ScreenShot](http://i.imgur.com/18a2zxO.png)](http://i.imgur.com/18a2zxO.png)
 
-### Are they captured? Does this depends on the region?
-In terms of capture rates (fig. 12), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southest Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
+### Are they captured? Does this depend on the region?
+In terms of capture rates (fig. 12), we can see that North America and East Asia have the higher values (> 0.7). On the other hand, Sub-Saharan Africa, Southeast Asia, South Asia, Eastern Europe and South America have the lowest values (< 0.5).
 
 #####Figure 12 - Percentage of terrorist captures in each region.
 [![ScreenShot](http://i.imgur.com/bnmZ9EK.png)](http://i.imgur.com/bnmZ9EK.png)
 
-### Are there terrorist groups more successful in theirs attack?
+### Are there terrorist groups more successful in their attack?
 
-Regarding the success rates we concluded that 32% of the terrorist have a success rate higher than 95%. In fig. 13 when can observe the 10 terrorist groups with 5 incidents or more, which indicates that usually the terrorist have a high percentage of successful attacks, with only 2 groups having a success rate less than 50%
+Regarding the success rates, we concluded that 32% of the terrorist have a success rate higher than 95%. In fig. 13 when can observe the 10 terrorist groups with 5 incidents or more, which indicates that usually, the terrorist have a high percentage of successful attacks, with only 2 groups having a success rate less than 50%
 
 #####Figure 13 - Groups with lower success rates.
 [![ScreenShot](http://i.imgur.com/IShCflu.png)](http://i.imgur.com/IShCflu.png)
 
-In future analysis we can check if these terrorist groups verify other common properties and belong to one cluster.
+In the future analysis, we can check if these terrorist groups verify other common properties and belong to one cluster.
 
 ### 1.2 Exploratory Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters: 
 - Clustering methodology - K-means clustering. 
 - Processing of raw data - 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
 
-The clustering algorithm was applied on the group profiles with different values of k, to obtain meaningful cluster centers. Several different approaches were tested. We present the results found in the next subchapters. 
+The clustering algorithm was applied to the group profiles with different values of k, to obtain meaningful cluster centers. Several different approaches were tested. We present the results found in the next subchapters. 
 
 #### 1.2.1 Clustering based on Weapons Used 
 
@@ -184,7 +184,7 @@ We try to test if this clusters are uniformly distributed all over the globe (Vi
 #####Video 2 - Geographical distribution of the clusters based on Attack type.
 [![ScreenShot](http://i.imgur.com/fpDSHVl.png)](https://www.youtube.com/watch?v=0UUGwui8qIc)
 
-In general the four clusters are common all over the globe. However, this is not the case with the Infrastructure/Facility Attackers. This kind of attackers prefer the North America and Central Europe.
+In general, the four clusters are common all over the globe. However, this is not the case with the Infrastructure/Facility Attackers. This kind of attackers prefers the North America and Central Europe.
 
 #### 1.2.3 Clustering based on Target type 
 
@@ -210,7 +210,7 @@ c. **Mixed (Most frequently attacks Citizens):** Shining Path (SL), Farabundo Ma
 
 This cluster of groups have a wide geographical spread with many attacks all over Asia, Africa, Europe and South America. 
 
-d. **Private Citizens and Property:** Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
+d. **Private Citizens and Property:** the Islamic State of Iraq and the Levant (ISIL), Boko Haram, Al-Qaida in Iraq, Death Squad, Moro Islamic Liberation Front (MILF)
 (They also sometimes attack Governments and Businesses).
 
 Central Africa and the Middle East see the highest frequency of attacks from groups in this cluster.
@@ -223,7 +223,7 @@ Due to the low number of events, we only see a few attacks in Sri Lanka, Myanmar
 f. **Government (Diplomatic):** Justice Commandos for the Armenian Genocide, Croatian Nationalists, Islamic Jihad Group (IJG), Maruseido (Marxist Youth League), Union of Congolese Patriots (UPC)
 (Also attacks Private Citizens and Property. Number of incidents are low ~10)
 
-There are very few events in this cluster, majority of which occur in Eastern Europe followed by a few in various parts of the world.
+There are very few events in this cluster, the majority of which occur in Eastern Europe followed by a few in various parts of the world.
 
 We try to test if this clusters are uniformly distributed all over the globe (Video 3).
 
@@ -234,7 +234,7 @@ In this case the six clusters are clearly happening in different regions of the 
 
 #### 1.2.4 Conclusion
 
-The exploratory clustering analysis allowed us to conclude that several variables can be used for the clustering of terrorist groups. The results seen so far prove that terrorists groups use different methods of attack and act in different places. In the future we will try to combine this variables at the same time an check if more clustering models arise.
+The exploratory clustering analysis allowed us to conclude that several variables can be used for the clustering of terrorist groups. The results seen so far prove that terrorist groups use different methods of attack and act in different places. In the future, we will try to combine these variables at the same time and check if more clustering models arise.
 
 ### 1.3 - Geo-Referential Exploratory Analysis 
 
@@ -294,8 +294,8 @@ As we can see, weapons associated with major regions are:
 
 # 3 - Conclusion and future steps
 
-In this point of our work we concluded the main exploration of the data. We described terrorism (week 2), terrorism targets (week 3) and terrorism perpretators (week 4 and 5). Besides we conducted some correlations, analysis of missing values and clustering analysis and computed our final dataset with the relevant data. 
-In the future work we aim to start developing predictive tasks.
+In this point of our work, we concluded the main exploration of the data. We described terrorism (week 2), terrorism targets (week 3) and terrorism perpetrators (week 4 and 5). Besides, we conducted some correlations, analysis of missing values and clustering analysis and computed our final dataset with the relevant data. 
+In the future work, we aim to start developing predictive tasks.
 
 # 4 - Weekly Presentation
 
