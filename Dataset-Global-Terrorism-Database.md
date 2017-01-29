@@ -54,7 +54,7 @@ The Global Terrorism Database provides a set of instances/features that describe
   * The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
   * We discover a dataset for demographic data that can help us in the prediction tasks.
 
-* [[Week 09 (W05-Feb01) Terrorism Database]] -- Main findings:
+* [[Week 09 (W05 Feb01) Terrorism Database]] -- Main findings:
   * 
 
 ## Long Description
