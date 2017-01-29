@@ -9,16 +9,23 @@ In this week we continued the predictive phase of our work. The main conclusions
 
 # Weekly work 
 
+## Index 
+###[**1 - Number of kills prediction**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(W04-Jan25)-Terrorism-Database#1---number-of-kills-prediction-1)
+###[**2 - Terrorist group prediction**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(W04-Jan25)-Terrorism-Database#2---terrorist-group-prediction-1)
+###[**3 - World bank dataset**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(W04-Jan25)-Terrorism-Database#3---world-bank-dataset-1)
+###[**4 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(W04-Jan25)-Terrorism-Database#4---weekly-presentation-1)
+###[**5 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-09-(W04-Jan25)-Terrorism-Database#5---perceived-feedback-1)
+
 # 1 - Number of kills prediction
 
-In the last week we concluded that it would be better if we develop two models for prediction of the number of victims as we can see in Fig. 1.
+In the last week, we concluded that it would be better if we develop two models for prediction of the number of victims as we can see in Fig. 1.
 
 ##### Figure 1 - Strategy for the number of kills prediction.
 [![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
 
 We continue with this prediction task, focusing on the second part: predicting the number of victims.
-For this subtask we are only considering the attacks with victims in the range [1;32[.
-In the previous week we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyze the frequencies distribution within this set (Fig. 2).
+For this subtask, we are only considering the attacks with victims in the range [1;32[.
+In the previous week, we already concluded that it would be important to make a more balanced dataset in what concerns to the number of victims. We then decided to better analyze the frequencies distribution within this set (Fig. 2).
 
 ##### Figure 2 - Frequencies of the number of kills in the range [1;32[
 [![ScreenShot](http://i.imgur.com/XIw1U0Z.png)](http://i.imgur.com/XIw1U0Z.png)
@@ -27,7 +34,7 @@ We concluded that we should have a better balance between smaller and larger val
 
 We tested several different approaches:
 - Undersample each of these buckets and have 1000 instances in each.
-- Assure that each integer value has 500 or less instances in the dataset.
+- Assure that each integer value has 500 or fewer instances in the dataset.
 
 ## 1.1 Undersample each bucket of data
 
@@ -49,17 +56,17 @@ The real frequencies achieved for each integer value are presented in the Fig. 4
 
 ## 1.2 Limit the number of repetitions for each integer value
 
-In the previous section we undersample the data in a way that some values were still much more represented than the other. We then decided to assure that we would also test a more uniform distribution.
+In the previous section, we undersample the data in a way that some values were still much more represented than the other. We then decided to assure that we would also test a more uniform distribution.
 To better understand this procedure, the achieved result is presented in the Fig. 5.
 
 ##### Figure 5 - Real frequencies in the sample, after Limit the number of repetitions for each integer value.
 [![ScreenShot](http://i.imgur.com/8P19tsN.png)](http://i.imgur.com/8P19tsN.png)
 
-In the next subchapter we analyse the results achieved with this two different strategies.
+In the next subchapter, we analyze the results achieved with this two different strategies.
 
 ## 1.3 Achieved results
 
-As we can see in the Figure 6, the achieved results overcome the ones we had in the previous week.
+As we can see in Figure 6, the achieved results overcome the ones we had in the previous week.
 
 ##### Figure 6 - Comparison between the different undersampling strategies
 | Linear Regression Evaluation | last week  |1.1 - bucket|1.2 - limit |
@@ -70,16 +77,16 @@ As we can see in the Figure 6, the achieved results overcome the ones we had in 
 | Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |
 | Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |
 
-We concluded that the first approach (1.1 - bucket) allowed us to slightly improve the results from the last week. However in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
+We concluded that the first approach (1.1 - bucket) allowed us to slightly improve the results from the last week. However, in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
 We then concluded that probably we do not have some features that would be important for this prediction task.
 
 # 2 - Terrorist group prediction
 
 The assumption behind the our solution for terrorist group prediction, as seen in the previous week, is that the most frequent terrorist groups (i.e. with higher number of incidents) in a region are the ones with higher probability of being responsible for a new attack in which the responsibility was not claimed by any group. With the assumption, we created a multi-class model for each region that could distinguish the responsibility of an attack between the 5 most frequent terrorist groups in that same region, and an extra group (which designated as "Other") that encapsulates all the remaining groups that operate in the region.
 
-However a question arose: can we adjust the number of terrorist groups that we can distinguish in each region, depending on the data we have? Maybe regions with lower volumes of data enable us to only distinguish the attacks' responsibility between 1 specific group or "Other", while areas with higher volumes of data allows us to make more specific predictions regarding the group.
+However, a question arose: can we adjust the number of terrorist groups that we can distinguish in each region, depending on the data we have? Maybe regions with lower volumes of data enable us to only distinguish the attacks' responsibility between 1 specific group or "Other", while areas with higher volumes of data allows us to make more specific predictions regarding the group.
 
-In order to answer this question we calculated the accuracy for each regional-model by varying the number of terrorist groups distinguished by the model from 1 to 50. Figure 6 illustrates this plot.
+In order to answer this question, we calculated the accuracy for each regional model by varying the number of terrorist groups distinguished by the model from 1 to 50. Figure 6 illustrates this plot.
 
 ##### Figure 6 - Plot of the model accuracy across different regions and varying the number of the terrorist groups to distinguish from.
 [![ScreenShot](http://i.imgur.com/0bpgjc0.png)](http://i.imgur.com/0bpgjc0.png)
@@ -95,17 +102,17 @@ The results obtained appear to be very good, as almost all of the regions in Fig
 
 # 3 - World bank dataset
 
-In order to add some demographic data to our dataset we found the demographic data concerning the number of people living in a country, the fuel consumption and also the national income, that is provided by World Bank.
+In order to add some demographic data to our dataset, we found the demographic data concerning the number of people living in a country, the fuel consumption and also the national income, that is provided by World Bank.
 For the purpose of our work, we subselected the information between 1970 and 2015.
 Concerning this new features we have in mind we plan for the next week:
 - add this features to the nkill prediction regression model.
 - try some more exploratory analysis.
 
-# 3 - Weekly Presentation
+# 4 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1IjsYMErD8Y69cW_of0e7M-JQgaChe7Z5S5RQw7QWSzU/edit?usp=sharing
 
-# 4 - Perceived Feedback
+# 5 - Perceived Feedback
 
 - ...
 
