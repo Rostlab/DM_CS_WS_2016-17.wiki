@@ -40,7 +40,10 @@ The Global Terrorism Database provides a set of instances/features that describe
   * It is possible to cluster the terrorist groups based on target type, attack type, and weapons used.
   * In the next weeks, we should do some tasks of predictive analysis.
 
-* [[Week 06 (W02 Jan11) Terrorism Database]] -- Main findings:
+* [[Week 06 (W49 50 Dec14) Terrorism Database]] -- Main findings:
+  * We started with our prediction phase and discussed few of the topics that we want to consider.
+
+* [[Week 07 (W02 Jan11) Terrorism Database]] -- Main findings:
   * A preliminary experience in predicting the number of victims achieved good results.
   * In the future it is also important to know how to predict the terrorist group.
 
