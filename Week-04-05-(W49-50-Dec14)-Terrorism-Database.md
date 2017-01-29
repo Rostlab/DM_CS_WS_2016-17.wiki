@@ -124,7 +124,7 @@ Regarding the success rates, we concluded that 32% of the terrorist have a succe
 
 In the future analysis, we can check if these terrorist groups verify other common properties and belong to one cluster.
 
-### 1.2 Exploratory Clustering of Terrorist groups
+### 1.2 - Exploratory Clustering of Terrorist groups
 Using the reduced set of interesting terrorist groups (N=403), we performed clustering based on various parameters: 
 - Clustering methodology - K-means clustering. 
 - Processing of raw data - 1-hot-encoding of the categorical variables (weapontype[1-4], targettype[1-3], attacktype[1-3]) was done and a profile was created for each group based on the frequency of each type. 
