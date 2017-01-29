@@ -9,6 +9,12 @@ In this weeks we conducted the final steps of our descriptive tasks: analysis of
 ## Index 
 
 ###[**1 - Terrorism perpetrators description**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#1---terrorism-perpetrators-description-1)
+####[**1.1 - Research Questions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#11---research-questions-1)
+####[**1.2 - Exploratory Clustering of Terrorist groups**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#12---exploratory-clustering-of-terrorist-groups-1)
+####[**1.3 - Geo-Referential Exploratory Analysis**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#13---geo-referential-exploratory-analysis-1)
+###[**2 - Conclusion and future steps**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#2---conclusion-and-future-steps-1)
+###[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#3---weekly-presentation-1)
+###[**4 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-04-05-(W49-50-Dec14)-Terrorism-Database#4---perceived-feedback-1)
 
 # Weekly work 
 
@@ -292,16 +298,16 @@ As we can see, weapons associated with major regions are:
 * **Middle East & North Africa** :- Incendiary/Firearms and Explosives/Bombs/Dynamite
 * **Sub‐Saharan Africa** :- Incendiary/Firearms
 
-# 3 - Conclusion and future steps
+# 2 - Conclusion and future steps
 
 In this point of our work, we concluded the main exploration of the data. We described terrorism (week 2), terrorism targets (week 3) and terrorism perpetrators (week 4 and 5). Besides, we conducted some correlations, analysis of missing values and clustering analysis and computed our final dataset with the relevant data. 
 In the future work, we aim to start developing predictive tasks.
 
-# 4 - Weekly Presentation
+# 3 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1CDnPj8zKSp1GiJn646kjHH8HQbDIOE2XdKXaWfkxg4U/edit#slide=id.g35f391192_00
 
-# 5 - Perceived Feedback
+# 4 - Perceived Feedback
 
 - Include frequencies in the terrorist success percentages
 - Maybe use the "unknown" label for the groups when analyzing certain types of attacks
