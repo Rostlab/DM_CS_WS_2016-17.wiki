@@ -307,5 +307,3 @@ https://docs.google.com/presentation/d/1CDnPj8zKSp1GiJn646kjHH8HQbDIOE2XdKXaWfkx
 - Maybe use the "unknown" label for the groups when analyzing certain types of attacks
 - Include frequencies in the plots for the clustering and suicides
 - Try to complete the "unknown" labels for the terrorist groups, given the place where that attack happened.
-
-#### Professor wrote
