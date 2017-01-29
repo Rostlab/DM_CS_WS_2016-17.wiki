@@ -114,11 +114,11 @@ Finally, we try also to predict the "number of kill + number of wound". We achie
 ### 2.1.5 Future improvements
 * Currently our prediction does not depend on the group which carried out the attack. We can include a group profile to the predictor variables.
 
-# 4 - Weekly Presentation
+# 3 - Weekly Presentation
 
 https://docs.google.com/presentation/d/1NuD8CwMMkfFydBnP1C-p3W9Jke0yRPuM5eZ0STfF7DA/edit?usp=sharing
 
-# 5 - Perceived Feedback
+# 4 - Perceived Feedback
 
 - The relative error can be more informative.
 - Errors with fewer victims are worse.
