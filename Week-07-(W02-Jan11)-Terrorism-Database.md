@@ -7,10 +7,12 @@ In this week we started the predictive phase of our work. The main conclusions a
 ## Wiki Status - Concluded
 
 ## Index 
-
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
+###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---Descriptive-Phase-Conclusions-1)
 # Weekly work 
 
-# 1 - Descriptive phase Conclusions
+# 1 - Descriptive Phase Conclusions
 
 During the descriptive analysis of the data, we reached some conclusions that we should bear in mind during the next phases of our work. The main conclusions are: 
 
