@@ -8,9 +8,9 @@ In this week we started the predictive phase of our work. The main conclusions a
 
 ## Index 
 ###[**1 - Descriptive Phase Conclusions**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#1---descriptive-phase-conclusions-1)
-###[**2 - Predictive Tasks**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#2---predictive-tasks-2)
-###[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#3---weekly-presentation-3)
-###[**4 - Percieved Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#4---percieved-feedback-4)
+###[**2 - Predictive Tasks**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#2---predictive-tasks-1)
+###[**3 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#3---weekly-presentation-1)
+###[**4 - Percieved Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-07-(W02-Jan11)-Terrorism-Database#4---percieved-feedback-1)
 
 # Weekly work 
 
