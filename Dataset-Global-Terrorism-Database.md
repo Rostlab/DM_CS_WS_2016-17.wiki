@@ -49,7 +49,9 @@ The Global Terrorism Database provides a set of instances that describe terroris
   * Relating the terrorism with demographic data is a more difficult prediction task. It was not possible yet to find any demographic dataset.
 
 * [[Week 08 (W04 Jan25) Terrorism Database]] -- Main findings:
-  * 
+  * We were able to improve the prediction of number of kills, however we are still far from getting a good model.
+  * The terrorist group prediction achieved good accuracy results, even when distinguishing between many possible terrorist groups in some regions.
+  * We discover a dataset for demographic data that can help us in the prediction tasks.
 
 * [[Week 09 (W05 Fev01) Terrorism Database]] -- Main findings:
   * 
