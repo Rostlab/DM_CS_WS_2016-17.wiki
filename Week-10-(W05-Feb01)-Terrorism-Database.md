@@ -27,19 +27,19 @@ The features are:
 - fuel import
 - income
 
-We concluded that with this variables in the model the results got a little bit better, as we can see in the Table 1.
+We concluded that with this variables in the model the results got slightle better, as we can see in the Table 1.
 
 ##### Table 1 - Comparison between the different strategies
 | Linear Regression Evaluation | first approach  | bucket|      limit | demographic features |
 |------------------------------|------------|------------|------------|----------------------|
-| Correlation coefficient      | 0.39       | 0.45       | 0.39       |0.39       |
-| Mean Absolute error          | 2.54       | 5.32       | 0.39       |0.39       |
-| Root mean sq. error          | 4.10       | 6.96       | 6.90       |0.39       |
-| Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |0.39       |
-| Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |0.39       |
+| Correlation coefficient      | 0.39       | 0.45       | 0.39       |0.47       |
+| Mean Absolute error          | 2.54       | 5.32       | 0.39       |5.31       |
+| Root mean sq. error          | 4.10       | 6.96       | 6.90       |6.92       |
+| Relative absolute error      | 88.53%     | 84.18%     | 89.11%     |83.52%       |
+| Root relative sq. error      | 92.82%     | 89.62%     | 92.07%     |88.91%       |
 
-We concluded that the first approach (1.1 - bucket) allowed us to slightly improve the results from the last week. However, in the second one (1.2 - limit) that was not the case. After conducting these different experiments, we also tried with different algorithms (e. g. REPtree, Multilayer Perceptron), and also different Feature Selection techniques (e. g. PCA, ReliefF), without any improvement in the model.
-We then concluded that probably we do not have some features that would be important for this prediction task.
+In this week, other experiments were conducted. We tried to work with a smaller sample, which was a professor recommendation. Sometimes this can have a better result due to the more appropriate balance between sample size and number of features.
+We can conclude that for this prediction task we were not able of improving the results. 
 
 
 
