@@ -119,6 +119,17 @@ We used a method for attributes seaching. The name of the attribute evaluator is
 - Country_Name
 - fuel_import 
 
+Indeed, after removing the other not selected features (income and population) the performance results remained almost the same, as we can see in table X.
+
+##### Table X - Model evaluation
+| Metrics | Value |
+|------------------------------|------------|
+| Correlation coefficient      | 0.76       | 
+| Mean Absolute error          | 27.79      | 
+| Root mean sq. error          | 92.42      |
+| Relative absolute error      | 52.44%     | 
+| Root relative sq. error      | 64.92%     |   
+
 # 4 - Weekly Presentation
 
 ...
