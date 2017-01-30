@@ -69,7 +69,7 @@ For compute this metric we took into consideration that some countries in some y
 We concluded that the frequencies for the number of terrorist attacks in a country are also unbalanced as we can see in the Figure 1.
 
 ##### Figure 1 - .......
-[![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
+[![ScreenShot](http://i.imgur.com/IxQRORbl.png)](http://i.imgur.com/IxQRORbl.png)
 
 We decided to follow a similar strategy than in the prediction of the number of kills.
 We divide this prediction task in two subtasks, as we can see in the Figure 2.
