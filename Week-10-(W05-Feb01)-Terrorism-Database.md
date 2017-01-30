@@ -75,7 +75,7 @@ We decided to follow a similar strategy than in the prediction of the number of 
 We divide this prediction task in two subtasks, as we can see in the Figure 2.
 
 ##### Figure 2 - .......
-[![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
+[![ScreenShot](https://i.imgur.com/JD5Dfs7m.png)](https://i.imgur.com/JD5Dfs7m.png)
 
 ## 3.2 - Subtask 1 - Predict if a country in a particular year has terrorist attacks
 
