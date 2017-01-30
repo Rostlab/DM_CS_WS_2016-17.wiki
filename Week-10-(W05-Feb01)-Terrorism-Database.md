@@ -90,7 +90,7 @@ We used different models and, using random forests we achieved the confusion mat
 | some attacks     | 682          | 2742         | 
 
 
-| Class ! TP Rate  | FP Rate  | Precision |  Recall | F-Measure |  ROC Area |
+| Class | TP Rate  | FP Rate  | Precision |  Recall | F-Measure |  ROC Area |
 |---------------|--------------|--------------|-----------|-----------|-----------|-----------|-----------|
 | zero attacks | 0.924  |   0.199  |    0.922  |   0.924  |   0.923   |   0.943 |  
 | some attacks | 0.801  |   0.076  |    0.805  |   0.801  |   0.803   |   0.943 |  
