@@ -24,7 +24,7 @@ In the previous week, we already concluded that it would be important to make a 
 In the present week we decided to add three different features related with demographic data.
 The features are:
 - population
-- fuel import
+- fuel importation
 - income
 
 We concluded that with this variables in the model the results got slightle better, as we can see in the Table 1.
