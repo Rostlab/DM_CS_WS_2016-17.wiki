@@ -59,37 +59,37 @@ Recall below 50% is unsatisfying. If we remove energy as a prediction attribute,
    
 ## 1.3.1 Random Forests for Juice and Non - Juice using whole dataset   
    
-First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium. The predictions was too good with low precision:   
+First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium and the data contained 1963 Juices and 69224 non - Juices . The predictions was too good with low precision:   
    
 * Number of Trees = 500      
-* Accuracy = 0.9857068   
-* Precision = 0.5886076   
-* Recall = 0.8500914   
-* F1 score = 0.6955871   
+* Accuracy = 0.985   
+* Precision = 0.588   
+* Recall = 0.850   
+* F1 score = 0.695   
    
 ## 1.3.2 Random Forests for Juice and Non - Juice using data that contains "Beverage" in categories_tags   
    
-The accuracy was really high so we tried to extract the data that categorized_tags contain beverage and split the data into train, test and validation with ratio 70%, 15%, 15% of the dataset with the same attributes. Then, we got this value:   
+The accuracy was really high so we tried to extract the data that categorized_tags contain beverage and split the data into train, test and validation with ratio 70%, 15%, 15% of the dataset with the same attributes. The data contained 1925 Juices and 25852 non - Juices. Then, we got this value:   
    
 * Number of Trees = 500   
-* Accuracy = 0.9663427   
-* Precision = 0.6331658   
-* Recall = 0.8630137    
-* F1 score = 0.7304348   
+* Accuracy = 0.966   
+* Precision = 0.633   
+* Recall = 0.863    
+* F1 score = 0.730   
    
 By splitting using dataset that contains only beverage in categorizes_tags and splitting the dataset into train, test and validation set, the accuracy decreased a bit but it increased the F1 score and Precision score.   
    
 ## 1.3.3 Naive Bayes for Juice and Non - Juice using data that contains "Beverage" in categories_tags   
    
-We also used the same attributes as we did with Random Forests and then we got these values:   
+We also used the same attributes as we did with Random Forests. The data contained 1925 Juices and 25852 non - Juices and then we got these values:   
    
 * Accuracy =  0.5232   
 * Mcnemar's Test P-Value : <2e-16   
-* Sensitivity : 0.97506   
-* Specificity : 0.48956   
-* Pos Pred Value : 0.12453   
-* Neg Pred Value : 0.99622   
-* Balanced Accuracy : 0.73231   
+* Sensitivity : 0.975   
+* Specificity : 0.489   
+* Pos Pred Value : 0.124   
+* Neg Pred Value : 0.996   
+* Balanced Accuracy : 0.732   
    
 By looking at the accuracy result that only got a little bit more than 50%, it shows that building the model using Random Forest is more suited to this dataset. Using we used Naive Bayes we got so many warnings (50 warnings), because of alot of NA values in the dataset.  
 
