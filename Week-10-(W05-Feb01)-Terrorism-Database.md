@@ -49,7 +49,7 @@ We can conclude that for this prediction task we were not able of improving the 
 
 # 3 - World bank dataset
 
-In order to add some demographic data to our dataset, we found the demographic data concerning the number of people living in a country, the fuel imports and also the national income. The data we found is provided by World Bank. For the purpose of our work, we subselected the information between 1970 and 2015. Concerning this new features we tried to improve the model in the task of number of kills prediction, as we already explained in the chapter 1.
+In order to add some demographic data to our dataset, we found data concerning the number of people living in a country, the fuel imports and also the national income. The data we found is provided by World Bank. For the purpose of our work, we subselected the information between 1970 and 2015. Concerning this new features we tried to improve the model in the task of number of kills prediction, as we already explained in the chapter 1.
 
 With this new dataset we tried a new prediction task. We want to understand which features contribute more for the number of terrorist attacks in a country. For this precition task we used as features:
 
@@ -89,13 +89,32 @@ We used different models and, using random forests we achieved the confusion mat
 | zero attacks     | 8037         | 665          |
 | some attacks     | 682          | 2742         | 
 
+Several performance metrics were collected in the table X.
 
+##### Table X - Model evaluation
 | Class | TP Rate  | FP Rate  | Precision |  Recall | F-Measure |  ROC Area |
 |---------------|--------------|--------------|-----------|-----------|-----------|-----------|-----------|
 | zero attacks | 0.924  |   0.199  |    0.922  |   0.924  |   0.923   |   0.943 |  
 | some attacks | 0.801  |   0.076  |    0.805  |   0.801  |   0.803   |   0.943 |  
 | Weighted Avg. | 0.889  |   0.165  |   0.889 |   0.889  |    0.889   |    0.943 | 
 
+We concluded that this model has a different performance for both classes, however even in the case of the more uncommon class, we have 0.80 of true positives rate, therefore using random forest for this problem seems to be a good solution.
+
+## 3.3 - Subtask 2 - Predict the number of terrorist attacks
+
+After excluding the number of countries that do not have terrorist attacks in a certain year, we end up with around 3000 instances. In this case we use several different algorithms. We got the best results with the REPTree algorithm. We present it on the table X.
+
+##### Table X - Model evaluation
+| Metrics | Value |
+|------------------------------|------------|
+| Correlation coefficient      | 0.76       | 
+| Mean Absolute error          | 28.16      | 
+| Root mean sq. error          | 92.59      |
+| Relative absolute error      | 53.14%     | 
+| Root relative sq. error      | 65.04%     |
+
+Besides, we also analyse which feature is contributing more for the number of terrorist attacks.
+ 
 
 # 4 - Weekly Presentation
 
