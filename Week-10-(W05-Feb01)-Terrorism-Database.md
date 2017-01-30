@@ -68,30 +68,30 @@ For compute this metric we took into consideration that some countries in some y
 
 We concluded that the frequencies for the number of terrorist attacks in a country are also unbalanced as we can see in the Figure 1.
 
-##### Figure 1 - .......
+##### Figure 1 - Frequencies in the number of attacks.
 [![ScreenShot](http://i.imgur.com/IxQRORbl.png)](http://i.imgur.com/IxQRORbl.png)
 
 We decided to follow a similar strategy than in the prediction of the number of kills.
 We divide this prediction task in two subtasks, as we can see in the Figure 2.
 
-##### Figure 2 - .......
+##### Figure 2 - Divide and conquer strategy followed to tackle the number of attacks prediction task.
 [![ScreenShot](https://i.imgur.com/JD5Dfs7m.png)](https://i.imgur.com/JD5Dfs7m.png)
 
 ## 3.2 - Subtask 1 - Predict if a country in a particular year has terrorist attacks
 
 Predicting if a country in a particular year has terrorist attacks is a classification problem. In this case we are dealing with only two classes: either the country in a particular year has terrorist attacks, either not.
 For this subtask, we considered the features already presented in the previous chapter.
-We used different models and, using random forests we achieved the confusion matrix that is presented on table X.
+We used different models and, using random forests we achieved the confusion matrix that is presented on table 2.
 
-##### Table X - Confusion matrix
+##### Table 2 - Confusion matrix
 | classified as -> | zero attacks | some attacks |
 |------------------|--------------|--------------|
 | zero attacks     | 8037         | 665          |
 | some attacks     | 682          | 2742         | 
 
-Several performance metrics were collected in the table X.
+Several performance metrics were collected in the table 3.
 
-##### Table X - Model evaluation
+##### Table 3 - Model evaluation
 | Class | TP Rate  | FP Rate  | Precision |  Recall | F-Measure |  ROC Area |
 |---------------|--------------|--------------|-----------|-----------|-----------|-----------|-----------|
 | zero attacks | 0.924  |   0.199  |    0.922  |   0.924  |   0.923   |   0.943 |  
@@ -102,9 +102,9 @@ We concluded that this model has a different performance for both classes, howev
 
 ## 3.3 - Subtask 2 - Predict the number of terrorist attacks
 
-After excluding the number of countries that do not have terrorist attacks in a certain year, we end up with around 3000 instances. In this case we use several different algorithms. We got the best results with the REPTree algorithm. We present it on the table X.
+After excluding the number of countries that do not have terrorist attacks in a certain year, we end up with around 3000 instances. In this case we use several different algorithms. We got the best results with the REPTree algorithm. We present it on the table 4.
 
-##### Table X - Model evaluation
+##### Table 4 - Model evaluation
 | Metrics | Value |
 |------------------------------|------------|
 | Correlation coefficient      | 0.76       | 
@@ -119,9 +119,9 @@ We used a method for attributes seaching. The name of the attribute evaluator is
 - Country_Name
 - fuel_import 
 
-Indeed, after removing the other not selected features (income and population) the performance results remained almost the same, as we can see in table X.
+Indeed, after removing the other not selected features (income and population) the performance results remained almost the same, as we can see in table 5.
 
-##### Table X - Model evaluation
+##### Table 5 - Model evaluation
 | Metrics | Value |
 |------------------------------|------------|
 | Correlation coefficient      | 0.76       | 
