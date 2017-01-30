@@ -59,7 +59,7 @@ Recall below 50% is unsatisfying. If we remove energy as a prediction attribute,
    
 ## 1.3.1 Random Forests for Juice and Non - Juice using whole dataset   
    
-First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium and the data contained 1963 Juices and 69224 non - Juices . The predictions was too good with low precision:   
+First we separate the dataset into train set (60%) and test set (40%) with attributes energy, saturated fat, sugar, fibre, protein, fruits_vegetables_nuts and sodium and the data contained 1963 Juices and 69234 non - Juices . The predictions was too good with low precision:   
    
 * Number of Trees = 500      
 * Accuracy = 0.985   
