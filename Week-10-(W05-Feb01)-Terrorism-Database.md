@@ -114,7 +114,10 @@ After excluding the number of countries that do not have terrorist attacks in a 
 | Root relative sq. error      | 65.04%     |
 
 Besides, we also analyse which feature is contributing more for the number of terrorist attacks.
- 
+We used a method for attributes seaching. The name of the attribute evaluator is CfsSubset Eval with the search method Exhaustive Search (Weka). The selected attributes were 3:
+- Year
+- Country_Name
+- fuel_import 
 
 # 4 - Weekly Presentation
 
