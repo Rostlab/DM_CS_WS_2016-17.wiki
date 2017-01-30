@@ -49,6 +49,47 @@ We can conclude that for this prediction task we were not able of improving the 
 
 # 3 - World bank dataset
 
+In order to add some demographic data to our dataset, we found the demographic data concerning the number of people living in a country, the fuel imports and also the national income. The data we found is provided by World Bank. For the purpose of our work, we subselected the information between 1970 and 2015. Concerning this new features we tried to improve the model in the task of number of kills prediction, as we already explained in the chapter 1.
+
+With this new dataset we tried a new prediction task. We want to understand which features contribute more for the number of terrorist attacks in a country. For this precition task we used as features:
+
+- Year
+- country name
+- income
+- population
+- fuel imports
+
+We used as independent variable:
+- number of terrorist attacks in the respective year and country
+
+For compute this metric we took into consideration that some countries in some years do not have terrorist attacks. In this case we allocate 0 number of terrorist attacks to the pair country-year.
+
+## 3.1 - Descriptive analyses
+
+We concluded that the frequencies for the number of terrorist attacks in a country are also unbalanced as we can see in the Figure 1.
+
+##### Figure 1 - .......
+[![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
+
+We decided to follow a similar strategy than in the prediction of the number of kills.
+We divide this prediction task in two subtasks, as we can see in the Figure 2.
+
+##### Figure 2 - .......
+[![ScreenShot](http://i.imgur.com/8KKv2JPm.png)](http://i.imgur.com/8KKv2JPm.png)
+
+## 3.2 - Subtask 1 - Predict if a country in a particular year has terrorist attacks
+
+Predicting if a country in a particular year has terrorist attacks is a classification problem. In this case we are dealing with only two classes: either the country in a particular year has terrorist attacks, either not.
+For this subtask, we considered the features already presented in the previous chapter.
+We used different models and, using random forests we achieved the confusion matrix that is presented on table X.
+
+##### Table X - Confusion matrix
+| classified as -> | zero attacks | some attacks |
+|------------------|--------------|--------------|
+| zero attacks     | 8037         | 665          |
+| some attacks     | 682          | 2742         | 
+
+
 
 # 4 - Weekly Presentation
 
