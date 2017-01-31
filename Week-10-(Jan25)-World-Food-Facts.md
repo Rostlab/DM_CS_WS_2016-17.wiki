@@ -1,5 +1,7 @@
 # 0 - Summary
 
+We worked on improving our white chocolate prediction by removing non-white-chocolate items from our database or adding multiple copies of white chocolate items before training our random forest.
+
 # 1 - Improving White Chocolate Prediction
 
 ## 1.1 - Removing non-white-chocolate items
