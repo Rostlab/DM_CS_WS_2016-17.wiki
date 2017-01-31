@@ -92,7 +92,7 @@ Given this information, we decided to try to predict the responsibility of these
 
 The table below represents the top 10 terrorist attacks with higher percentages of predicted attacks with our model (this percentages are related to the attacks with 'Unknown' responsibility):
 
-| Group name                                  | Percentage of attacks predicted from the unknown |
+| Group name                                  | Percentage of attacks predicted from the 'Unknown' attacks |
 |---------------------------------------------|--------------------------------------------------|
 | Islamic State of Iraq and the Levant (ISIL) | 0.313105                                         |
 | Al-Qaida in Iraq                            | 0.216121                                         |
