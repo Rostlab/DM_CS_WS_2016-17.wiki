@@ -27,3 +27,8 @@ Since we have very few white chocolate items in our database, multiplying them m
 
 This result looks to good to be true, and it is. We checked our test set and our training set and found that all items in the test set were also present in the training set - so the algorithm didn't actually find any new items, it just recognized the ones it was trained with.
 
+To remedy this issue we took half of the white-chocolate items out of the database before applying the multiplication and manually added them to the test set (also multiplied). The other (multiplied) half of almost 800 items was split randomly across the training and test set. After this there should be plenty of white-chocokate items in the test set that our algorithm hasn't seen during training. We tested our prediction again and achieved these satisfying results:
+
+* recall: 0.78
+* precision:  0.99
+* f1_score:  0.88
