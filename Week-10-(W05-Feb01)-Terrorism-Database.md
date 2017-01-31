@@ -45,13 +45,41 @@ We can conclude that for this prediction task we were not able of improving the 
 
 # 2 - Terrorist group prediction
 
+During the previous week we studied how the accuracy of our classifier varied when we tried to predict among more different terrorist groups, and we concluded that in most of the regions (8) the values stabilized as we increased this group number. Since the accuracy values did not drop substantially, we considered the final classifiers the ones with the number of terrorist groups (classes) being 50.
 
+In the table below we can see the comparison regarding the test set accuracy and the validation set accuracy (the latter one was the one used to select the number of terrorist groups (classes). We excluded the 4 regions covered in the previous wiki entry ("Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia) in further analysis because these regions had a low number of attacks.
+
+| Region                      | Accuracy (validatio) | Accuracy (test) |
+|-----------------------------|----------------------|-----------------|
+| Central America & Caribbean | 0.837662             | 0.800259        |
+| Middle East & North Africa  | 0.760121             | 0.778852        |
+| North America               | 0.517857             | 0.575893        |
+| South America               | 0.762977             | 0.741047        |
+| South Asia                  | 0.813173             | 0.813683        |
+| Southeast Asia              | 0.694815             | 0.733333        |
+| Sub-Saharan Africa          | 0.892953             | 0.892061        |
+| Western Europe              | 0.720167             | 0.754533        |
+
+
+With this prediction task completed, we want to fulfill one of the goals of this prediction task: can we predict the terrorist group of attacks where the group is 'unknown'? In the table below we have the number of attacks if which the responsibility of the attack is 'Unknown' and we can see that in the Middle East & North Africa is the region with the higher number of attacks:
+
+-- table with the missing values
+
+Given this information, we decided to try to predict the responsibility of these attacks, as X% of the attacks in this region don't have any responsibility claimed yet.
+
+-- table with this info and the most frequent groups in the region
+
+The results:
+-- table with results
+
+
+The most frequent groups
 
 # 3 - World bank dataset
 
 In order to add some demographic data to our dataset, we found data concerning the number of people living in a country, the fuel imports and also the national income. The data we found is provided by World Bank. For the purpose of our work, we subselected the information between 1970 and 2015. Concerning this new features we tried to improve the model in the task of number of kills prediction, as we already explained in the chapter 1.
 
-With this new dataset we tried a new prediction task. We want to understand which features contribute more for the number of terrorist attacks in a country. For this precition task we used as features:
+With this new dataset we tried a new prediction task. We want to understand which features contribute more for the number of terrorist attacks in a country. For this prediction task we used as features:
 
 - Year
 - country name
