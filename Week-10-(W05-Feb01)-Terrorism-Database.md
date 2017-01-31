@@ -193,7 +193,7 @@ Indeed, after removing the other not selected features (income and population) t
 
 # 4 - Weekly Presentation
 
-...
+https://docs.google.com/presentation/d/1yvVxcnDlVI-MIBIPhlDqLBR9q2qxFCbE-iUmk1Cuhu4/edit?usp=sharing
 
 # 5 - Perceived Feedback
 
