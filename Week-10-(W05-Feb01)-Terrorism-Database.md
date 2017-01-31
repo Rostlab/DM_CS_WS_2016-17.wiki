@@ -49,7 +49,7 @@ During the previous week we studied how the accuracy of our classifier varied wh
 
 In the table below we can see the comparison regarding the test set accuracy and the validation set accuracy (the latter one was the one used to select the number of terrorist groups (classes). We excluded the 4 regions covered in the previous wiki entry ("Australasia & Oceania", "Eastern Europe", "Central Asia" and "East Asia) in further analysis because these regions had a low number of attacks.
 
-| Region                      | Accuracy (validatio) | Accuracy (test) |
+| Region                      | Accuracy (validation)| Accuracy (test) |
 |-----------------------------|----------------------|-----------------|
 | Central America & Caribbean | 0.837662             | 0.800259        |
 | Middle East & North Africa  | 0.760121             | 0.778852        |
