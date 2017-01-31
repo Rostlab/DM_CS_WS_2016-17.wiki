@@ -105,8 +105,7 @@ The table below represents the top 10 terrorist attacks with higher percentages 
 | Armed Islamic Group (GIA)                   | 0.023362                                         |
 | Hamas (Islamic Resistance Movement)         | 0.020011                                         |
 
-
-The most frequent groups
+It is possible to notice that our model predicts that 50% of the attacks with 'Unknown' responsibility were either conducted by the Islamic State or Al-Qaida: two of the groups higher number of attacks in the region.
 
 # 3 - World bank dataset
 
