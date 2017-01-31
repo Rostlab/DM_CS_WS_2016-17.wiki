@@ -20,3 +20,6 @@ Since we have very few white chocolate items in our database, multiplying them m
 * recall: 1.0
 * precision:  0.99
 * f1_score:  0.99
+
+This result looks to good to be true, and it is. We checked our test set and our training set and found that all items in the test set were also present in the training set - so the algorithm didn't actually find any new items, it just recognized the ones it was trained with.
+
