@@ -63,14 +63,47 @@ In the table below we can see the comparison regarding the test set accuracy and
 
 With this prediction task completed, we want to fulfill one of the goals of this prediction task: can we predict the terrorist group of attacks where the group is 'unknown'? In the table below we have the number of attacks if which the responsibility of the attack is 'Unknown' and we can see that in the Middle East & North Africa is the region with the higher number of attacks:
 
--- table with the missing values
+| Region                      | Number of attacks without responsibility |
+|-----------------------------|------------------------------------------|
+| Middle East & North Africa  | 21488                                    |
+| South Asia                  | 16534                                    |
+| South America               | 4814                                     |
+| Southeast Asia              | 4336                                     |
+| Western Europe              | 4304                                     |
+| Sub-Saharan Africa          | 4222                                     |
+| Central America & Caribbean | 2807                                     |
+| Eastern Europe              | 2585                                     |
+| North America               | 656                                      |
+| East Asia                   | 393                                      |
+| Central Asia                | 348                                      |
+| Australasia & Oceania       | 135                                      |
 
-Given this information, we decided to try to predict the responsibility of these attacks, as X% of the attacks in this region don't have any responsibility claimed yet.
+Given this information, we decided to try to predict the responsibility of these attacks, as 72% of the attacks in this region don't have any responsibility claimed yet. The table below represents the top 5 groups with higher percentage of attacks in this region:
 
--- table with this info and the most frequent groups in the region
+| Group name                                  | Percentage of attacks |
+|---------------------------------------------|-----------------------|
+| _Unknown_                                   | 0.721994              |
+| Islamic State of Iraq and the Levant (ISIL) | 0.079699              |
+| Kurdistan Workers' Party (PKK)              | 0.037430              |
+| Al-Qaida in Iraq                            | 0.019488              |
+| Al-Qaida in the Arabian Peninsula (AQAP)    | 0.017808              |
+| Hamas (Islamic Resistance Movement)         | 0.010517              |
+| ...                                         | ...                   |
 
-The results:
--- table with results
+The table below represents the top 10 terrorist attacks with higher percentages of predicted attacks with our model (this percentages are related to the attacks with 'Unknown' responsibility):
+
+| Group name                                  | Percentage of attacks predicted from the unknown |
+|---------------------------------------------|--------------------------------------------------|
+| Islamic State of Iraq and the Levant (ISIL) | 0.313105                                         |
+| Al-Qaida in Iraq                            | 0.216121                                         |
+| Islamic State of Iraq (ISI)                 | 0.103174                                         |
+| Kurdistan Workers' Party (PKK)              | 0.042349                                         |
+| Al-Qaida in the Arabian Peninsula (AQAP)    | 0.034298                                         |
+| Hezbollah                                   | 0.031087                                         |
+| Sinai Province of the Islamic State         | 0.024944                                         |
+| Tripoli Province of the Islamic State       | 0.023501                                         |
+| Armed Islamic Group (GIA)                   | 0.023362                                         |
+| Hamas (Islamic Resistance Movement)         | 0.020011                                         |
 
 
 The most frequent groups
