@@ -104,6 +104,7 @@ The table below represents the top 10 terrorist attacks with higher percentages 
 | Tripoli Province of the Islamic State       | 0.023501                                         |
 | Armed Islamic Group (GIA)                   | 0.023362                                         |
 | Hamas (Islamic Resistance Movement)         | 0.020011                                         |
+| ... | ... |
 
 It is possible to notice that our model predicts that 50% of the attacks with 'Unknown' responsibility were either conducted by the Islamic State or Al-Qaida: two of the groups higher number of attacks in the region.
 
