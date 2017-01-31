@@ -4,9 +4,11 @@ We worked on improving our white chocolate prediction by removing non-white-choc
 
 # 1 - Improving White Chocolate Prediction
 
+Last week we tried to predict white chocolate and failed miserably with an f1-score of about 0.23. We wanted to improve our prediction this week. 
+
 ## 1.1 - Removing non-white-chocolate items
 
-Last week we tried to predict white chocolate and failed miserably with an f1-score of about 0.23. We wanted to improve our prediction this week. First we tried randomly removing items that aren't white chocolate from the database before training our forest. All of the following values were calculated several times so one lucky/unlucky set of random removals doesn't trick us.
+First we tried randomly removing items that aren't white chocolate from the database before training our forest. All of the following values were calculated several times so one lucky/unlucky set of random removals doesn't trick us.
 
 We started by randomly removing 1/50 of non-white-chocolate items, which made very little difference to our prediction quality. We achieved an f1-score of about 0.22 (~0.01 worse than before). Next we tried removing more items, up until we removed 1/10 non-white-chocolate items. This made our f1-score even worse, ending up at 0.09 with very low recall of 0.05 and 0.5 precision. 
 
