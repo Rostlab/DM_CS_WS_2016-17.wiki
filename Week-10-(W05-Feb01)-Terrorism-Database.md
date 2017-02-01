@@ -9,6 +9,10 @@ In this week we continued the predictive phase of our work. The main conclusions
 
 ## Index 
 ###[**1 - Number of kills prediction**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(W05-Feb01)-Terrorism-Database#1---number-of-kills-prediction-1)
+###[**2 - Terrorist group prediction**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(W05-Feb01)-Terrorism-Database#2---terrorist-group-prediction-1)
+###[**3 - World bank dataset**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(W05-Feb01)-Terrorism-Database#3---world-bank-dataset-1)
+###[**4 - Weekly Presentation**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(W05-Feb01)-Terrorism-Database#4---weekly-presentation-1)
+###[**5 - Perceived Feedback**](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(W05-Feb01)-Terrorism-Database#5---perceived-feedback-1)
 
 # 1 - Number of kills prediction
 
