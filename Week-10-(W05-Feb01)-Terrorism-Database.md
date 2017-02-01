@@ -3,7 +3,7 @@ In this week we continued the predictive phase of our work. The main conclusions
 
 - We were able to achieve good results in the terrorist group prediction task and with our model we concluded that 50% of the attacks in the Middle East may been conducted by ISIS and Al-Qaida.
 
-# Wiki status: still being written
+# Wiki status: Concluded
 
 # Weekly work 
 
