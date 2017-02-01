@@ -58,7 +58,7 @@ The Global Terrorism Database provides a set of instances/features that describe
   * We discover a dataset for demographic data that can help us in the prediction tasks.
 
 * [[Week 10 (W05 Feb01) Terrorism Database]] -- Main findings:
-  * 
+  * We were able to achieve good results in the terrorist group prediction task and with our model we concluded that 50% of the attacks in the Middle East may been conducted by ISIS and Al-Qaida.
 
 ## Long Description
 
