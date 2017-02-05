@@ -71,6 +71,11 @@ https://github.com/brosequartz/GoogleNGramDataset
 * Categorization: prediction of play given several lines
 * Downlading and cleaning: New try with use of python csv reader instead of python pandas library
 
+[[Week 10 W5 24.01. 1.02. Google's N Grams]] --Summary:
+* Downloaing and Cleaning: Strategy working.
+* Play writing: Multiple plays written.
+* Categorization: Categorization of the newly written plays
+* Word Prediction: Development of a GUI that predicts successor
 
 ## Long Description
 
