@@ -13,8 +13,9 @@ N-gram models can be used for various tasks such as spelling correction, text re
 In this course the team will work on the British English Version 2 Uni- and Bigram sub-dataset of the Google N-Gram database to.
 This dataset will be combined with a dataset that lists all dialogues of Shakespeare. 
 
-The python scripts of this project can be found here: 
-https://github.com/brosequartz/GoogleNGramDataset
+The final python scripts of this project can be found here:
+ 
+https://github.com/ImkeHelene/NGrams_Final_Repo
 
 
 ## Prediction / Description Goals
