@@ -54,6 +54,6 @@ Apart from a few outliers, most of the agents are located in and around the cent
 * property_report_url
 
 ## Dataset cleanup
-* The textual descriptions was present in html format. And since the tags would not have really served any actual purpose for data mining, the data was cleaned up and all html tags removed. This way there is now relatively lesser content to go over, improves readability and lowers chances of errors due to irrelevant text presence.
-* around 1700 agents/offices in total were responsible for listing all of the listings in the dataset.
+* The textual descriptions were present in html format. Since the tags would not have really served any actual purpose for the data mining, the data was cleaned up and all html tags were removed. This way there is now relatively lesser content to go over, improves readability and lowers chances of errors due to irrelevant text presence.
+* around 1700 agents/offices in total were responsible for all of the listings in the dataset.
 
