@@ -4,10 +4,23 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 
 ## Content
 
-1. [Stop and search probability](#predicting-number-of-crimes)
-2. [Outlier detection](#outlier-detection)
+1. [Stop and search probability](#stop-and-search-probability)
+2. [Stop and search probability](#stop-and-search-probability)
 3. [Update for the UK Police](#update-for-the-uk-police)
 4. [Preparing the data for stop and search predictions](#preparing-the-data-for-stop-and-search-predictions)
 
+#Work in progress
+
 ***
-## Predicting Number of Crimes
+## Stop and search probability
+This week we compared the probability of people in different age-ranges and with various ethnicities to get stopped and searched.
+
+###Data preparation
+
+Doing s&s research using MSOA was not possible, because the data was too sparse. We therefore came with another more creative approach. We looked closely to the s&s data by drawing it on a map as you can see below. While observing we came to the conclusion that we should cluster the data to a bigger granularity.We have chosen for this analysis the 5 biggest cities in the UK that we have the most data about. We aggregated the s&s data in this cities using LSOAs and removed the rest of it. 
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/stop_and_search_by_MSOA.png)
+
+Next, we found out the demographic data in those cities by aggregating using LSOAs, as we did with the s&s data.
+
+
