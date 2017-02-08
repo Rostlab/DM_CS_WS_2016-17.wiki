@@ -2,8 +2,6 @@
 
 Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
 
-[Slides](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/raw/master/wiki/week-01/week-01.pdf)
-
 ## Content
 
 1. [Dataset - General Information](#dataset---general-information)
@@ -134,6 +132,8 @@ ___
 * Write the python script for finding the nearest Stop&Search tuples
 * Further investigation of the possibility of including Neighborhood statistics using LSOAs in the final table
 * Further investigation of the possibility of including Points of Interest (POI) information in the final table 
+
+[Link to presentation](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/raw/master/wiki/week-01/week-01.pdf)
 
 ## Sources
 
