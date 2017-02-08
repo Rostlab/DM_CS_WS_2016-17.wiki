@@ -32,7 +32,7 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 7 - Conclusions
 
-* Temperature rise is not taking place locally, but globally. Even if specific countries do not emit high amounts of emissions their temperature is equally affected by global emissions
+* Temperature rise is not taking place locally, but globally. Even if specific countries do not emit high amounts of emissions their temperature is equally affected by global emissions. [case studies: both Austria and USA are affected]
 
 * Northern Hemisphere is warming faster due to heat transport from oceans in the south
 
@@ -45,6 +45,8 @@ For our final week, we concentrated all of our data analysis from previous weeks
 * There is a positive correlation between emissions and temperature rise
 
 * Emissions are rising and so will the temperature (40 years cause-effect)
+
+* We predicted 1 degree Celsius of rise in temperature on average by 2067
 
 * Predicting temperature in the future based on environmental and climate factors is complex and rather theoretical due to  the unpredictable cause-effect and concept drift phenomenon
 
