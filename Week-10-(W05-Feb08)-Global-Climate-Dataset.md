@@ -218,6 +218,7 @@ Zimbabwe
 
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593778_1472215389456825_160012595_o.png)
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593821_1472223166122714_359742481_o.png)
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16651012_1472223146122716_247046214_o.png)
 ## 7 - Prediction of temperature
 <p align="justify">
 **Regression Methods used**
