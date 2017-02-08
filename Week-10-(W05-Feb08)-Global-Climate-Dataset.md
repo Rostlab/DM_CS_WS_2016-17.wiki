@@ -44,6 +44,8 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 * There is a positive correlation between emissions and temperature rise
 
+* There is also a positive correlation between emissions and some other environmental variables, implying the reasons behind their increase
+
 * Emissions are rising and so will the temperature (40 years cause-effect)
 
 * We predicted temperature rise of 1 degree Celsius on average by 2067
