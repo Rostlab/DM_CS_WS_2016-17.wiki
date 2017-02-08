@@ -78,7 +78,143 @@ Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_mode
 **Errors**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(2).jpg)
 
-**Variables Predicted globally over the years**
+**Variables Predicted globally over the years** 
+Countries are aggregated together to see global impact(total countries included 134)
+Angola
+Albania
+United Arab Emirates
+Argentina
+Armenia
+Australia
+Austria
+Azerbaijan
+Belgium
+Benin
+Bangladesh
+Bulgaria
+Bahrain
+Bosnia and Herzegovina
+Belarus
+Bolivia
+Brazil
+Brunei Darussalam
+Botswana
+Canada
+Switzerland
+Chile
+China
+Cote d'Ivoire
+Cameroon
+Congo, Rep.
+Colombia
+Costa Rica
+Cuba
+Cyprus
+Czech Republic
+Germany
+Denmark
+Dominican Republic
+Algeria
+Ecuador
+Egypt, Arab Rep.
+Eritrea
+Spain
+Estonia
+Ethiopia
+Finland
+France
+Gabon
+United Kingdom
+Georgia
+Ghana
+Gibraltar
+Greece
+Guatemala
+Hong Kong SAR, China
+Honduras
+Croatia
+Haiti
+Hungary
+Indonesia
+India
+Ireland
+Iran, Islamic Rep.
+Iraq
+Iceland
+Israel
+Italy
+Jamaica
+Jordan
+Japan
+Kazakhstan
+Kenya
+Kyrgyz Republic
+Cambodia
+Korea, Rep.
+Kuwait
+Lebanon
+Libya
+Sri Lanka
+Lithuania
+Luxembourg
+Latvia
+Morocco
+Moldova
+Mexico
+Macedonia, FYR
+Malta
+Myanmar
+Mongolia
+Mozambique
+Malaysia
+Namibia
+Nigeria
+Nicaragua
+Netherlands
+Norway
+Nepal
+New Zealand
+Oman
+Pakistan
+Panama
+Peru
+Philippines
+Poland
+Korea, Dem. Peopleâ€™s Rep.
+Portugal
+Paraguay
+Qatar
+Romania
+Russian Federation
+Saudi Arabia
+Sudan
+Senegal
+Singapore
+El Salvador
+Slovak Republic
+Slovenia
+Sweden
+Syrian Arab Republic
+Togo
+Thailand
+Tajikistan
+Turkmenistan
+Trinidad and Tobago
+Tunisia
+Turkey
+Tanzania
+Ukraine
+Uruguay
+United States
+Uzbekistan
+Venezuela, RB
+Vietnam
+Yemen, Rep.
+South Africa
+Congo, Dem. Rep.
+Zambia
+Zimbabwe
+
 
 
 ## 7 - Prediction of temperature
