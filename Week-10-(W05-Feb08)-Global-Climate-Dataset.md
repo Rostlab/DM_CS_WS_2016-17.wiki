@@ -76,8 +76,11 @@ Algorithm used for Training: Levenberg Marquardt
 Number of hidden neurons: 10
 
 Number of Delays: 2
- **Errors in methodology used**
+ 
+**Errors in methodology used**
 ![Errors ](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(1).jpg)
+
+**Tavg rise in Austria**
 
 ## 8 - Conclusions
 
