@@ -28,6 +28,174 @@ To remind you of work flow we present below a graph showing our procedure and st
 
 ![https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png](https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png)
 
+To see Climate Change(Temperature Rise) Globally , We have Plotted Maps For Average Temperature (Celsius) for  year 1960 and 2016 for all the Countries.
+
+Average Temperature of Countries(1960)
+![Average Temperature (Celsius)(1960)](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%2011.32.12%20AM.png)
+
+Average Temperature of Countries(2016)
+![Average Temperature Of Countries (2016)](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%2011.32.25%20AM.png)
+     
+
+This Maps clearly shows the Climate Change(Rise in Temperature) 
+For Example  
+
+United States (1960) = 11.5 C    
+
+United States (2016) = 12.7 C   
+
+Russia (1960) = -6 C   
+
+Russia (2016) = -2.3 C   
+
+Canada (1960) = -4.4 C   
+
+Canada (2016) = -1.6 C   
+
+
+
+
+Average Warming From 1960 - 2016 
+![Average Warming Per Century](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%203.36.16%20PM.png)
+
+   * Northern Hemisphere is warming faster due to heat transport from oceans in the south  
+
+Factors Contributing For Temperature Change  
+
+* Greenhouse gases shows positive correlation with Temperature Rise   
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.21.18%20PM.png)  
+
+
+The Major Released Greenhouse Gas Globally by percentage  
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.23.28%20PM.png)
+
+    * Major Released Gas is - Carbon Dioxide (Co2) = 51%  
+
+
+Countries Contributed Abundantly For Co2 is shown below in Map and Pie Chart  
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.28.44%20PM.png)  
+
+    * Major Contributors For Co2 are - China, United States, India, Germany, Russia, Brazil.  
+
+Countries Contributed Abundantly For Methane is shown below in Map and Pie Chart  
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.31.50%20PM.png)  
+
+    * Major Contributors For Methane are - China, United States, India, Russia.  
+
+
+Countries Contributed Abundantly For Nitrous Oxide is shown below in Map and Pie Chart  
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.34.01%20PM.png)  
+
+    * Major Contributors For Nitrous Oxide are - China, United States, India, Russia.  
+
+
+Sources For The release Of Co2  
+
+ * First we correlated all the available variables with Co2.The variables which have shown positive correlation  
+   are further grouped into specific variable for example Electricity production from coal and Electricity 
+   production from nuclear source are grouped into one variable called Electricity.  
+
+ * The below mentioned features are major sources for the emission of Co2  
+
+ ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.40.14%20PM.png)
+
+Major Sources For The Emission Of Co2 is shown in below Pie Charts 
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.43.46%20PM.png)  
+
+  * China   
+
+      1. Electricity - 52% 
+      2. Manufacturing Industries and Construction- 32%
+  * India  
+
+     1. Electricity - 40% 
+     2. Agriculture - 23%
+  * Germany  
+
+     1. Energy - 40 % 
+     2. Industry,Agriculture - 32%
+  * United States  
+
+     1. Electricity - 50% 
+     2. Transportation - 29%   
+
+ 
+Reasons For the Use of Major Sources For Co2 -  
+
+* China :   
+
+  1. 73 percent of Electricity in china is produced using Coal.
+  2. China is a World Manufacturer for example China produces world's 80% of Air conditioners , 70% of mobile   
+     phones.
+
+* India :   
+
+  1. India is Facing Massive Power Shortage, Around 30 percent of Population still don't have access.
+  2. India has 4th largest reservoir of Coal and produces 66 percent of Electricity from Coal.
+
+* Germany :   
+
+  1. In 2007, Germany was hugely dependent on Coal, Nuclear for Energy but it has declined the use coal and    
+     invested in renewable Energy but in 2011 Merkel's shuts down 7 nuclear reactor out of 17.
+ 
+* United States :   
+
+  1. United States Energy sector is largely hold by private companies for example Koch Companies uses abundantly 
+     fossil fuels to run Business.
+  2. Climate Change bill didn't pass in United States congress, Because 131 members of Congress denied Climate 
+     Change, From which 38 are senate members, who are also members of American For Prosperity which get highly   
+     funded by Koch Brothers.  
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%209.08.13%20PM.png)  
+
+
+
+Major Sources For The Emission Of Methane is shown in below Pie Charts   
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%209.10.33%20PM.png)  
+  
+
+* China   
+
+  1. Coal - 31% 
+  2. Agriculture Farming - 26%
+* India  
+
+  1. Coal - 39% 
+  2. Agriculture Farming - 32%  
+
+* Germany  
+
+  1. Agriculture Farming - 53 % 
+  2. Waste Water Treatment - 22%  
+
+* United States
+  1. Natural Gas and Petroleum - 35% 
+  2. Agriculture Farming- 31%  
+
+
+Major Sources For The Emission Of Methane is shown in below Pie Charts   
+
+![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%209.15.55%20PM.png)  
+
+* India  
+
+  1. Transport - 69% 
+
+* Germany  
+
+  1. Transport - 53 % 
+
+* United States  
+
+  1. Agriculture Soil Management - 84% 
+  
+
 
 ## 4 - Assumptions
 
