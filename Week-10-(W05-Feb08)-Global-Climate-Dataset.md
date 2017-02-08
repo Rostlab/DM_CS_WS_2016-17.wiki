@@ -72,6 +72,8 @@ Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_mode
 **Errors**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(2).jpg)
 
+**Variables Predicted globally over the years**
+
 
 ## 7 - Prediction of temperature
 <p align="justify">
