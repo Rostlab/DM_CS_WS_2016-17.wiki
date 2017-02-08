@@ -79,7 +79,7 @@ Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_mode
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(2).jpg)
 
 **Variables Predicted globally over the years** 
-Countries are aggregated together to see global impact(total countries included 134)
+Countries are aggregated together to see global impact(total countries included 115/196)
 
 Angola
 Albania
