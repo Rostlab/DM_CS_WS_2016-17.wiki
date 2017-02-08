@@ -19,12 +19,15 @@
 * Features: 82
 * Source Date: 1960 - 2015
 
-## 3 - Prediction of emissions over the years
+## 3 - Collective Analysis of our work
 
-## 4 - Prediction of average temperature rise based on emissions
+## 4 - Prediction of emissions
 
+## 5 - Prediction of environmental variables
 
-## 5 - Prediction of country temperatures over the years
+## 6 - Prediction of temperature
+
+## 7 - Conclusions
 
 ## 8 - Presentation Link
 [https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit#slide=id.g20d3887391_0_4](https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit#slide=id.g20d3887391_0_4)
