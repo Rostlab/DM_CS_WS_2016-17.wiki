@@ -80,6 +80,7 @@ Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_mode
 
 **Variables Predicted globally over the years** 
 Countries are aggregated together to see global impact(total countries included 134)
+
 Angola
 Albania
 United Arab Emirates
@@ -215,7 +216,7 @@ Congo, Dem. Rep.
 Zambia
 Zimbabwe
 
-
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593778_1472215389456825_160012595_o.png)
 
 ## 7 - Prediction of temperature
 <p align="justify">
