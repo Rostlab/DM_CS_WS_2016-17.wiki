@@ -32,7 +32,7 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 7 - Conclusions
 
-* Temperature rise is not taking place locally, but globally
+* Temperature rise is not taking place locally, but globally. Even if specific countries do not emit high amounts of emissions their temperature is equally affected by global emissions
 
 * Northern Hemisphere is warming faster due to heat transport from oceans in the south
 
