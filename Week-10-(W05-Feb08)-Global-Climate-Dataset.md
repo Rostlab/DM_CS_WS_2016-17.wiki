@@ -35,13 +35,20 @@ For our final week, we concentrated all of our data analysis from previous weeks
 ## 6 - Prediction of environmental variables
 
 ## 7 - Prediction of temperature
-Regression Methods used
-** PLSR(Principal Least Square Regression Method)**
+** Regression Methods used **
+
+* PLSR(Principal Least Square Regression Method)**
+
 Description- Visit the link
+
 https://en.wikipedia.org/wiki/Partial_least_squares_regression
-** PCR(Principal component Regression **
+
+*  PCR(Principal component Regression  **
+
 Description->visit the link
+
 https://en.wikipedia.org/wiki/Principal_component_regression
+
 ** Methodologies used**
  
 
