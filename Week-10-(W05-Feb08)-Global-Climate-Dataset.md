@@ -49,7 +49,17 @@ Description->visit the link
 
 https://en.wikipedia.org/wiki/Principal_component_regression
 
-** Methodologies used**
+* Neural Network
+
+X(t): Input Matrix > Emissions
+
+y(t): Target > Temperature
+
+Algorithm used for Training: Levenberg Marquardt
+
+Number of hidden neurons: 10
+
+Number of Delays: 2
  
 
 
