@@ -21,6 +21,16 @@ Doing s&s research using MSOA was not possible, because the data was too sparse.
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/stop_and_search_by_MSOA.png)
 
-Next, we found out the demographic data in those cities by aggregating using LSOAs, as we did with the s&s data.
+Next, we got the demographic data in those cities by aggregating using LSOAs, as we did with the s&s data.
 
+###Analyzing the data
 
+The approach we used is to compare the distribution of the demographic data with the distribution of the s&s data. In the picture below you can see the demographic distribution by ethnicity. 
+
+![](picturelink demographic ethnicity)
+
+The next picture describes distribution of the s&s data by ethnicity. Here we can see that for instance in london we have more black stop and searches although the amount of blacks is much smaller compared to the amount of whites. 
+
+![](picturelink s&s ethnicity)
+
+By comparing the two pictures it can be seen that the distributions are similar. However, to observe the order of magnitude we normalized the diagrams. The figure below is the normalized number of s&s pro 10000
