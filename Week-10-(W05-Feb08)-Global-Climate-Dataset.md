@@ -36,7 +36,7 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 * Northern Hemisphere is warming faster due to heat transport from oceans in the south
 
-* Warming of the planet is already apparent
+* Warming of the planet is already apparent | 2-3 degrees Celsius on average per century
 
 * The biggest countries with high development contribute most to the climate change
 
