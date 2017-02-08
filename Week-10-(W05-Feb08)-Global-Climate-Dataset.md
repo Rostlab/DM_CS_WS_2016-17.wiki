@@ -31,14 +31,21 @@ For our final week, we concentrated all of our data analysis from previous weeks
 ## 6 - Prediction of temperature
 
 ## 7 - Conclusions
-**               **
+
 *Temperature rise is not taking place locally, but globally
+
 *Northern Hemisphere is warming faster due to heat transport from oceans in the south
+
 *Warming of the planet is already apparent
+
 *The biggest countries with high development contribute most to the climate change
+
 *CO2 is the major contributing factor
+
 *There is a positive correlation between emissions and temperature rise
+
 *Emissions are rising and so will the temperature (40 years cause-effect)
+
 *Predicting temperature in the future based on environmental and climate factors is complex and rather theoretical due to  the unpredictable cause-effect and concept drift phenomenon
 
 ## 8 - Presentation Link
