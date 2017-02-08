@@ -36,9 +36,14 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 7 - Prediction of temperature
 Regression Methods used
-<div align="center"><br><img src="http://i.imgur.com/IZw8tiC.png" width = "800"/> <br></div>
-<div align="center"><br><img src="http://i.imgur.com/kSpXfPA.png" width = "800"/> <br></div>
-<div align="center"><br><img src="http://i.imgur.com/YGEh7Cc.png" width = "800"/> <br></div>
+** PLSR(Principal Least Square Regression Method)**
+Description- Visit the link
+https://en.wikipedia.org/wiki/Partial_least_squares_regression
+** PCR(Principal component Regression **
+Description->visit the link
+https://en.wikipedia.org/wiki/Principal_component_regression
+** Methodologies used**
+ 
 
 
 ## 8 - Conclusions
