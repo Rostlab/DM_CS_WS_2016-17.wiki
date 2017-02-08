@@ -69,6 +69,9 @@ In addition to the findings above, we were interested in determining a timeframe
 * AutoRegression Moving Average
 Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model
 
+**Errors**
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(2).jpg)
+
 
 ## 7 - Prediction of temperature
 <p align="justify">
