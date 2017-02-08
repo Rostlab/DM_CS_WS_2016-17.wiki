@@ -2,8 +2,6 @@
 
 Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes-in-the-UK---Glossary]]. If anything is missing, please just create an issue or write us an email and we will add it.
 
-[Slides](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/raw/master/wiki/week-02/week-02.pdf)
-
 ## Content
 
 1. [Summary](#summary)
@@ -119,6 +117,8 @@ ___
 * Implement an informative visualization approach
 
 ## Links and Sources
+
+[Link to presentation](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/raw/master/wiki/week-02/week-02.pdf)
 
 [1] http://www.pocketgpsworld.com/modules.php?name=POIs 
 
