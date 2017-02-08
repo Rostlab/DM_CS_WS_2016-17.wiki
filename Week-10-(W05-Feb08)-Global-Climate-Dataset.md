@@ -29,6 +29,11 @@ For our final week, we concentrated all of our data analysis from previous weeks
 ## 5 - Prediction of environmental variables
 
 ## 6 - Prediction of temperature
+Regression Methods used
+<div align="center"><br><img src="http://i.imgur.com/IZw8tiC.png" width = "800"/> <br></div>
+<div align="center"><br><img src="http://i.imgur.com/kSpXfPA.png" width = "800"/> <br></div>
+<div align="center"><br><img src="http://i.imgur.com/YGEh7Cc.png" width = "800"/> <br></div>
+
 
 ## 7 - Conclusions
 
