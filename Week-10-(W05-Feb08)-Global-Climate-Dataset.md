@@ -24,7 +24,13 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 3 - Collective Analysis of our work
 
+To remind you of work flow we present below a graph showing our procedure and steps from our datasets to the prediction. More details about the steps of Data and Pre-Processing as well as Model are presented in the previous weeks of the wiki. First we start with our 2 main datasets, which we clean them, remove outliers, filter them and select specific features that are in our interest. Then we employ different models for each purpose such as polynomial regression model, auto-regression with moving average and neural network. Our goals are to predict emissions, contributors, effect, sources and most importantly temperature rise.
+
+![https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png](https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png)
+
+
 ## 4 - Assumptions
+
 * We assume a worst-case scenario in our predictions
 * For emissions we take into consideration the biggest contributors and a 20% of the global emissions
 * Emissions affect locations uniformly (no distance factor taken into account)
