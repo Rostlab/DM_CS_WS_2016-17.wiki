@@ -215,10 +215,13 @@ South Africa
 Congo, Dem. Rep.
 Zambia
 Zimbabwe
+ 
+
+We have tried to take only these 115 countries instead of 196 because they are the major contributor to the impact of these variables on emissions over the years.What we see in these graphs is that variable such as Energy consumption(through non-renewable sources) is rising over the predicted years exponentially, which shows an alarming situation as it may proclaim heavy dependence on non-renewable sources and emissions of greenhouse gasses.
+
+We tried prediction similarly for other variables such as population, Forested area, Agriculture, and ease of doing business and got similar results contributing to increase in emissions in worst case scenerio.
 
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593778_1472215389456825_160012595_o.png)
-![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593821_1472223166122714_359742481_o.png)
-![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16651012_1472223146122716_247046214_o.png)
 ## 7 - Prediction of temperature
 <p align="justify">
 **Regression Methods used**
