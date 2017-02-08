@@ -63,6 +63,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * PLSR for predicting the average temperature rise - emissions
   * Auto-Regression for time series for predicting temperature - years
 
+* [[Week 10 (W05 Feb08) Global Climate Dataset]] -- Main findings:
+
+
 
 ## Long Description
 
