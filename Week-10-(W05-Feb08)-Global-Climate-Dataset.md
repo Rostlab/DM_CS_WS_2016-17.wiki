@@ -219,8 +219,10 @@ Zimbabwe
 
 We have tried to take only these 115 countries instead of 196 because they are the major contributor to the impact of these variables on emissions over the years.What we see in these graphs is that variable such as Energy consumption(through non-renewable sources) is rising over the predicted years exponentially, which shows an alarming situation as it may proclaim heavy dependence on non-renewable sources and emissions of greenhouse gasses.
 
-We tried prediction similarly for other variables such as population, Forested area, Agriculture, and ease of doing business and got similar results contributing to increase in emissions in worst case scenerio.
+We tried prediction similarly for other variables such as population, Forested area, Agriculture, and got similar results contributing to an increase in emissions in worst case scenario.Usually, big countries like China, USA(main emission contributor) showed an increase in population over the years except India which showed a bit decline.Other developed European countries and east Asian countries (Japan, South Korea)showed decline in the population over the years. 
+For Agriculture too USA, Germany, India showed increase in Agriculture contribution compared to other countries.
 
+For forested area most countries showed increase in forestration except India and USA 
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593778_1472215389456825_160012595_o.png)
 ## 7 - Prediction of temperature
 <p align="justify">
