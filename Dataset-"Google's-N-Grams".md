@@ -17,6 +17,9 @@ The final python scripts of this project can be found here:
  
 https://github.com/ImkeHelene/NGrams_Final_Repo
 
+Final Presentation:
+https://prezi.com/jqgsfldqk6jh/google039s-n-grams-dataset/
+
 
 ## Prediction / Description Goals
 1. How did diction change over the years?
