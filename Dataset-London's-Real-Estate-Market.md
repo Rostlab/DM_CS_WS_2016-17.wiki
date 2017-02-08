@@ -72,3 +72,8 @@ The dataset would provide information about an object's (not final):
 
 * Edit 19/11/2016
 The final dataset can be found here as CSV and Sqlite: https://drive.google.com/open?id=0B2WhEEEx5z8zcmt6dXViTS11Sk0
+
+### Final Presentation
+
+The final presentation can be found here:
+https://github.com/carockets/DataMiningLondonRE/blob/master/London%20RE%20Final%20Presentation.pdf
