@@ -11,14 +11,16 @@ For our final week, we concentrated all of our data analysis from previous weeks
 * Format: .dly files (Complete Works Wordprocessing Template)
 * Size: 26.5 GB
 * Features: 46
-* Source Date: 1763 - 2015
+* Source Date: 1763 - 2016
+* Missing values: 43.9%
 
 **World Bank (WB) : Complementary Dataset**
 * Number of files: 1
 * Format: .csv
 * Size: ~15 MB
 * Features: 82
-* Source Date: 1960 - 2015
+* Source Date: 1960 - 2016
+* Missing values: 49.2%
 
 ## 3 - Collective Analysis of our work
 
