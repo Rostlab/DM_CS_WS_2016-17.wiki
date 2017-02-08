@@ -52,7 +52,7 @@ Canada (1960) = -4.4 C
 
 Canada (2016) = -1.6 C   
 
-
+Here, individually each country shows different amount of Tavg increase like Russia shows 3.7degree, US shows 1.2degree, Canada shows 2.8 but globally it has been found out that overall for the entire world temperature rise is around 2 degrees in 100 years. Individual countries may show variation in temperature rise because of external factors affecting that region for example available area, closeness to the water bodies, exposure to pollution level ,etc so all countries over the world will not show same temperature rise but globally for the whole world it has been found out that temperature rises 2 degree in 100 years from past data.
 
 
 Average Warming From 1960 - 2016 
