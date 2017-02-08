@@ -53,7 +53,7 @@ For our final week, we concentrated all of our data analysis from previous weeks
 * Predicting temperature in the future based on environmental and climate factors is complex and rather theoretical due to  the unpredictable cause-effect and concept drift phenomenon
 
 ## 8 - Presentation Link
-[https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit#slide=id.g20d3887391_0_4](https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit#slide=id.g20d3887391_0_4)
+[https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit?usp=sharing](https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit?usp=sharing)
 
 ## References
 1. Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview 
