@@ -64,7 +64,9 @@ The Daily Global Climate Dataset contains meteorological element from 1763 to 20
   * Auto-Regression for time series for predicting temperature - years
 
 * [[Week 10 (W05 Feb08) Global Climate Dataset]] -- Main findings:
-
+  * Biggest contributors [China, USA, Russia, Brazil, Germany, India], sources and reasons of emissions
+  * Emissions rise more than 40 times by 2067, lifetime effect of emissions in atmosphere
+  * Temperature rise by ~1 degrees Celsius by 2067
 
 
 ## Long Description
