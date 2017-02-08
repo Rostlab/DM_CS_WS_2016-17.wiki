@@ -24,18 +24,24 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 3 - Collective Analysis of our work
 
-## 4 - Prediction of emissions
+## 4 - Assumptions
+* We assume a worst-case scenario in our predictions
+* For emissions we take into consideration the biggest contributors and a 20% of the global emissions
+* Emissions affect locations uniformly (no distance factor taken into account)
+* 50% of emissions travel in the atmosphere, rest is absorbed
 
-## 5 - Prediction of environmental variables
+## 5 - Prediction of emissions
 
-## 6 - Prediction of temperature
+## 6 - Prediction of environmental variables
+
+## 7 - Prediction of temperature
 Regression Methods used
 <div align="center"><br><img src="http://i.imgur.com/IZw8tiC.png" width = "800"/> <br></div>
 <div align="center"><br><img src="http://i.imgur.com/kSpXfPA.png" width = "800"/> <br></div>
 <div align="center"><br><img src="http://i.imgur.com/YGEh7Cc.png" width = "800"/> <br></div>
 
 
-## 7 - Conclusions
+## 8 - Conclusions
 
 * Temperature rise is not taking place locally, but globally. Even if specific countries do not emit high amounts of emissions their temperature is equally affected by global emissions. [case studies: both Austria and USA are affected]
 
@@ -57,7 +63,7 @@ Regression Methods used
 
 * Predicting temperature in the future based on environmental and climate factors is complex and rather theoretical due to  the unpredictable cause-effect and concept drift phenomenon
 
-## 8 - Presentation Link
+## 9 - Presentation Link
 [https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit?usp=sharing](https://docs.google.com/presentation/d/1Oa9Ndtjd9ca7AzX3M_u1KBwyLaVx-AA5h8u7gwU2Ywg/edit?usp=sharing)
 
 ## References
