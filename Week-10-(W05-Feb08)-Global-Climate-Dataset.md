@@ -83,6 +83,8 @@ Number of Delays: 2
 **Tavg rise in Austria**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16586488_1471858156159215_1708393780_o.png)
 
+**Tavg rise in USA**
+
 ## 8 - Conclusions
 
 * Temperature rise is not taking place locally, but globally. Even if specific countries do not emit high amounts of emissions their temperature is equally affected by global emissions. [case studies: both Austria and USA are affected]
