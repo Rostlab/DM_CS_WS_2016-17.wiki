@@ -32,6 +32,21 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 5 - Prediction of emissions
 
+In order to estimate the emissions in the future, more specifically in 2067 we tried several regressions methods with various windows. The optimal one for most cases proved to be the polynomial regression with a rolling window of 4 years. The only exception was the case of Brazil where emissions responded better to a linear fit with rolling window of 3 years. The methods tested along with their MSE and relative error are presented in the table below:
+
+![https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/regress.png](https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/regress.png)
+
+Using the specific method we predicted the total amount of each emission type for the biggest contributors, but also globally. The global trend of emissions is shown in the following graphs. We notice that there is an almost exponential growth of the emissions. From 1960 to 2016 it is the real data and from 2017 and on it is the predicted values.
+
+![https://raw.githubusercontent.com/magiob/DataMining/2e73d42cfed413168662fffddc51dbab248a5868/rp.png](https://raw.githubusercontent.com/magiob/DataMining/2e73d42cfed413168662fffddc51dbab248a5868/rp.png)
+
+In numbers for 2067:
+Carbon dioxide (kt): 760210493
+Methane (thousand metric tons of CO2 equiv.): 48888139
+Nitrous oxide (kt of CO2 equiv.): 34030479
+Greenhouse gas emissions (thousand metric tons of CO2 equiv.): 454203705
+
+
 ## 6 - Prediction of environmental variables
 
 ## 7 - Prediction of temperature
