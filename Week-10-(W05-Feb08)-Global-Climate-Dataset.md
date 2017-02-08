@@ -49,6 +49,13 @@ Greenhouse gas emissions (thousand metric tons of CO2 equiv.): 454203705
 
 ## 6 - Prediction of environmental variables
 
+**Methodology used**
+
+* Autoregression
+* AutoRegression Moving Average
+Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model
+
+
 ## 7 - Prediction of temperature
 <p align="justify">
 **Regression Methods used**
