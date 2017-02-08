@@ -23,9 +23,24 @@ Doing s&s research using MSOA was not possible, because the data was too sparse.
 
 Next, we got the demographic data in those cities by aggregating using LSOAs, as we did with the s&s data.
 
-###Analyzing s&s based on ethnicity
+### Which ethnicity is more likely to be stopped?
 
 The approach we used is to compare the distribution of the demographic data with the distribution of the s&s data. In the picture below you can see the demographic distribution by ethnicity. 
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/demographics_ethnicity_distribution.png)
+
+The next picture describes distribution of the s&s data by ethnicity. Here we can see that for instance in London we have more black stop and searches although the amount of blacks is much smaller compared to the amount of whites. 
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_ethnicity_distribution.png)
+
+By comparing the two pictures it can be seen that the distributions are similar. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people.
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/ethnicity_prob_normalized.png)
+
+
+### In which age ranges are people stopped more often?
+
+Similar to how we did for determining the most probable ethnicity to be stopped we also analyzed the age influence. In the picture below you can see the demographic distribution by age-range. 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/demographics_ethnicity_distribution.png)
 
