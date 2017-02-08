@@ -81,6 +81,7 @@ Number of Delays: 2
 ![Errors ](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(1).jpg)
 
 **Tavg rise in Austria**
+![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16586488_1471858156159215_1708393780_o.png)
 
 ## 8 - Conclusions
 
