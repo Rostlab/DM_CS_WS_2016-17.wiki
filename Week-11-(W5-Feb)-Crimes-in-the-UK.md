@@ -34,3 +34,5 @@ The next picture describes distribution of the s&s data by ethnicity. Here we ca
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_ethnicity_distribution.png)
 
 By comparing the two pictures it can be seen that the distributions are similar. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people.
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/ethnicity_prob_normalized.png)
