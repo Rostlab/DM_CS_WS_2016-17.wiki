@@ -76,8 +76,8 @@ Algorithm used for Training: Levenberg Marquardt
 Number of hidden neurons: 10
 
 Number of Delays: 2
- 
-![Ausrtria Tavg rise ](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(1).jpg)
+ **Errors in methodology used**
+![Errors ](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(1).jpg)
 
 ## 8 - Conclusions
 
