@@ -32,20 +32,34 @@ For our final week, we concentrated all of our data analysis from previous weeks
 
 ## 5 - Prediction of emissions
 
-In order to estimate the emissions in the future, more specifically in 2067 we tried several regressions methods with various windows. The optimal one for most cases proved to be the polynomial regression with a rolling window of 4 years. The only exception was the case of Brazil where emissions responded better to a linear fit with rolling window of 3 years. The methods tested along with their MSE and relative error are presented in the table below:
+<p align="justify"> 
+In order to estimate the emissions in the future, more specifically in 2067 we tried several regressions methods with various windows. The optimal one for most cases proved to be the polynomial regression with a rolling window of 4 years. The only exception was the case of Brazil where emissions responded better to a linear fit with rolling window of 3 years. The methods tested along with their MSE and relative error are presented in the table below:</p>
 
 ![https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/regress.png](https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/regress.png)
-
-Using the specific method we predicted the total amount of each emission type for the biggest contributors, but also globally. The global trend of emissions is shown in the following graphs. We notice that there is an almost exponential growth of the emissions. From 1960 to 2016 it is the real data and from 2017 and on it is the predicted values.
+<p align="justify"> 
+Using the specific method we predicted the total amount of each emission type for the biggest contributors, but also globally. The global trend of emissions is shown in the following graphs. We notice that there is an almost exponential growth of the emissions. From 1960 to 2016 it is the real data and from 2017 and on it is the predicted values.</p>
 
 ![https://raw.githubusercontent.com/magiob/DataMining/2e73d42cfed413168662fffddc51dbab248a5868/rp.png](https://raw.githubusercontent.com/magiob/DataMining/2e73d42cfed413168662fffddc51dbab248a5868/rp.png)
 
 In numbers for 2067:
-Carbon dioxide (kt): 760210493
-Methane (thousand metric tons of CO2 equiv.): 48888139
-Nitrous oxide (kt of CO2 equiv.): 34030479
-Greenhouse gas emissions (thousand metric tons of CO2 equiv.): 454203705
+* Carbon dioxide (kt): 760210493
+* Methane (thousand metric tons of CO2 equiv.): 48888139
+* Nitrous oxide (kt of CO2 equiv.): 34030479
+* Greenhouse gas emissions (thousand metric tons of CO2 equiv.): 454203705
+<p align="justify"> 
+What is also important and taken into account to estimate the future emissions and their contribution to temperature rise is their lifetime. We concluded to the following lifetimes after searching through the literature:</p>
+* Carbon dioxide: ~ 110 years (hundreds of thousands of years for a 15% of it)
+* Nitrous Oxide: ~ 114 years
+* Methane: ~ 12 years
+* SF6: ~ 3000 years
+* HFC: ~ 260 years 
+* PFC: ~ 116 years
+<p align="justify"> 
+According to these findings, we estimated the stored carbon dioxide (15%) at every year's emissions and accumulated till 2067. The total amount of Carbon Dioxide that will be taking thousands of years to dissolve in the atmosphere will 2.6e+09 kt by 2067. This amount is 2.8 times bigger than the total actual emissions from 1960 till today. So it is shocking to see what this huge number of emissions could do in the future. The graph below shows the trend of the accumulated 15% of carbon dioxide and every years emissions:</p>
 
+![https://raw.githubusercontent.com/magiob/DataMining/7eb7a841d3e1315a8d62ab8fcbe4a0129508e96c/co2total15.png](https://raw.githubusercontent.com/magiob/DataMining/7eb7a841d3e1315a8d62ab8fcbe4a0129508e96c/co2total15.png)
+<p align="justify"> 
+In addition to the findings above, we were interested in determining a timeframe for the cause-effect of emissions and temperature rise. We were able to find a positive correlation between them. However it is hard to tell when the emissions emitted at a specific year will start affecting the climate. Based on literature this timeframe is estimated to 40 years. Thus, the climate change we feel today is a result of the conditions till 1977. In 2067 we will feel the effect of emissions till 2027. We decided to quantify this effect to understand better the magnitude. Carbon dioxide emissions will be 128 times larger, nitrous oxide 48 times larger and other greenhouse gasses 487 times larger by 2027. Today we have an average warming of 1-2 degrees Celsius. Imagine what could happen in 2067 with such a big rise in emissions.</p>
 
 ## 6 - Prediction of environmental variables
 
