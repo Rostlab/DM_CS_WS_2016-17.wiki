@@ -428,7 +428,7 @@ Number of Delays: 2
 
 **Tavg rise in USA**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593849_1471858222825875_2020738721_o.png)
-So here we tried to show how the country like Austria with very less emissions can be the major target of Tavg rise and also country like USA, a major contributor to emissions can itself be affected by it.The Avg temperature rise of Austria calculated from the predictions(2016-2067) is 0.83 celsius and average temperature rise in USA calculated from predictions (2016-2067) is 0.68.So , we tried to explain that it was around 1-degree rise in 50 years, which was around half of the warming available in respective to the average warming  of 2 degrees available from (1960 -2016)data of the world.
+So here we tried to show how the country like Austria with very less emissions can be the major target of Tavg rise and also country like USA, a major contributor to emissions can itself be affected by it.The Avg temperature rise of Austria calculated from the predictions(2016-2067) is 0.83 celsius and average temperature rise in USA calculated from predictions (2016-2067) is 0.68.So , we tried to explain that it was around 1-degree rise in 50 years, which was around half of the warming of 2 degrees per century of data available (i.e. 100 years before 2016's data).
 
 
 ## 8 - Conclusions
