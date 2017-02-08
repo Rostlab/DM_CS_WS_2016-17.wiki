@@ -2,6 +2,7 @@
 
 ## 1- Summary
 
+For our final week, we concentrated all of our data analysis from previous weeks and selectively visualized the conclusions and results in order to obtain an overall understanding of our data. Our final goal was to predict the temperature 50 years after, in 2067 based on environmental factors. After analysis, correlation and research we concluded that these factors are the emissions, more specifically the greenhouse gases (CO2, nitrous oxide, methane etc). Out of these emissions 50% is emitted to the atmosphere, while rest is absorbed by surface and oceans. Lifetime of each emission type is also estimated and taken into consideration. Through our analysis we found out that the biggest contributors for all types of emissions are USA, China, India, Brazil, Russia, Germany. Based on correlation analysis we also identified the sources of these emissions globally but also for each country separately. In order to predict the temperature based on these emissions, we used a regression model. Based on MSE and relative error the optimal one is the polynomial regression of degree 3 with a rolling window of 4 years. Using this model we predicted the emissions for the biggest contributors and worldwide in 2067. Using these numbers we predicted the temperature rise for 2 case studies (Austria and USA) by employing a neural network. Finally, we predicted the variables that are positively correlated with the emissions.
 
 
 ## 2 - Dataset Stats
