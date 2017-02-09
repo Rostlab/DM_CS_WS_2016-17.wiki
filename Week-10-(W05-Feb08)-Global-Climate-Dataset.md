@@ -172,7 +172,7 @@ Major Sources For The Emission Of Methane is shown in below Pie Charts
   2. Agriculture Farming- 31%  
 
 
-Major Sources For The Emission Of Methane is shown in below Pie Charts   
+Major Sources For The Emission Of Nitrous Oxide is shown in below Pie Charts   
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%209.15.55%20PM.png)  
 
@@ -230,18 +230,15 @@ In addition to the findings above, we were interested in determining a timeframe
 
 ## 6 - Prediction of environmental variables
 
-**Methodology used**
+In order to predict various environmental variables over the years we tested the following two methods.
+* Auto-Regression
+* Auto-Regression Moving Average
+[Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model]
 
-* Autoregression
-* AutoRegression Moving Average
-Details-https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model
-
-**Errors**
+The errors we got are shown below. We chose the Auto-Regression with moving average for our purpose due to the lower error.
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(2).jpg)
 
-**Variables Predicted globally over the years** 
-Countries are aggregated together to see global impact(total countries included 115/196)
-
+We aggregated the variables from the following countries to estimate the global impact. (total countries included 115/196):
 Angola
 Albania
 United Arab Emirates
@@ -377,52 +374,44 @@ Congo, Dem. Rep.
 Zambia
 Zimbabwe
  
+We have tried to take these 115 countries instead of 196 because they are the major contributors to the impact of these variables on emissions over the years. What we see in these graphs is that variable such as Energy consumption (through non-renewable sources) is rising over the predicted years exponentially, which shows an alarming situation as it may proclaim heavy dependence on non-renewable sources and emissions of greenhouse gases.
 
-We have tried to take only these 115 countries instead of 196 because they are the major contributor to the impact of these variables on emissions over the years.What we see in these graphs is that variable such as Energy consumption(through non-renewable sources) is rising over the predicted years exponentially, which shows an alarming situation as it may proclaim heavy dependence on non-renewable sources and emissions of greenhouse gasses.
+We tried prediction similarly for other variables such as population, Forested area, Agriculture, and got similar results contributing to an increase in emissions in worst case scenario. Usually, big countries like China, USA (main emission contributor) showed an increase in population over the years except India which showed a bit decline. Other developed European countries and east Asian countries (Japan, South Korea) showed decline in the population over the years. For Agriculture too USA, Germany, India showed increase in Agriculture contribution compared to other countries.
 
-We tried prediction similarly for other variables such as population, Forested area, Agriculture, and got similar results contributing to an increase in emissions in worst case scenario.Usually, big countries like China, USA(main emission contributor) showed an increase in population over the years except India which showed a bit decline.Other developed European countries and east Asian countries (Japan, South Korea)showed decline in the population over the years. 
-For Agriculture too USA, Germany, India showed increase in Agriculture contribution compared to other countries.
-
-For forested area most countries showed increase in forestration except India and USA 
+About the forested area variable most countries showed increase in forestration except India and USA.
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593778_1472215389456825_160012595_o.png)
+
+Our results are based on our model used and shows that some are physically correct, but some others show that our results do not match to the common expectation. The misinterpreted results is most likely due to our models mechanics. We notice the importance of trying to research and understand the findings of data analysis in order to conclude about the efficiency of our model.
+
 ## 7 - Prediction of temperature
 <p align="justify">
-**Regression Methods used**
+An important prediction goal for us is to predict the temperature based on environmental variables, most specifically the emissions over the years. This proved to be really complex because of concept drift and the wide number of unpredictable factors. However we attempted the following methods and got satisfactory results with our neural network.
 
-* PLSR(Principal Least Square Regression Method)
+* PLSR (Principal Least Square Regression Method)
+[Description: https://en.wikipedia.org/wiki/Partial_least_squares_regression]
 
-Description- Visit the link
-
-https://en.wikipedia.org/wiki/Partial_least_squares_regression
-
-*  PCR(Principal component Regression  **
-
-Description->visit the link
-
-https://en.wikipedia.org/wiki/Principal_component_regression
+* PCR (Principal component Regression)
+[Description: https://en.wikipedia.org/wiki/Principal_component_regression]
 
 * Neural Network
 
 X(t): Input Matrix > Emissions
-
 y(t): Target > Temperature
-
 Algorithm used for Training: Levenberg Marquardt
-
 Number of hidden neurons: 10
-
 Number of Delays: 2
  
-**Errors in methodology used**
+The errors are shown in the following table:
 ![Errors ](https://github.com/magiob/DataMining/blob/master/NewFolder.1/Final_Presentation%20(1).jpg)
 
-**Tavg rise in Austria**
+Our real data are from 1960 to 2016, while the predicted ones after 2017. In the following graphs we present the results for two case studies, Austria and USA. 
+**Average temperature rise in Austria**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16586488_1471858156159215_1708393780_o.png)
 
-**Tavg rise in USA**
+**Average temperature rise in USA**
 ![](https://github.com/magiob/DataMining/blob/master/NewFolder.1/16593849_1471858222825875_2020738721_o.png)
-So here we tried to show how the country like Austria with very less emissions can be the major target of Tavg rise and also country like USA, a major contributor to emissions can itself be affected by it.The Avg temperature rise of Austria calculated from the predictions(2016-2067) is 0.83 celsius and average temperature rise in USA calculated from predictions (2016-2067) is 0.68.So , we tried to explain that it was around 1-degree rise in 50 years, which was around half of the warming of 2 degrees per century of data available (i.e. 100 years before 2016's data).
 
+So here we tried to show how the country like Austria with much less emissions can be the major target of temperature rise and also country like USA, a major contributor to emissions can itself be affected by it, emphasizing the global effect of climate warming. The average temperature rise of Austria calculated from the predictions (2017-2067) is 0.83 Celsius and average temperature rise in USA calculated from predictions (2017-2067) is 0.68. Based on our analysis in previous sections, we estimated an average warming of 2-3 degrees Celsius every 100 years. With our model results we receive a bit less than 1-degree rise in 50 years, which would translate into 1-2 degrees every 100 years. This number is smaller than our expectation but still manages to show a continuous increase of the temperature. Improvements in our neural network, as well as the prediction of emissions could be made to improve the accuracy of the model. Such improvements would be the employment of different more detailed neural network algorithms, that are more time-consuming though. 
 
 ## 8 - Conclusions
 
