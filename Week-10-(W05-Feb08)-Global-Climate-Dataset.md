@@ -28,17 +28,15 @@ To remind you of work flow we present below a graph showing our procedure and st
 
 ![https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png](https://raw.githubusercontent.com/magiob/DataMining/bf2fcca68251c3dcb3fa45324c128725653af96a/re.png)
 
-To see Climate Change(Temperature Rise) Globally , We have Plotted Maps For Average Temperature (Celsius) for  year 1960 and 2016 for all the Countries.
+To see Climate Change (Temperature Rise) globally , we have plotted maps for average temperature (Celsius) for year 1960 and 2016 for all the Countries.
 
-Average Temperature of Countries(1960)
 ![Average Temperature (Celsius)(1960)](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%2011.32.12%20AM.png)
 
-Average Temperature of Countries(2016)
 ![Average Temperature Of Countries (2016)](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%2011.32.25%20AM.png)
      
+The Maps clearly show the Climate Change (Rise in Temperature) 
 
-This Maps clearly shows the Climate Change(Rise in Temperature) 
-For Example  
+For Example:
 
 United States (1960) = 11.5 C    
 
@@ -52,51 +50,46 @@ Canada (1960) = -4.4 C
 
 Canada (2016) = -1.6 C   
 
-Here, individually each country shows different amount of Tavg increase like Russia shows 3.7degree, US shows 1.2degree, Canada shows 2.8 but globally it has been found out that overall for the entire world temperature rise is around 2 degrees in 100 years. Individual countries may show variation in temperature rise because of external factors affecting that region for example available area, closeness to the water bodies, exposure to pollution level ,etc so all countries over the world will not show same temperature rise but globally for the whole world it has been found out that temperature rises around 2 degree in 100 years from avaialble  data of past years.
+Here, individually each country shows different amount of Tavg increase like Russia shows 3.7 degrees, US shows 1.2 degrees, Canada shows 2.8 but globally it has been found out that overall for the entire world temperature rise is around 2 degrees per 100 years. Individual countries may show variation in temperature rise because of external factors affecting that region for example available area, closeness to the water bodies, exposure to pollution level, etc so all countries over the world will not show same temperature rise but globally for the whole world it has been found out that temperature rises around 2 degree in 100 years from available  data of past years.
 
-
-Average Warming From 1960 - 2016 
 ![Average Warming Per Century](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-07%20at%203.36.16%20PM.png)
 
    * Northern Hemisphere is warming faster due to heat transport from oceans in the south  
 
-Factors Contributing For Temperature Change  
+Factors Contributing For Temperature Change:
 
 * Greenhouse gases shows positive correlation with Temperature Rise   
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.21.18%20PM.png)  
 
-
-The Major Released Greenhouse Gas Globally by percentage  
+The Major Released Greenhouse Gasses Globally by percentage  
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.23.28%20PM.png)
 
-    * Major Released Gas is - Carbon Dioxide (Co2) = 51%  
+    * Major Released Gas is - Carbon Dioxide (CO2) = 51%  
 
-
-Countries Contributed Abundantly For Co2 is shown below in Map and Pie Chart  
+Countries contributed abundantly for CO2 is shown below in map and pie chart:  
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.28.44%20PM.png)  
 
-    * Major Contributors For Co2 are - China, United States, India, Germany, Russia, Brazil.  
+    * Major Contributors For CO2 are: China, United States, India, Germany, Russia, Brazil.  
 
-Countries Contributed Abundantly For Methane is shown below in Map and Pie Chart  
+Countries contributed abundantly for methane is shown below in map and pie chart  
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.31.50%20PM.png)  
 
-    * Major Contributors For Methane are - China, United States, India, Russia.  
-
-
-Countries Contributed Abundantly For Nitrous Oxide is shown below in Map and Pie Chart  
+    * Major Contributors For Methane are: China, United States, India, Russia. 
+ 
+Countries contributed abundantly for Nitrous Oxide is shown below in Map and Pie Chart  
 
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.34.01%20PM.png)  
 
-    * Major Contributors For Nitrous Oxide are - China, United States, India, Russia.  
+    * Major Contributors For Nitrous Oxide are: China, United States, India, Russia.  
 
 
-Sources For The release Of Co2  
+Sources that affect CO2   emissions
 
- * First we correlated all the available variables with Co2.The variables which have shown positive correlation  
+ * First we correlated all the available variables with CO2.The variables which have shown positive correlation  
    are further grouped into specific variable for example Electricity production from coal and Electricity 
    production from nuclear source are grouped into one variable called Electricity.  
 
@@ -104,7 +97,7 @@ Sources For The release Of Co2
 
  ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.40.14%20PM.png)
 
-Major Sources For The Emission Of Co2 is shown in below Pie Charts 
+Major sources for the emissions Of CO2 is shown in pie charts below
 ![](https://github.com/SinghAbhilasha/Time-Series/blob/master/Screen%20Shot%202017-02-08%20at%208.43.46%20PM.png)  
 
   * China   
@@ -125,7 +118,7 @@ Major Sources For The Emission Of Co2 is shown in below Pie Charts
      2. Transportation - 29%   
 
  
-Reasons For the Use of Major Sources For Co2 -  
+Reasons For the Use of Major Sources For CO2:  
 
 * China :   
 
