@@ -5,11 +5,7 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 ## Content
 
 1. [Stop and search probability](#stop-and-search-probability)
-2. [Stop and search probability](#stop-and-search-probability)
-3. [Update for the UK Police](#update-for-the-uk-police)
-4. [Preparing the data for stop and search predictions](#preparing-the-data-for-stop-and-search-predictions)
-
-#Work in progress
+2. ....
 
 ***
 ## Stop and search probability
@@ -33,7 +29,7 @@ The next picture describes distribution of the s&s data by ethnicity. Here we ca
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_ethnicity_distribution.png)
 
-By comparing the two pictures, one can observe some distribution differences. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by ethnicity. 
+By comparing the two pictures, one can observe some distribution differences. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by ethnicity. It can observe that in London, the probability of a blacks or asians to be stopped and searched is more than double than that of whites. 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/ethnicity_prob_normalized.png)
 
@@ -48,6 +44,6 @@ The next picture describes distribution of the s&s data by age range. It can be 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_age_range_distribution.png)
 
-Some distribution differences can be observed by analyzing the two pictures above. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by age-range.
+Some distribution differences can be observed by analyzing the two pictures above. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by age-range. Newcastle is the smallest city between the five chosen cities. A big distribution difference can be can seen compared to the other cities. There are many more stop and searches of teenagers than people in age-range 18-24. 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/age_range_prob_normalized.png)
