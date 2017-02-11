@@ -47,3 +47,5 @@ The same as the "Google's N Grams" team, we were not able to use the server. The
 * Testing different algorithms on the dataset that we prepared this week for the first prediction goal.
 * Afterwards, we will compare the different algorithms and choose a winner.
 * Start working on the next prediction goals.
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-09/week-09.pdf]]
