@@ -39,12 +39,15 @@ Afterwards we drew the same map again but with different square sizes around cri
 ![20km2](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/covered_area_1km.png)
 
 ### Dark map with 500 meter squares (in green) around crime coordiantes.
+It can be observed that 500 meter inaccuracy is a good assumption when analyzing big cities. 
 ![20km2](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/covered_area_500m.png)
 
 ### Dark map with 200 meter squares (in green) around crime coordiantes.
+
 ![20km2](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/covered_area_200m.png)
 
 ### Dark map with 100 meter squares (in green) around crime coordiantes.
+Having a just 100 meter square or less inaccuracy is even for London too small.
 ![20km2](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/covered_area_100m.png)
 
 [[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/week-08.pdf]]
