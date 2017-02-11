@@ -33,7 +33,7 @@ The next picture describes distribution of the s&s data by ethnicity. Here we ca
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_ethnicity_distribution.png)
 
-By comparing the two pictures it can be seen that the distributions are similar. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people.
+By comparing the two pictures, one can observe some distribution differences. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by ethnicity. 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/ethnicity_prob_normalized.png)
 
@@ -42,12 +42,12 @@ By comparing the two pictures it can be seen that the distributions are similar.
 
 Similar to how we did for determining the most probable ethnicity to be stopped we also analyzed the age influence. In the picture below you can see the demographic distribution by age-range. 
 
-![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/demographics_ethnicity_distribution.png)
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/demographics_age_range_distribution.png)
 
-The next picture describes distribution of the s&s data by ethnicity. Here we can see that for instance in London we have more black stop and searches although the amount of blacks is much smaller compared to the amount of whites. 
+The next picture describes distribution of the s&s data by age range. It can be observed that each city contains the same stop an search pattern, which can mean that all police forces have the same principles and that they communicate. We also expected that people in age-range 18-24 are being stopped and searched the most, because this is a sensitive period in a human life where most people do not have do not have much money, education and life experience.
 
-![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_ethnicity_distribution.png)
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/s%26s_age_range_distribution.png)
 
-By comparing the two pictures it can be seen that the distributions are similar. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people.
+Some distribution differences can be observed by analyzing the two pictures above. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by age-range.
 
-![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/ethnicity_prob_normalized.png)
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/age_range_prob_normalized.png)
