@@ -105,3 +105,5 @@ For this prediction, we have created a new table which contains stop and search 
 
 * Finish the stop and search prediction table.
 * Run the prediction algorithms on the dataset.
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-10/week-10.pdf]]
