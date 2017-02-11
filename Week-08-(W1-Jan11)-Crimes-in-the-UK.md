@@ -46,3 +46,5 @@ Afterwards we drew the same map again but with different square sizes around cri
 
 ### Dark map with 100 meter squares (in green) around crime coordiantes.
 ![20km2](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/covered_area_100m.png)
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-08/week-08.pdf]]
