@@ -39,7 +39,7 @@ Inside of the Cross Validation, there is on the one side the training operator..
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-10/cross-validation-testing.png?raw=true)
 
-We have worked with the Deep Learning, Linear Regression, Polynomial Regression and SVM operator, and after testing different parameters, we found that Deep Learning with MSOA performs best. We have tried to find patterns for mispredictions by looking into the data manually. Thereby, we used the squared error that we have computed with the Generate Attribute operator. In the following map, the gray areas represent the data used for training and the remaining areas for testing. The redder the area on the map the worst the prediction. Unfortunately, we could not find any pattern.
+We have worked with the Deep Learning, Linear Regression, Polynomial Regression and SVM operator, and after testing different parameters, we found that Deep Learning with MSOA performs best. We have tried to find patterns for mispredictions by looking into the data manually by creating a map visualisation. Thereby, we used the squared error that we have computed with the Generate Attribute operator. In the following map, the gray areas represent the data used for training and the remaining areas for testing. The redder the area on the map the worst the prediction. Unfortunately, we could not find any pattern.
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-10/misprediction-map.png?raw=true)
 
