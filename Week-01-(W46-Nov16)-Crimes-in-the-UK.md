@@ -44,9 +44,9 @@ The dataset is structured in 70 folders. Each folder represents the crime data f
     - Crimes (Street joined with Outcome): 15
 * Number of rows: 
     - Street: 35,000,000 
-    - Outcome: 17,623,790 
-    - Stop and search: 584,836
-    - Crimes (Street joined with Outcome): 38,550,660
+    - Outcome: 17,623,000 
+    - Stop and search: 584,000
+    - Crimes (Street joined with Outcome): 38,550,000
 
 ## Results
 
@@ -54,9 +54,9 @@ This section represents descriptive statistics about each of the tables “Crime
 
 #### Data Quality with Respect to Outcome
 
-* Crimes without outcome type: 20,765,675 (53.87%)
-* Street without last_outcome_category: 18,535,646 (52.96%)
-* S&S without outcome: 17,957 (3.07%)
+* Crimes without outcome type: 20,765,000 (53.87%)
+* Street without last_outcome_category: 18,535,000 (52.96%)
+* S&S without outcome: 17,000 (3.07%)
 
 #### Crimes (Join of Outcome and streets)
 
