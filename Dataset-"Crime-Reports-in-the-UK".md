@@ -44,8 +44,8 @@ This dataset includes crime reports from the UK police between 2010 and 2016. So
  * Second prediction goal: 673 MSOA were classified as outliers with respect to their criminal behavior based on the demographic data and the Points of interests. was conceptualized an approach for understanding the factors that lead those 673 MSOAs outliers. It will be implemented next week after getting the supervisor’s feedback. 
  * We have sent our descriptive statistics pdf document to the UK police in order to share with them our findings for the first half of the lab course.
 * [[Week-11-(W5-Feb)-Crimes-in-the-UK]]
- * ... 
- * ...
+ * We compared the probability of people in different age-ranges and with various ethnicities to get stopped and searched. 
+ * We implemented the concecpet for understanding the factors that played the biggest role in defining the MSOA outliers. Those are: "Total crime types", "Number of Anti-Social behaviour", "Number of other theft", "Number of shoplifting", and "Number Robbery"
 
 ## Prediction Goals
 
