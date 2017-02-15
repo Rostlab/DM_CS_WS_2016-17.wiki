@@ -49,4 +49,16 @@ Some distribution differences can be observed by analyzing the two pictures abov
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/age_range_prob_normalized.png)
 
 ## Outlier detection
-Our last main prediction goal is to 
+As mentioned in last's week wiki, our outlier detection algorithm (using one class SVM) detected 673 abnormal MSOAs with respect to their criminal behavior based on the demographic data and the Points of interests. Our next step was to find a way for understanding the factors that lead those 673 MSOAs to be outliers.
+
+This week, we worked on a concept to reach this goal, which is mainly based on clustering. The concept is visualized in the figure below. The image on the left shows a plot of our MSOA using only **demographic data** as features. Note that the red point is an outlier but with respect to **criminal behavior**, which is not included as a feature in this stage. Afterwards we grouped the MSOA according to the demographic data as seen in the right image. This allowed us to understand in which categories do the outliers belong, when we ignore the criminal behavior. This allowed us to have a comparison measure for outliers. 
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/outlier-detection-plan2.PNG)
+
+After having a unique cluster for each MSOA, we then included the criminal behavior features to compute the average of each criminal behavior feature for each cluster, which will serve as our comparison measure for outliers. As we can see in the image below, in cluster one the outliers deviate the most in criminal behavior features: "total crime types", "Number Anti-Social behavior", "Number other theft", "Number Shoplifting", and "Number Rubbery". Specifically, those features play the biggest role in defining MSOA outliers.
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/outlier-detection-result.PNG)
+
+The image below plots outliers on the UK map. Its definitely not a surprise to see big cities like London, Leeds, or Hull. However, it was interesting to see small unknown cities like Blackpool and Brighton and Hove that are also defined as outliers, mainly due to the factors listed above
+
+![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/outlier-detection-map.PNG)
