@@ -5,7 +5,7 @@ Note: For unknown abbreviations and terms, please consider the [[glossary|Crimes
 ## Content
 
 1. [Stop and search probability](#stop-and-search-probability)
-2. ....
+2. [Outlier detection](#outlier-detection)
 
 ***
 ## Stop and search probability
@@ -47,3 +47,6 @@ The next picture describes distribution of the s&s data by age range. It can be 
 Some distribution differences can be observed by analyzing the two pictures above. However, to observe the proportional differences of stops and searches we normalized. The figure below depicts the normalized number of s&s pro 10000 people by age-range. Newcastle is the smallest city between the five chosen cities. A big distribution difference can be can seen compared to the other cities. There are many more stop and searches of teenagers than people in age-range 18-24. 
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/images/age_range_prob_normalized.png)
+
+## Outlier detection
+Our last main prediction goal is to 
