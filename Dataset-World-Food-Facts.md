@@ -65,7 +65,8 @@ The Open Food facts is a database for food products and is for everyone to use a
 * Built random forests for white chocolate and milk chocolate
 
 [Week 10 (W Jan25) World Food Facts](https://github.com/Rostlab/DM_CS_WS_2016-17/wiki/Week-10-(Jan25)-World-Food-Facts) -- Summary:
-* Improved white-chocolate prediction quality
+* Improved white-chocolate prediction quality   
+* Simple GUI
 
 Final Presentation: http://slides.com/viveksethia/world-food-facts
 
