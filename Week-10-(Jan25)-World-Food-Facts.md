@@ -31,4 +31,22 @@ To remedy this issue we took half of the white-chocolate items out of the databa
 
 * recall: 0.78
 * precision:  0.99
-* f1_score:  0.88
+* f1_score:  0.88   
+   
+## 1.3 - Simple GUI   
+   
+### About OpenFoodFact team   
+   
+We made a simple GUI of our worked for showing our task more attractively.   
+
+![OpenFoodFact](http://i.imgur.com/OFPOB2E.png)   
+Main page describing about OpenFoodFact team and the purpose of this project.   
+   
+![WorldFoodFact](http://i.imgur.com/TpCjTLQ.png)   
+This page is describing Our team (WorldFoodFact) and about the dataset (size, attributes, link to the dataset).   
+   
+ ![Histogram](http://i.imgur.com/CIu3rXJ.png)   
+Next page shows the histogram of sugar in dataset and the histogram can be tune by scrolling to change the bin of the histogram.   
+   
+![Wordcloud](http://i.imgur.com/jBcqsXh.png)   
+This page shows the wordcloud of allergens attribute and the wordcloud can be tune by scrolling, Minimum frequency is the minimum frequency of word that in dataset and maximum word is maximum word that display in the wordcloud.
