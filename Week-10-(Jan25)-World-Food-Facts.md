@@ -39,7 +39,7 @@ To remedy this issue we took half of the white-chocolate items out of the databa
    
 We made a simple GUI of our worked for showing our task more attractively.   
 
-![OpenFoodFact](http://i.imgur.com/OFPOB2E.png)   
+![OpenFoodFact](http://i.imgur.com/JXlVY64.png)   
 Main page describing about OpenFoodFact team and the purpose of this project.   
    
 ![WorldFoodFact](http://i.imgur.com/TpCjTLQ.png)   
