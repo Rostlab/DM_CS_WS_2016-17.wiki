@@ -62,3 +62,5 @@ After having a unique cluster for each MSOA, we then included the criminal behav
 The image below plots outliers on the UK map. Its definitely not a surprise to see big cities like London, Leeds, or Hull. However, it was interesting to see small unknown cities like Blackpool and Brighton and Hove that are also defined as outliers, mainly due to the factors listed above
 
 ![](https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/outlier-detection-map.PNG)
+
+[[Link to our presentation| https://github.com/chaoran-chen/data-mining-lab-ws1617-crimes-in-uk/blob/master/wiki/week-11/final-presentation.pptx]]
